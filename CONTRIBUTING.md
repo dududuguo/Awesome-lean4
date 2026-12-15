@@ -65,7 +65,7 @@ Lean version and source locations. The indexed revision can lag behind the defau
 ## Choose a subject and research area
 
 The [topic tree](topics.json) supplies the English and Chinese navigation.
-Run `python awesome.py --list-topics` to see the IDs. Each subject has a file
+Run `python code/awesome.py --list-topics` to see the IDs. Each subject has a file
 under [data](data/). Within it, each record lists one or more research areas.
 
 - Use the most specific primary area first. It must belong to the subject file.
@@ -108,9 +108,9 @@ the generated pages and JSON locally. The [usage guide](docs/usage.md) is mainta
 维护者确认项目、方向、快照和版本后，在包含该条目改动的分支上手动运行以下命令，再提交生成的目录。
 
 ```sh
-python awesome.py --readme
-python awesome.py --check
-python -B -m unittest
+python code/awesome.py --readme
+python code/awesome.py --check
+python -B -m unittest discover -s code
 ```
 
 ## Reading search results
@@ -122,7 +122,7 @@ python -B -m unittest
   It returns matching declarations when present and otherwise the project.
   Use `--kind projects` to get one row per root or `--kind links` to require a line link.
   Add `--owner`, `--topic`, `--area`, `--lean` or `--limit` to narrow the result.
-  For example, `python awesome.py --area random-matrices --kind projects`
+  For example, `python code/awesome.py --area random-matrices --kind projects`
   includes all cross-listed projects. The `category` field identifies the
   primary subject. The `areas` field identifies the paths into the topic tree.
 - A GitHub owner identifies the host. A mirror, fork and community adaptation may

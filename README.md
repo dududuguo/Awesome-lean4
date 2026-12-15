@@ -1,13 +1,11 @@
-<!-- Generated from topics.json and data/*.json with python awesome.py --readme -->
+<!-- Generated from topics.json and data/*.json with python code/awesome.py --readme -->
 # Awesome Lean 4
 
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-[简体中文](readme_zh.md) · [Reuse examples](docs/examples.md) · [Usage guide](docs/usage.md) · [By team](docs/teams.md) · [Changelog](CHANGELOG.md) · [Add your project](CONTRIBUTING.md)
+A collection of mathematical libraries and proofs in Lean 4, organized by topic. Jump to a theorem’s source or [see how a lemma is used in another proof](docs/examples.md).
 
-A curated index of Lean 4 mathematics, from research projects to reusable lemmas.
-
-**425 repositories · 12 subjects · 85 areas · 60 declaration links**
+[简体中文](readme_zh.md) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · [Changelog](CHANGELOG.md) · [Add your project](CONTRIBUTING.md)
 
 ## Subjects
 

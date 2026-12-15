@@ -24,11 +24,11 @@ Run these commands from the repository root with Python 3.9 or later. Catalog se
 在仓库根目录运行下列命令。目录搜索只需 Python 3.9 及以上版本，支持中英文关键词，结果为 JSON。
 
 ```sh
-python awesome.py 随机矩阵 --kind projects
-python awesome.py --kind examples 中心化
-python awesome.py plasma erdos 173
-python awesome.py --area concentration --kind links --limit 5
-python awesome.py 次高斯 --lean 4.29.1
+python code/awesome.py 随机矩阵 --kind projects
+python code/awesome.py --kind examples 中心化
+python code/awesome.py plasma erdos 173
+python code/awesome.py --area concentration --kind links --limit 5
+python code/awesome.py 次高斯 --lean 4.29.1
 ```
 
 | Option | 用途 |
@@ -51,7 +51,7 @@ By default, a match returns selected declarations when available and otherwise t
 
 ## Search source files · 按前提和结论搜源码
 
-The optional [lemma search](../find_lemmas.py) uses [lean-local-search-mcp](https://github.com/dududuguo/lean-local-search-mcp).
+The optional [lemma search](../code/find_lemmas.py) uses [lean-local-search-mcp](https://github.com/dududuguo/lean-local-search-mcp).
 Follow its setup instructions, then pass the installation directory with `--mcp-dir` or set `LEAN_LOCAL_SEARCH_MCP`.
 The examples assume it is installed beside this repository.
 
@@ -60,7 +60,7 @@ The examples assume it is installed beside this repository.
 **Quick scan · 只下载精选链接指向的文件**
 
 ```sh
-python find_lemmas.py dududuguo/HighDimProb --linked --mcp-dir ../lean-local-search-mcp --given Set.Icc --given iIndepFun --goal CenteredSubGaussianMGF --uses
+python code/find_lemmas.py dududuguo/HighDimProb --linked --mcp-dir ../lean-local-search-mcp --given Set.Icc --given iIndepFun --goal CenteredSubGaussianMGF --uses
 ```
 
 This finds the [sum lemma](https://github.com/dududuguo/HighDimProb/blob/c0cb8d9e0ff2c3408c92681eb8bf0232e4673bae/HighDimProb/Concentration/Hoeffding.lean#L362) and a [place where it is applied](https://github.com/dududuguo/HighDimProb/blob/c0cb8d9e0ff2c3408c92681eb8bf0232e4673bae/HighDimProb/Concentration/Hoeffding.lean#L503-L506).
@@ -71,7 +71,7 @@ Read the full signature before reuse. Here you also need centering, measurabilit
 **Broader scan · 搜本地 Git 仓库中的固定快照**
 
 ```sh
-python find_lemmas.py dududuguo/HighDimProb --checkout ../HighDimProb --mcp-dir ../lean-local-search-mcp --path HighDimProb/Concentration --given iIndepFun --goal CenteredSubGaussianMGF --limit 3
+python code/find_lemmas.py dududuguo/HighDimProb --checkout ../HighDimProb --mcp-dir ../lean-local-search-mcp --path HighDimProb/Concentration --given iIndepFun --goal CenteredSubGaussianMGF --limit 3
 ```
 
 Use `--checkout` when the project has no selected links or the quick scan misses a result. The local Git repository must contain the indexed commit. Omit `--path` to search the entire project root. For repositories with several projects, pass `--root` with the value from the catalog.

@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 from urllib.parse import quote
 from urllib.request import urlopen
 
-from awesome import normalize, projects
+from catalog import normalize, projects
 
 
 def path_in_root(path, prefix):

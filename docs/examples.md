@@ -1,4 +1,4 @@
-<!-- Generated from topics.json and data/*.json with python awesome.py --readme -->
+<!-- Generated from topics.json and data/*.json with python code/awesome.py --readme -->
 # Reuse examples · 按用途找引理
 
 [All subjects](../README.md) · [中文目录](../readme_zh.md) · [搜索更多引理](usage.md#lemmas)

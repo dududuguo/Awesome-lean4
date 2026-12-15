@@ -1,4 +1,4 @@
-<!-- Generated from topics.json and data/*.json with python awesome.py --readme -->
+<!-- Generated from topics.json and data/*.json with python code/awesome.py --readme -->
 # Projects by team · 按团队查找
 
 [All subjects](../README.md) · [中文目录](../readme_zh.md) · [使用说明 / Guide](usage.md)

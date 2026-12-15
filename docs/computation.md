@@ -1,4 +1,4 @@
-<!-- Generated from topics.json and data/*.json with python awesome.py --readme -->
+<!-- Generated from topics.json and data/*.json with python code/awesome.py --readme -->
 <a name="overview"></a>
 
 # Theoretical computer science · 理论计算机科学

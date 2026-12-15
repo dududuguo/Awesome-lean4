@@ -3,7 +3,8 @@ import re
 import unittest
 from urllib.parse import urlsplit
 
-from awesome import AREAS, ROOT, TOPICS, pages, projects, repo_count, search
+from awesome import pages
+from catalog import AREAS, ROOT, TOPICS, projects, search
 from find_lemmas import match_card, path_in_root
 
 
@@ -45,7 +46,7 @@ class CatalogTest(unittest.TestCase):
 
     def test_repository_with_multiple_toolchains(self):
         rows = [p for p in self.rows if p["repo"].endswith("/anthropics/formal-math")]
-        self.assertEqual(repo_count(rows), 1)
+        self.assertEqual(len({p["repo"] for p in rows}), 1)
         self.assertGreater(len({row["root"] for row in rows}), 1)
         for row in rows:
             self.assertTrue(row["toolchain"].endswith("/" + row["root"] + "/lean-toolchain"))
@@ -73,7 +74,7 @@ class CatalogTest(unittest.TestCase):
             self.assertIn("](docs/usage.md)", index)
             self.assertIn("](CHANGELOG.md)", index)
             self.assertIn(f"](../{name})", guide)
-            for command in ("python awesome.py", "python find_lemmas.py"):
+            for command in ("python code/awesome.py", "python code/find_lemmas.py"):
                 self.assertNotIn(command, re.sub(r"<!--.*?-->", "", index))
                 self.assertIn(command, guide)
 

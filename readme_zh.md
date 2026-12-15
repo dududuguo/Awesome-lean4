@@ -1,13 +1,11 @@
-<!-- Generated from topics.json and data/*.json with python awesome.py --readme -->
+<!-- Generated from topics.json and data/*.json with python code/awesome.py --readme -->
 # Awesome Lean 4
 
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-[English](README.md) · [按用途找引理](docs/examples.md) · [使用说明](docs/usage.md) · [按团队查找](docs/teams.md) · [更新日志](CHANGELOG.md) · [提交你的仓库](CONTRIBUTING.md)
+这里按数学领域整理了 Lean 4 数学库和形式化项目。你可以直接查看定理的源码，也可以[看别人如何在证明中使用引理](docs/examples.md)。
 
-按研究方向查找 Lean 4 数学项目、定理和可复用的引理。
-
-**425 个仓库 · 12 个领域 · 85 个研究方向 · 60 个声明链接**
+[English](README.md) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · [更新日志](CHANGELOG.md) · [提交你的仓库](CONTRIBUTING.md)
 
 ## 数学领域
 
