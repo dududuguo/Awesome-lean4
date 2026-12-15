@@ -8,9 +8,9 @@
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/algebra.json](../data/algebra.json)
 
 - [Group theory · 群论](#groups) (16)
-- [Rings and fields · 环与域](#rings) (11)
+- [Rings and fields · 环与域](#rings) (12)
 - [Polynomials and computational algebra · 多项式与计算代数](#polynomial) (15)
-- [Linear algebra and tensors · 线性代数与张量](#linear) (8)
+- [Linear algebra and tensors · 线性代数与张量](#linear) (9)
 - [Lie theory and representations · 李代数与表示论](#lie) (5)
 - [Cluster algebras · 簇代数](#cluster) (2)
 - [Schemes and cohomology · 概形与上同调](#schemes) (10)
@@ -54,6 +54,7 @@
 - [Real closed fields](https://github.com/artie2000/real_closed_field/tree/42ddc48f459c4953e48754f5a510227dd2b43731) · `artie2000/real_closed_field` · [Lean 4.36.0-rc2](https://github.com/artie2000/real_closed_field/blob/42ddc48f459c4953e48754f5a510227dd2b43731/lean-toolchain)
 - [Spherical completeness](https://github.com/YijunYuan/SphericalCompleteness/tree/ae4812d413c7151b505d592eeffd9925fc25d889) · `YijunYuan/SphericalCompleteness` · [Lean 4.33.0](https://github.com/YijunYuan/SphericalCompleteness/blob/ae4812d413c7151b505d592eeffd9925fc25d889/lean-toolchain)
 - [Uniform sheafy Tate rings](https://github.com/CBirkbeck/uniform-sheafy-tate-domains-lean/tree/2f45865e87d20dd460cc5a14d04850bf03be4570) · `CBirkbeck/uniform-sheafy-tate-domains-lean` · [Lean 4.33.0](https://github.com/CBirkbeck/uniform-sheafy-tate-domains-lean/blob/2f45865e87d20dd460cc5a14d04850bf03be4570/lean-toolchain)
+- [Weakly quasi-complete Noetherian local rings · Archon](https://github.com/frenzymath/Anderson-Conjecture/tree/b8bd37b72ced46bb2d52fef583b8656a29019d3c) · `frenzymath/Anderson-Conjecture` · [Lean 4.29.0-rc8](https://github.com/frenzymath/Anderson-Conjecture/blob/b8bd37b72ced46bb2d52fef583b8656a29019d3c/lean-toolchain)
 - [Computable polynomials](https://github.com/Verified-zkEVM/CompPoly/tree/ab99722d732540d50314d07589c202266ed0b845) · `Verified-zkEVM/CompPoly` · [Lean 4.36.0](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/lean-toolchain)
 - [Gröbner bases](https://github.com/WuProver/groebner_proj/tree/5ae0d42ebd6d9abd129c19c1e3720418eb590246) · `WuProver/groebner_proj` · [Lean 4.34.1](https://github.com/WuProver/groebner_proj/blob/5ae0d42ebd6d9abd129c19c1e3720418eb590246/lean-toolchain)
 - [Quadratic integer rings](https://github.com/pitmonticone/QuadraticIntegers/tree/205ad5a8b24860b1332a603e5028aa9bf8ebb495) · `pitmonticone/QuadraticIntegers` · [Lean 4.24.0](https://github.com/pitmonticone/QuadraticIntegers/blob/205ad5a8b24860b1332a603e5028aa9bf8ebb495/lean-toolchain)
@@ -95,6 +96,7 @@
 - [LLL lattice reduction](https://github.com/leanprover/hex-lll/tree/ca30af2c6d5d846327a66268b8258b780dde5a91) · `leanprover/hex-lll` · [Lean 4.34.0-rc2](https://github.com/leanprover/hex-lll/blob/ca30af2c6d5d846327a66268b8258b780dde5a91/lean-toolchain)
 - [Matrix multiplication over rings](https://github.com/selanavot/omega_le_nine_quarters_all_rings/tree/00976b9efed79b4c01ea42565b0832f491ccae75) · `selanavot/omega_le_nine_quarters_all_rings` · [Lean 4.35.0-rc3](https://github.com/selanavot/omega_le_nine_quarters_all_rings/blob/00976b9efed79b4c01ea42565b0832f491ccae75/lean-toolchain)
 - [Perron–Frobenius and positive operators](https://github.com/mrdouglasny/spectral-positivity/tree/9af3c3a7d9146c92a0ecae5ad269848bd4c25fca) · `mrdouglasny/spectral-positivity` · [Lean 4.30.0](https://github.com/mrdouglasny/spectral-positivity/blob/9af3c3a7d9146c92a0ecae5ad269848bd4c25fca/lean-toolchain)
+- [SIC-POVMs exist in every dimension](https://github.com/marozols/SIC-existence/tree/91e3a438beb8dd4f580fd56195479981f0db49bd) · `marozols/SIC-existence` · [Lean 4.34.1](https://github.com/marozols/SIC-existence/blob/91e3a438beb8dd4f580fd56195479981f0db49bd/lean-toolchain)
 - [Spectral theorem](https://github.com/oliver-butterley/SpectralThm/tree/648dbb54a43bc14774d7e51b496ef38df00b7b5c) · `oliver-butterley/SpectralThm` · [Lean 4.37.0-rc1](https://github.com/oliver-butterley/SpectralThm/blob/648dbb54a43bc14774d7e51b496ef38df00b7b5c/lean-toolchain)
 - [Tensor networks and matrix product states](https://github.com/LionSR/TNLean/tree/7e6de295be4ba18b89d8118b8fdb298b52eb9c3b) · `LionSR/TNLean` · [Lean 4.37.0-rc2](https://github.com/LionSR/TNLean/blob/7e6de295be4ba18b89d8118b8fdb298b52eb9c3b/lean-toolchain)
 

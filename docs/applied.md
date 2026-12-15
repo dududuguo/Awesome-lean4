@@ -10,7 +10,7 @@
 - [Convex and linear optimization · 凸优化与线性规划](#optimization) (8)
 - [Sums of squares · 平方和方法](#sos) (3)
 - [Numerical analysis and scientific computing · 数值分析与科学计算](#numerics) (10)
-- [Economics and finance · 经济学与金融数学](#economics) (8)
+- [Economics and finance · 经济学与金融数学](#economics) (9)
 - [Game theory and social choice · 博弈论与社会选择](#game-theory) (7)
 - [Engineering models · 工程建模](#engineering) (2)
 
@@ -61,6 +61,7 @@
 
 ## Economics and finance · 经济学与金融数学
 
+- [Economic theory · Bewley–Huggett–Aiyagari equilibria](https://github.com/LeanEconomics/LeanEconomics/tree/d349b23e5a3aa7c1c5b578d9f9e02c420aa05523) · `LeanEconomics/LeanEconomics` · [Lean 4.34.0](https://github.com/LeanEconomics/LeanEconomics/blob/d349b23e5a3aa7c1c5b578d9f9e02c420aa05523/lean-toolchain)
 - [Economics and computation](https://github.com/nikhgarg/AppliedModelingLib/tree/194edcc95df74806a39b961d10dedddc6e730cce) · `nikhgarg/AppliedModelingLib` · [Lean 4.30.0-rc2](https://github.com/nikhgarg/AppliedModelingLib/blob/194edcc95df74806a39b961d10dedddc6e730cce/lean-toolchain)
 - [Financial mathematics](https://github.com/formal-applied-math/formal-mathfin/tree/7932a03ef3c9e28446becdf7880b128a779e1891) · `formal-applied-math/formal-mathfin` · [Lean 4.36.0](https://github.com/formal-applied-math/formal-mathfin/blob/7932a03ef3c9e28446becdf7880b128a779e1891/lean-toolchain)
 - [Mathematical economics](https://github.com/matheconlib/matheconlib/tree/70f8df4ef8ab9c07010a126df501bd98e11137c7) · `matheconlib/matheconlib` · [Lean 4.36.0](https://github.com/matheconlib/matheconlib/blob/70f8df4ef8ab9c07010a126df501bd98e11137c7/lean-toolchain)

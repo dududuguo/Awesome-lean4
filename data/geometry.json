@@ -29,6 +29,15 @@
     "lean": "4.15.0"
   },
   {
+    "areas": ["euclidean", "benchmarks"],
+    "repo": "loganrjmurphy/LeanEuclid",
+    "title": "Euclidean geometry benchmark · original repository",
+    "rev": "33a72c0fa83914202532998a2e7b8771295c3cc7",
+    "lean": "4.19.0",
+    "kind": "benchmark",
+    "keywords": "LeanEuclid autoformalization Euclid Elements 欧几里得 几何 基准"
+  },
+  {
     "areas": ["packings", "discrete-geometry"],
     "repo": "AxiomMath/lattice-triangle",
     "title": "Lattice triangles",
@@ -85,6 +94,14 @@
         "keywords": "E8 covolume unimodular 基本域体积 余体积"
       }
     ]
+  },
+  {
+    "areas": ["packings"],
+    "repo": "Queuingtheorydotcom/11SquaresFormalized",
+    "title": "Optimal packing of eleven squares · native_decide certificates",
+    "rev": "cdc746ed907d258057c283aeb6d077cb2c27e349",
+    "lean": "4.34.1",
+    "keywords": "square packing 正方形装箱"
   },
   {
     "areas": ["convex"],
@@ -181,6 +198,14 @@
         "keywords": "Kakeya 挂谷"
       }
     ]
+  },
+  {
+    "areas": ["incidence", "fourier"],
+    "repo": "M32026/3d-sticky-kakeya",
+    "title": "Sticky Kakeya sets in three dimensions",
+    "rev": "f9d15cd69ba86ac70a3299413a2a78d763733b74",
+    "lean": "4.32.0-rc1",
+    "keywords": "Kakeya Wang Zahl Assouad dimension 挂谷"
   },
   {
     "areas": ["topology"],
@@ -286,5 +311,29 @@
     "title": "Moreira’s version of Sard’s theorem",
     "rev": "14bc8a1eeaedb14f9ae95e125c95a5eb4f47f8c5",
     "lean": "4.27.0-rc1"
+  },
+  {
+    "areas": ["manifolds"],
+    "repo": "plby/HopfProblem",
+    "title": "Hopf problem · a complex structure on the six-sphere",
+    "rev": "9ac8a456b526527837d7082ff775213ca8bc9809",
+    "lean": "4.33.0",
+    "keywords": "six-sphere S6 complex manifold Alpöge 六维球面 复结构"
+  },
+  {
+    "areas": ["manifolds", "pde"],
+    "repo": "qinz1yang/differential-geometry",
+    "title": "Differential geometry and Ricci flow",
+    "rev": "260d78bde1734eea2c25ed8b015c254d680f481f",
+    "lean": "4.36.0",
+    "keywords": "Riemannian Ricci flow 微分几何 里奇流"
+  },
+  {
+    "areas": ["manifolds", "pde", "complex"],
+    "repo": "wxkj99/calabi-yau",
+    "title": "Calabi conjecture · Yau’s theorem",
+    "rev": "91b1ddf000c7028bc42ae6102eba0e2042eb37ff",
+    "lean": "4.34.1",
+    "keywords": "Calabi Yau Monge–Ampère Kähler 卡拉比猜想"
   }
 ]

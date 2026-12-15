@@ -30,6 +30,54 @@
     "lean": "4.36.0-rc1"
   },
   {
+    "areas": ["libraries"],
+    "repo": "leanprover-community/batteries",
+    "title": "Batteries · extended standard library for Lean",
+    "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+    "lean": "4.37.0",
+    "keywords": "std4 standard library data structures 标准库"
+  },
+  {
+    "areas": ["libraries"],
+    "repo": "leanprover-community/aesop",
+    "title": "Aesop · white-box proof search automation",
+    "rev": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+    "lean": "4.37.0",
+    "keywords": "tactic automation proof search 自动化 证明搜索"
+  },
+  {
+    "areas": ["libraries"],
+    "repo": "leanprover-community/duper",
+    "title": "Duper · superposition prover tactic",
+    "rev": "0958200fe25740c5a171bb2bf67559d631165d59",
+    "lean": "4.36.0",
+    "keywords": "ATP superposition tactic automation 自动定理证明"
+  },
+  {
+    "areas": ["libraries"],
+    "repo": "leanprover-community/lean-auto",
+    "title": "Lean-auto · interface to external automated provers",
+    "rev": "1b07c5c089785e5811165f2c67d11ec3ffb3e58c",
+    "lean": "4.36.0",
+    "keywords": "ATP SMT automation hammer 自动化"
+  },
+  {
+    "areas": ["libraries"],
+    "repo": "JOSHCLUNE/LeanHammer",
+    "title": "LeanHammer · premise selection with automated provers",
+    "rev": "93ab54b694b29352ac4a5862cd218a314c4501bd",
+    "lean": "4.36.0",
+    "keywords": "hammer premise selection ATP 自动化"
+  },
+  {
+    "areas": ["libraries"],
+    "repo": "ufmg-smite/lean-smt",
+    "title": "Lean-SMT · tactics for SMT solvers",
+    "rev": "0377cb93f787805f8b39f1713e35bca1e6e25c24",
+    "lean": "4.36.0",
+    "keywords": "SMT cvc5 tactic automation 自动化"
+  },
+  {
     "areas": ["papers"],
     "repo": "alok/ConvolutedProofs",
     "title": "Alternative proofs of elementary results",
@@ -146,6 +194,14 @@
     "entry": "lean/OAI"
   },
   {
+    "areas": ["papers"],
+    "repo": "openai/ten-proofs",
+    "title": "OpenAI ten advances · sphere packing, codes and non-sofic groups",
+    "rev": "94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6",
+    "lean": "4.32.0",
+    "keywords": "OpenAI ten proofs 十项进展"
+  },
+  {
     "areas": ["erdos", "discrete-geometry"],
     "repo": "AxiomMath/erdos-public",
     "title": "Erdős problem collection",
@@ -227,5 +283,43 @@
     "rev": "2aede4209c203ae9901eff870744e4b77dc6173f",
     "lean": "4.30.0-rc2",
     "kind": "benchmark"
+  },
+  {
+    "areas": ["benchmarks", "competitions"],
+    "repo": "trishullab/PutnamBench",
+    "root": "lean4",
+    "title": "PutnamBench · Putnam competition problems",
+    "rev": "5fb50bbcdc24954889e571005dee91c199384360",
+    "lean": "4.33.1",
+    "kind": "benchmark",
+    "keywords": "Putnam benchmark 普特南 基准"
+  },
+  {
+    "areas": ["benchmarks", "competitions"],
+    "repo": "yangky11/miniF2F-lean4",
+    "title": "miniF2F · olympiad-level problems in Lean 4",
+    "rev": "5746b7d6c47855ce1294bed87329618ff7f1bc31",
+    "lean": "4.24.0",
+    "kind": "benchmark",
+    "keywords": "miniF2F AIME AMC IMO benchmark 基准"
+  },
+  {
+    "areas": ["benchmarks"],
+    "repo": "rahul3613/ProofNet-lean4",
+    "title": "ProofNet · undergraduate textbook theorems",
+    "rev": "6deae98b38954dadf732746d023e8be65c56f246",
+    "lean": "4.20.0",
+    "kind": "benchmark",
+    "keywords": "ProofNet autoformalization benchmark 自动形式化 基准"
+  },
+  {
+    "areas": ["benchmarks", "competitions", "enumeration"],
+    "repo": "MoonshotAI/CombiBench",
+    "root": "lean",
+    "title": "CombiBench · combinatorics problems",
+    "rev": "c67e4213597b1477351d9ef5ca37fb622084cc78",
+    "lean": "4.24.0",
+    "kind": "benchmark",
+    "keywords": "combinatorics benchmark 组合 基准"
   }
 ]

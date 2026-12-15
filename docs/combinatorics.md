@@ -7,16 +7,16 @@
 
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/combinatorics.json](../data/combinatorics.json)
 
-- [Additive combinatorics · 加法组合](#additive) (10)
-- [Graphs and networks · 图论与网络](#graph) (23)
-- [Coloring and Ramsey theory · 染色与拉姆齐理论](#coloring) (7)
+- [Additive combinatorics · 加法组合](#additive) (11)
+- [Graphs and networks · 图论与网络](#graph) (24)
+- [Coloring and Ramsey theory · 染色与拉姆齐理论](#coloring) (8)
 - [Extremal combinatorics · 极值组合与集合族](#extremal) (10)
-- [Enumeration and generating functions · 计数组合与生成函数](#enumeration) (23)
+- [Enumeration and generating functions · 计数组合与生成函数](#enumeration) (24)
 - [Matroids and ordered sets · 拟阵与偏序集](#matroids) (3)
-- [Discrete geometry · 离散几何](#discrete-geometry) (9)
-- [Boolean functions · 布尔函数分析](#boolean) (3)
+- [Discrete geometry · 离散几何](#discrete-geometry) (10)
+- [Boolean functions · 布尔函数分析](#boolean) (4)
 - [Combinatorial games and surreal numbers · 组合博弈与超实数](#games) (3)
-- [Discrete structures and sequences · 离散结构与序列](#sequences) (9)
+- [Discrete structures and sequences · 离散结构与序列](#sequences) (10)
 
 <a name="additive"></a>
 
@@ -31,6 +31,7 @@
 - [Polynomial Freiman–Ruzsa and entropy](https://github.com/teorth/pfr/tree/33488bffbe72da5f8939701e89d1ccc0d6954ce6) · `teorth/pfr` · [Lean 4.37.0-rc1](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/lean-toolchain)
   - [Polynomial Freiman–Ruzsa over 𝔽₂](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/PFR/Main.lean#L261) · [Entropic Ruzsa triangle inequality](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/PFR/ForMathlib/Entropy/RuzsaDist.lean#L443)
 - [Square-difference-free sets](https://github.com/JD-Jones-ASES/ns-lean/tree/035e9b0c147630e35631e4401433660f695d1fba) · `JD-Jones-ASES/ns-lean` · [Lean 4.33.0](https://github.com/JD-Jones-ASES/ns-lean/blob/035e9b0c147630e35631e4401433660f695d1fba/lean-toolchain)
+- [The sum–product conjecture fails over the reals · conditional on Martinet towers](https://github.com/mathlib-initiative/sum_product/tree/80e4127a67742659d521466204c6d2d7e0ca2b3f) · `mathlib-initiative/sum_product` · [Lean 4.31.0-rc1](https://github.com/mathlib-initiative/sum_product/blob/80e4127a67742659d521466204c6d2d7e0ca2b3f/lean-toolchain)
 - [Chen’s theorem · Goldbach 1+2](https://github.com/subfish-zhou/goldbach-lean/tree/9d4c3a4010d42aedd9e7231bf94386019cfffccc) · `subfish-zhou/goldbach-lean` · [Lean 4.33.0-rc1](https://github.com/subfish-zhou/goldbach-lean/blob/9d4c3a4010d42aedd9e7231bf94386019cfffccc/lean-toolchain)
 - [Effective Mordell, recurrence sequences and sum–product bounds · Levent Alpöge et al. (mirror)](https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03) · `Deicyde/alpoge-dec14` · [Lean 4.34.1](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/lean-toolchain)
   - [Erdős–Szemerédi sum–product bounds over number fields](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/ErdosSzemerediProved.lean#L20)
@@ -62,6 +63,7 @@
 - [Erdős 809 · rainbow odd cycles](https://github.com/plasma-ai/erdos-809/tree/bc0cc9f49a8e251f7468f0304c051832e635e791) · `plasma-ai/erdos-809` · [Lean 4.35.0-rc3](https://github.com/plasma-ai/erdos-809/blob/bc0cc9f49a8e251f7468f0304c051832e635e791/lean-toolchain)
   - [Rainbow cycles](https://github.com/plasma-ai/erdos-809/blob/bc0cc9f49a8e251f7468f0304c051832e635e791/Solution.lean#L16)
 - [Erdős–Stone–Simonovits and Kővári–Sós–Turán](https://github.com/mitchell-horner/ErdosStoneSimonovitsKovariSosTuran/tree/bcb332ec322fe31870d6a2d6cb9cbd1c1a366ab5) · `mitchell-horner/ErdosStoneSimonovitsKovariSosTuran` · [Lean 4.16.0-rc2](https://github.com/mitchell-horner/ErdosStoneSimonovitsKovariSosTuran/blob/bcb332ec322fe31870d6a2d6cb9cbd1c1a366ab5/lean-toolchain)
+- [Four colour theorem](https://github.com/corun1024/4ct/tree/3db71e0a786a1f19be04c5266fe3d06fed216885) · `corun1024/4ct` · [Lean 4.34.0-rc2](https://github.com/corun1024/4ct/blob/3db71e0a786a1f19be04c5266fe3d06fed216885/lean-toolchain)
 - [Gossip protocols](https://github.com/m4lvin/Gossip-in-Lean/tree/39aa2107bcd717b22e32ede1f8ad510cca720fa7) · `m4lvin/Gossip-in-Lean` · [Lean 4.28.0](https://github.com/m4lvin/Gossip-in-Lean/blob/39aa2107bcd717b22e32ede1f8ad510cca720fa7/lean-toolchain)
 - [Knight’s tours and generating functions · Knuth, exercise 210](https://github.com/kylekaba/knuth-fasc8a-ex210/tree/54412412e193ab398b202ed97ed815c3f3a9775b) · `kylekaba/knuth-fasc8a-ex210` · [Lean 4.31.0](https://github.com/kylekaba/knuth-fasc8a-ex210/blob/54412412e193ab398b202ed97ed815c3f3a9775b/lean-toolchain)
 - [Matroids](https://github.com/apnelson1/Matroid/tree/3bbec1bcc3d41aa51253b05b3df5173f77240edc) · `apnelson1/Matroid` · [Lean 4.37.0-rc2](https://github.com/apnelson1/Matroid/blob/3bbec1bcc3d41aa51253b05b3df5173f77240edc/lean-toolchain)
@@ -82,6 +84,7 @@
   - [Chromatic number](https://github.com/plasma-ai/erdos-111/blob/a65c9f85709061da48af73dd3d4d1ed93c79d2aa/Solution.lean#L36)
 - [Erdős 809 · rainbow odd cycles](https://github.com/plasma-ai/erdos-809/tree/bc0cc9f49a8e251f7468f0304c051832e635e791) · `plasma-ai/erdos-809` · [Lean 4.35.0-rc3](https://github.com/plasma-ai/erdos-809/blob/bc0cc9f49a8e251f7468f0304c051832e635e791/lean-toolchain)
   - [Rainbow cycles](https://github.com/plasma-ai/erdos-809/blob/bc0cc9f49a8e251f7468f0304c051832e635e791/Solution.lean#L16)
+- [Four colour theorem](https://github.com/corun1024/4ct/tree/3db71e0a786a1f19be04c5266fe3d06fed216885) · `corun1024/4ct` · [Lean 4.34.0-rc2](https://github.com/corun1024/4ct/blob/3db71e0a786a1f19be04c5266fe3d06fed216885/lean-toolchain)
 - [FrontierMath · Ramsey hypergraphs](https://github.com/math-inc/FrontierMathOpen-Hypergraphs/tree/0f5a301e61492e0751a9ed8a04dc946f706941a5) · `math-inc/FrontierMathOpen-Hypergraphs` · [Lean 4.28.0](https://github.com/math-inc/FrontierMathOpen-Hypergraphs/blob/0f5a301e61492e0751a9ed8a04dc946f706941a5/lean-toolchain)
 - [Total coloring and rainbow subgraphs](https://github.com/chenle02/total-coloring-lean/tree/271735fed9fc3baef1c049012f8ab4f2b9261913) · `chenle02/total-coloring-lean` · [Lean 4.32.0](https://github.com/chenle02/total-coloring-lean/blob/271735fed9fc3baef1c049012f8ab4f2b9261913/lean-toolchain)
 - [Erdős 173 · monochromatic triangles in plane two-colorings](https://github.com/plasma-ai/erdos-173/tree/aecd9f4346a62acacbef0f430cadd86055866207) · `plasma-ai/erdos-173` · [Lean 4.35.0](https://github.com/plasma-ai/erdos-173/blob/aecd9f4346a62acacbef0f430cadd86055866207/lean-toolchain)
@@ -129,6 +132,7 @@
 - [Record compositions of alternating permutations](https://github.com/AxiomMath/record-compositions/tree/b1067cc48c378499be944d693c1665e5e9abd18e) · `AxiomMath/record-compositions` · [Lean 4.31.0](https://github.com/AxiomMath/record-compositions/blob/b1067cc48c378499be944d693c1665e5e9abd18e/lean-toolchain)
 - [Special numbers from Concrete Mathematics](https://github.com/provables/special-numbers/tree/b898f6f675b0eae7d52eb410d0c02f214b996713) · `provables/special-numbers` · [Lean 4.15.0](https://github.com/provables/special-numbers/blob/b898f6f675b0eae7d52eb410d0c02f214b996713/lean-toolchain)
 - [Stanley’s Enumerative Combinatorics](https://github.com/AxiomMath/EnumerativeCombinatorics/tree/21382f1a5df31de0b713e59fd2bd0f8318cd6bfa) · `AxiomMath/EnumerativeCombinatorics` · [Lean 4.33.0](https://github.com/AxiomMath/EnumerativeCombinatorics/blob/21382f1a5df31de0b713e59fd2bd0f8318cd6bfa/lean-toolchain)
+- [CombiBench · combinatorics problems](https://github.com/MoonshotAI/CombiBench/tree/c67e4213597b1477351d9ef5ca37fb622084cc78/lean) · `MoonshotAI/CombiBench` · [Lean 4.24.0](https://github.com/MoonshotAI/CombiBench/blob/c67e4213597b1477351d9ef5ca37fb622084cc78/lean/lean-toolchain)
 - [Coxeter frieze patterns](https://github.com/Antoine-dSG/frieze_patterns/tree/4e921473387f925942f0b95f3853c59b33670282) · `Antoine-dSG/frieze_patterns` · [Lean 4.10.0-rc2](https://github.com/Antoine-dSG/frieze_patterns/blob/4e921473387f925942f0b95f3853c59b33670282/lean-toolchain)
 - [Odd values of the partition function](https://github.com/AxiomMath/PartitionZheng/tree/9bfb4326c4ea1e00016a842d7cc145e5c4e0684a) · `AxiomMath/PartitionZheng` · [Lean 4.34.0-rc2](https://github.com/AxiomMath/PartitionZheng/blob/9bfb4326c4ea1e00016a842d7cc145e5c4e0684a/lean-toolchain)
 - [Parity of partition numbers](https://github.com/AxiomMath/NewmanParity/tree/bf2d97629a00fdf68175442a1908b1cbf6ce7f45) · `AxiomMath/NewmanParity` · [Lean 4.37.0-rc2](https://github.com/AxiomMath/NewmanParity/blob/bf2d97629a00fdf68175442a1908b1cbf6ce7f45/lean-toolchain)
@@ -155,6 +159,7 @@
 ## Discrete geometry · 离散几何
 
 - [Binary X-rays and counting bounds](https://github.com/JD-Jones-ASES/x-ray-lean/tree/c0a7d9f6119ed1126a292081689fdf8927ac12ea) · `JD-Jones-ASES/x-ray-lean` · [Lean 4.33.0](https://github.com/JD-Jones-ASES/x-ray-lean/blob/c0a7d9f6119ed1126a292081689fdf8927ac12ea/lean-toolchain)
+- [Erdős planar unit-distance conjecture disproof · conditional](https://github.com/logical-intelligence/erdos-unit-distance/tree/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e) · `logical-intelligence/erdos-unit-distance` · [Lean 4.29.1](https://github.com/logical-intelligence/erdos-unit-distance/blob/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e/lean-toolchain)
 - [Erdős unit distances · Alpöge’s work on the uniform-constant conjecture](https://github.com/kim-em/erdos-unit-distance/tree/d748fd08b40a72f61e982325f2f0599228ca08b3) · `kim-em/erdos-unit-distance` · [Lean 4.32.2](https://github.com/kim-em/erdos-unit-distance/blob/d748fd08b40a72f61e982325f2f0599228ca08b3/lean-toolchain)
 - [Aperiodic monotiles](https://github.com/jsm28/AperiodicMonotilesLean/tree/19f004bf8fbcbfc2df810875010038f86594104e) · `jsm28/AperiodicMonotilesLean` · [Lean 4.37.0-rc1](https://github.com/jsm28/AperiodicMonotilesLean/blob/19f004bf8fbcbfc2df810875010038f86594104e/lean-toolchain)
 - [Counting lattice triangles](https://github.com/AxiomMath/paucity/tree/445e6b5aad65472fb7a0658798075ea8caa87b9a) · `AxiomMath/paucity` · [Lean 4.33.0-rc1](https://github.com/AxiomMath/paucity/blob/445e6b5aad65472fb7a0658798075ea8caa87b9a/lean-toolchain)
@@ -174,6 +179,7 @@
 
 - [Analysis of Boolean functions](https://github.com/roos-j/lean-booleanfun/tree/3a75a656104e18dec6169c3f06f340ed9da43370) · `roos-j/lean-booleanfun` · [Lean 4.34.0-rc2](https://github.com/roos-j/lean-booleanfun/blob/3a75a656104e18dec6169c3f06f340ed9da43370/lean-toolchain)
 - [Sensitivity conjecture](https://github.com/SamuelSchlesinger/sensitivity-conjecture/tree/9d2cff46ed11b43973a38d6150cf74dc8ab9a751) · `SamuelSchlesinger/sensitivity-conjecture` · [Lean 4.28.0](https://github.com/SamuelSchlesinger/sensitivity-conjecture/blob/9d2cff46ed11b43973a38d6150cf74dc8ab9a751/lean-toolchain)
+- [Symmetric q-stability on the discrete cube](https://github.com/google-research/symmetric-q-stability-lean/tree/d891d0d792fccc54fb9d4cd7a61ac6756678141d) · `google-research/symmetric-q-stability-lean` · [Lean 4.33.1](https://github.com/google-research/symmetric-q-stability-lean/blob/d891d0d792fccc54fb9d4cd7a61ac6756678141d/lean-toolchain)
 - [Binary decision diagrams](https://github.com/eshelyaron/lean4-bdd/tree/e270e1568614a43ebdb1aeb41ab1fc82edaef353) · `eshelyaron/lean4-bdd` · [Lean 4.32.0](https://github.com/eshelyaron/lean4-bdd/blob/e270e1568614a43ebdb1aeb41ab1fc82edaef353/lean-toolchain)
 
 [↑ Top](#overview)
@@ -194,6 +200,7 @@
 
 - [Combinatorics extensions to Mathlib](https://github.com/project-numina/combinatorics/tree/9305ba6809f7a83de851216bf151c3777d6b14e3) · `project-numina/combinatorics` · [Lean 4.19.0-rc3](https://github.com/project-numina/combinatorics/blob/9305ba6809f7a83de851216bf151c3777d6b14e3/lean-toolchain)
 - [Kaprekar dynamics in odd bases](https://github.com/AxiomMath/kaprekar4/tree/f12933244588070ec6f1132b081a88e84201d8dd) · `AxiomMath/kaprekar4` · [Lean 4.36.0](https://github.com/AxiomMath/kaprekar4/blob/f12933244588070ec6f1132b081a88e84201d8dd/lean-toolchain)
+- [OEIS integer sequences](https://github.com/provables/sequencelib/tree/dfb06c18bba196b5aa5bcb3725fe9d201fb9a61a) · `provables/sequencelib` · [Lean 4.30.0](https://github.com/provables/sequencelib/blob/dfb06c18bba196b5aa5bcb3725fe9d201fb9a61a/lean-toolchain)
 - [Two-fold Langford sequences](https://github.com/JD-Jones-ASES/l2-lean/tree/c4cbeafac7e44ebcbbee9a8839f70278bb19b6ab) · `JD-Jones-ASES/l2-lean` · [Lean 4.35.0-rc2](https://github.com/JD-Jones-ASES/l2-lean/blob/c4cbeafac7e44ebcbbee9a8839f70278bb19b6ab/lean-toolchain)
 - [Upper bounds for superpermutations](https://github.com/jaypantone/superperm-upper-43-80/tree/c8fb7ffdd69be1375580710ae11b47a295b1f0f6) · `jaypantone/superperm-upper-43-80` · [Lean 4.31.0](https://github.com/jaypantone/superperm-upper-43-80/blob/c8fb7ffdd69be1375580710ae11b47a295b1f0f6/lean-toolchain)
 - [Array swaps and permutations](https://github.com/somombo/swaps-perm/tree/bd51359b6e432a09e3c04f17928455e7af2fe59d) · `somombo/swaps-perm` · [Lean 4.7.0](https://github.com/somombo/swaps-perm/blob/bd51359b6e432a09e3c04f17928455e7af2fe59d/lean-toolchain)

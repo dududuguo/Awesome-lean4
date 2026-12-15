@@ -8,13 +8,13 @@
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/analysis.json](../data/analysis.json)
 
 - [Real analysis and calculus · 实分析与微积分](#real) (7)
-- [Complex analysis and series · 复分析与级数](#complex) (16)
-- [Fourier analysis and inequalities · 傅里叶分析与调和分析](#fourier) (8)
+- [Complex analysis and series · 复分析与级数](#complex) (18)
+- [Fourier analysis and inequalities · 傅里叶分析与调和分析](#fourier) (9)
 - [Functional analysis and operators · 泛函分析与算子理论](#operators) (5)
 - [Measure and ergodic theory · 测度与遍历理论](#measure) (7)
 - [Interpolation and approximation · 插值与逼近](#interpolation) (2)
-- [PDEs and regularity · 偏微分方程与正则性](#pde) (9)
-- [Navier–Stokes and Euler · 流体力学与纳维–斯托克斯方程](#fluids) (3)
+- [PDEs and regularity · 偏微分方程与正则性](#pde) (12)
+- [Navier–Stokes and Euler · 流体力学与纳维–斯托克斯方程](#fluids) (4)
 
 <a name="real"></a>
 
@@ -39,7 +39,9 @@
 - [Riemann mapping theorem](https://github.com/vbeffara/RMT4/tree/69a9efe77e912647d651aa7368856955b24dca2f) · `vbeffara/RMT4` · [Lean 4.26.0](https://github.com/vbeffara/RMT4/blob/69a9efe77e912647d651aa7368856955b24dca2f/lean-toolchain)
 - [Sendov’s conjecture](https://github.com/teorth/sendov/tree/1ddea92d89f951a0a7cbbffa6c267cf7e6640b1d) · `teorth/sendov` · [Lean 4.34.0-rc1](https://github.com/teorth/sendov/blob/1ddea92d89f951a0a7cbbffa6c267cf7e6640b1d/lean-toolchain)
 - [Several complex variables](https://github.com/bjbraams/lean-SCV/tree/8e67c93adb9342d922c06bf1fbe5301a98847c0e) · `bjbraams/lean-SCV` · [Lean 4.36.0-rc1](https://github.com/bjbraams/lean-SCV/blob/8e67c93adb9342d922c06bf1fbe5301a98847c0e/lean-toolchain)
+- [The Mandelbrot set is connected](https://github.com/girving/ray/tree/75d38a904591d9ae222c5ee99952815ef07b60d9) · `girving/ray` · [Lean 4.35.0](https://github.com/girving/ray/blob/75d38a904591d9ae222c5ee99952815ef07b60d9/lean-toolchain)
 - [Value distribution theory](https://github.com/kebekus/ProjectVD/tree/e117b0bddb1ba01c321cf9afc5344892a588f7e6) · `kebekus/ProjectVD` · [Lean 4.37.0-rc2](https://github.com/kebekus/ProjectVD/blob/e117b0bddb1ba01c321cf9afc5344892a588f7e6/lean-toolchain)
+- [Calabi conjecture · Yau’s theorem](https://github.com/wxkj99/calabi-yau/tree/91b1ddf000c7028bc42ae6102eba0e2042eb37ff) · `wxkj99/calabi-yau` · [Lean 4.34.1](https://github.com/wxkj99/calabi-yau/blob/91b1ddf000c7028bc42ae6102eba0e2042eb37ff/lean-toolchain)
 - [Critical and distinct zeros of the Riemann zeta function](https://github.com/AxiomMath/ZetaZerosV2/tree/1d7edeb4e67096f9da1b37cd4b763e8b73886655) · `AxiomMath/ZetaZerosV2` · [Lean 4.34.0-rc2](https://github.com/AxiomMath/ZetaZerosV2/blob/1d7edeb4e67096f9da1b37cd4b763e8b73886655/lean-toolchain)
 - [Extended Riemann hypothesis, Artin holomorphy and Dedekind zeta quotients · Levent Alpöge et al. (mirror)](https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros) · `Deicyde/alpoge-dec14` · [Lean 4.34.1](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/lean-toolchain)
   - [Artin holomorphy](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/ArtinHolomorphyProved.lean#L4) · [Dedekind zeta quotient](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/DedekindConjectureProvedC.lean#L8) · [Dedekind zeta for a compositum](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/DedekindConjectureProvedE.lean#L87) · [Extended Riemann hypothesis for Dedekind zeta](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/ExtendedRiemannHypothesisProvedB.lean#L10)
@@ -74,6 +76,7 @@
 - [Kakeya in three dimensions](https://github.com/project-numina/kakeya-3d/tree/a26427e3c2fcaf9f98694fbd0d4dd49e41dcf5e3) · `project-numina/kakeya-3d` · [Lean 4.32.0-rc1](https://github.com/project-numina/kakeya-3d/blob/a26427e3c2fcaf9f98694fbd0d4dd49e41dcf5e3/lean-toolchain)
   - [Sticky Frostman reduction](https://github.com/project-numina/kakeya-3d/blob/a26427e3c2fcaf9f98694fbd0d4dd49e41dcf5e3/Unconditional/StickyFrostman.lean#L21)
 - [Ridgelets and neural network representations](https://github.com/shosonoda/lean-ridgelet/tree/e9af79a1042c19891a9991addb92b75947886343) · `shosonoda/lean-ridgelet` · [Lean 4.32.0](https://github.com/shosonoda/lean-ridgelet/blob/e9af79a1042c19891a9991addb92b75947886343/lean-toolchain)
+- [Sticky Kakeya sets in three dimensions](https://github.com/M32026/3d-sticky-kakeya/tree/f9d15cd69ba86ac70a3299413a2a78d763733b74) · `M32026/3d-sticky-kakeya` · [Lean 4.32.0-rc1](https://github.com/M32026/3d-sticky-kakeya/blob/f9d15cd69ba86ac70a3299413a2a78d763733b74/lean-toolchain)
 
 [↑ Top](#overview)
 
@@ -118,10 +121,13 @@
 
 ## PDEs and regularity · 偏微分方程与正则性
 
+- [Coarse-graining and stochastic homogenization of elliptic equations](https://github.com/scottnarmstrong/CoarseGraining/tree/310d1a6bab3ba2d398cdaffec32f3c9d4b5a24be) · `scottnarmstrong/CoarseGraining` · [Lean 4.35.0-rc2](https://github.com/scottnarmstrong/CoarseGraining/blob/310d1a6bab3ba2d398cdaffec32f3c9d4b5a24be/lean-toolchain)
 - [De Giorgi–Nash–Moser theory](https://github.com/scottnarmstrong/DeGiorgi/tree/4c1b3077d3782b24065184df4ba59501b2e56fc7) · `scottnarmstrong/DeGiorgi` · [Lean 4.29.0-rc6](https://github.com/scottnarmstrong/DeGiorgi/blob/4c1b3077d3782b24065184df4ba59501b2e56fc7/lean-toolchain)
 - [Partial differential equations](https://github.com/lean-dojo/PDEAtlas/tree/5667695a5658fd715b2b0066e961f33fe056b258) · `lean-dojo/PDEAtlas` · [Lean 4.36.0](https://github.com/lean-dojo/PDEAtlas/blob/5667695a5658fd715b2b0066e961f33fe056b258/lean-toolchain)
 - [Partial differential equations](https://github.com/weiran-sun/pde/tree/0ab5d79a0d7ad10deeb48b033c0025311214dc5c) · `weiran-sun/pde` · [Lean 4.30.0](https://github.com/weiran-sun/pde/blob/0ab5d79a0d7ad10deeb48b033c0025311214dc5c/lean-toolchain)
 - [Rellich–Kondrachov compact embedding](https://github.com/abenenson/rellich-kondrachov/tree/6d40b4ec1ef436cc3fc7e956b388fa444a06709c) · `abenenson/rellich-kondrachov` · [Lean 4.29.1](https://github.com/abenenson/rellich-kondrachov/blob/6d40b4ec1ef436cc3fc7e956b388fa444a06709c/lean-toolchain)
+- [Calabi conjecture · Yau’s theorem](https://github.com/wxkj99/calabi-yau/tree/91b1ddf000c7028bc42ae6102eba0e2042eb37ff) · `wxkj99/calabi-yau` · [Lean 4.34.1](https://github.com/wxkj99/calabi-yau/blob/91b1ddf000c7028bc42ae6102eba0e2042eb37ff/lean-toolchain)
+- [Differential geometry and Ricci flow](https://github.com/qinz1yang/differential-geometry/tree/260d78bde1734eea2c25ed8b015c254d680f481f) · `qinz1yang/differential-geometry` · [Lean 4.36.0](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/lean-toolchain)
 - [Escauriaza–Seregin–Šverák theorem](https://github.com/scottnarmstrong/EscauriazaSereginSverak/tree/ae1a0e46086b9b16179dea76b41da10b01845151) · `scottnarmstrong/EscauriazaSereginSverak` · [Lean 4.35.0-rc2](https://github.com/scottnarmstrong/EscauriazaSereginSverak/blob/ae1a0e46086b9b16179dea76b41da10b01845151/lean-toolchain)
 - [Forced Navier–Stokes and Euler equations](https://github.com/openai/NavierStokesAndEuler/tree/f9e8bc5b38b6e212696e8a30e3e91517af887bbd) · `openai/NavierStokesAndEuler` · [Lean 4.34.0-rc2](https://github.com/openai/NavierStokesAndEuler/blob/f9e8bc5b38b6e212696e8a30e3e91517af887bbd/lean-toolchain)
   - [Forced Navier–Stokes on ℝ³](https://github.com/openai/NavierStokesAndEuler/blob/f9e8bc5b38b6e212696e8a30e3e91517af887bbd/NavierStokes/ComparatorSolution.lean#L16) · [Forced periodic Navier–Stokes](https://github.com/openai/NavierStokesAndEuler/blob/f9e8bc5b38b6e212696e8a30e3e91517af887bbd/NavierStokes/ComparatorSolution.lean#L23) · [Euler singularity with compactly supported data](https://github.com/openai/NavierStokesAndEuler/blob/f9e8bc5b38b6e212696e8a30e3e91517af887bbd/Euler/Solution.lean#L43)
@@ -135,6 +141,7 @@
 
 ## Navier–Stokes and Euler · 流体力学与纳维–斯托克斯方程
 
+- [Counterexamples to Grad’s conjecture](https://github.com/lukasliehr/Grad-Conjecture/tree/1b2d0c1e8e06fbabd1c388f2c87238215c8bb0f7) · `lukasliehr/Grad-Conjecture` · [Lean 4.33.1](https://github.com/lukasliehr/Grad-Conjecture/blob/1b2d0c1e8e06fbabd1c388f2c87238215c8bb0f7/lean-toolchain)
 - [Escauriaza–Seregin–Šverák theorem](https://github.com/scottnarmstrong/EscauriazaSereginSverak/tree/ae1a0e46086b9b16179dea76b41da10b01845151) · `scottnarmstrong/EscauriazaSereginSverak` · [Lean 4.35.0-rc2](https://github.com/scottnarmstrong/EscauriazaSereginSverak/blob/ae1a0e46086b9b16179dea76b41da10b01845151/lean-toolchain)
 - [Forced Navier–Stokes and Euler equations](https://github.com/openai/NavierStokesAndEuler/tree/f9e8bc5b38b6e212696e8a30e3e91517af887bbd) · `openai/NavierStokesAndEuler` · [Lean 4.34.0-rc2](https://github.com/openai/NavierStokesAndEuler/blob/f9e8bc5b38b6e212696e8a30e3e91517af887bbd/lean-toolchain)
   - [Forced Navier–Stokes on ℝ³](https://github.com/openai/NavierStokesAndEuler/blob/f9e8bc5b38b6e212696e8a30e3e91517af887bbd/NavierStokes/ComparatorSolution.lean#L16) · [Forced periodic Navier–Stokes](https://github.com/openai/NavierStokesAndEuler/blob/f9e8bc5b38b6e212696e8a30e3e91517af887bbd/NavierStokes/ComparatorSolution.lean#L23) · [Euler singularity with compactly supported data](https://github.com/openai/NavierStokesAndEuler/blob/f9e8bc5b38b6e212696e8a30e3e91517af887bbd/Euler/Solution.lean#L43)

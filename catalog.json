@@ -268,6 +268,44 @@
     "links": []
   },
   {
+    "project": "PrimeGaps186",
+    "title": "Prime gaps at most 186 · conditional on three input axioms",
+    "topic": "Number theory",
+    "areas": [
+      "primes"
+    ],
+    "category": "number-theory",
+    "owner": "openai",
+    "repo": "https://github.com/openai/PrimeGaps186",
+    "root": "",
+    "rev": "61340d0b74163003b32756bb16e91d9209a5e330",
+    "kind": "project",
+    "lean": "4.34.0-rc2",
+    "url": "https://github.com/openai/PrimeGaps186/tree/61340d0b74163003b32756bb16e91d9209a5e330",
+    "toolchain": "https://github.com/openai/PrimeGaps186/blob/61340d0b74163003b32756bb16e91d9209a5e330/lean-toolchain",
+    "keywords": "prime gaps DHL Maynard 素数间隙",
+    "links": []
+  },
+  {
+    "project": "LongGapsBetweenPrimes",
+    "title": "Long gaps between primes",
+    "topic": "Number theory",
+    "areas": [
+      "primes"
+    ],
+    "category": "number-theory",
+    "owner": "openai",
+    "repo": "https://github.com/openai/LongGapsBetweenPrimes",
+    "root": "",
+    "rev": "03a1190d0bc5502d9f54eeb60ad3e45e22b0df0b",
+    "kind": "project",
+    "lean": "4.33.0",
+    "url": "https://github.com/openai/LongGapsBetweenPrimes/tree/03a1190d0bc5502d9f54eeb60ad3e45e22b0df0b",
+    "toolchain": "https://github.com/openai/LongGapsBetweenPrimes/blob/03a1190d0bc5502d9f54eeb60ad3e45e22b0df0b/lean-toolchain",
+    "keywords": "large prime gaps 素数大间隙",
+    "links": []
+  },
+  {
     "project": "formal-math / zeta23",
     "title": "Zeta zeros on the critical line · Alpöge and Furman",
     "topic": "Number theory",
@@ -810,6 +848,26 @@
     "url": "https://github.com/AxiomMath/TernaryPoly/tree/28679d7cad438a91a732422d4ab1b184ae17e532",
     "toolchain": "https://github.com/AxiomMath/TernaryPoly/blob/28679d7cad438a91a732422d4ab1b184ae17e532/lean-toolchain",
     "keywords": "",
+    "links": []
+  },
+  {
+    "project": "MazurTheorem",
+    "title": "Mazur’s torsion theorem · work in progress",
+    "topic": "Number theory",
+    "areas": [
+      "modular-forms",
+      "diophantine"
+    ],
+    "category": "number-theory",
+    "owner": "Vilin97",
+    "repo": "https://github.com/Vilin97/MazurTheorem",
+    "root": "",
+    "rev": "9327963d4ec14fba49c7b14b004fd00707ffc2e9",
+    "kind": "project",
+    "lean": "4.33.0-rc1",
+    "url": "https://github.com/Vilin97/MazurTheorem/tree/9327963d4ec14fba49c7b14b004fd00707ffc2e9",
+    "toolchain": "https://github.com/Vilin97/MazurTheorem/blob/9327963d4ec14fba49c7b14b004fd00707ffc2e9/lean-toolchain",
+    "keywords": "elliptic curve torsion Mazur 椭圆曲线 挠子群",
     "links": []
   },
   {
@@ -3047,6 +3105,25 @@
     "links": []
   },
   {
+    "project": "Anderson-Conjecture",
+    "title": "Weakly quasi-complete Noetherian local rings · Archon",
+    "topic": "Algebra and algebraic geometry",
+    "areas": [
+      "rings"
+    ],
+    "category": "algebra",
+    "owner": "frenzymath",
+    "repo": "https://github.com/frenzymath/Anderson-Conjecture",
+    "root": "",
+    "rev": "b8bd37b72ced46bb2d52fef583b8656a29019d3c",
+    "kind": "project",
+    "lean": "4.29.0-rc8",
+    "url": "https://github.com/frenzymath/Anderson-Conjecture/tree/b8bd37b72ced46bb2d52fef583b8656a29019d3c",
+    "toolchain": "https://github.com/frenzymath/Anderson-Conjecture/blob/b8bd37b72ced46bb2d52fef583b8656a29019d3c/lean-toolchain",
+    "keywords": "Anderson conjecture Noetherian local ring 诺特局部环",
+    "links": []
+  },
+  {
     "project": "fel-polynomial",
     "title": "Syzygies of numerical semigroups",
     "topic": "Algebra and algebraic geometry",
@@ -3848,6 +3925,25 @@
     "links": []
   },
   {
+    "project": "ray",
+    "title": "The Mandelbrot set is connected",
+    "topic": "Analysis and PDEs",
+    "areas": [
+      "complex"
+    ],
+    "category": "analysis",
+    "owner": "girving",
+    "repo": "https://github.com/girving/ray",
+    "root": "",
+    "rev": "75d38a904591d9ae222c5ee99952815ef07b60d9",
+    "kind": "project",
+    "lean": "4.35.0",
+    "url": "https://github.com/girving/ray/tree/75d38a904591d9ae222c5ee99952815ef07b60d9",
+    "toolchain": "https://github.com/girving/ray/blob/75d38a904591d9ae222c5ee99952815ef07b60d9/lean-toolchain",
+    "keywords": "Mandelbrot Böttcher complex dynamics 曼德博集合 复动力系统",
+    "links": []
+  },
+  {
     "project": "neumann-cosine-lean",
     "title": "Neumann cosine series and Laplacian",
     "topic": "Analysis and PDEs",
@@ -4273,6 +4369,26 @@
     "links": []
   },
   {
+    "project": "CoarseGraining",
+    "title": "Coarse-graining and stochastic homogenization of elliptic equations",
+    "topic": "Analysis and PDEs",
+    "areas": [
+      "pde",
+      "processes"
+    ],
+    "category": "analysis",
+    "owner": "scottnarmstrong",
+    "repo": "https://github.com/scottnarmstrong/CoarseGraining",
+    "root": "",
+    "rev": "310d1a6bab3ba2d398cdaffec32f3c9d4b5a24be",
+    "kind": "project",
+    "lean": "4.35.0-rc2",
+    "url": "https://github.com/scottnarmstrong/CoarseGraining/tree/310d1a6bab3ba2d398cdaffec32f3c9d4b5a24be",
+    "toolchain": "https://github.com/scottnarmstrong/CoarseGraining/blob/310d1a6bab3ba2d398cdaffec32f3c9d4b5a24be/lean-toolchain",
+    "keywords": "homogenization elliptic Armstrong Kuusi 随机均匀化 椭圆方程",
+    "links": []
+  },
+  {
     "project": "NavierStokesAndEuler",
     "title": "Forced Navier–Stokes and Euler equations",
     "topic": "Analysis and PDEs",
@@ -4361,6 +4477,25 @@
     "url": "https://github.com/uda-lab/leray-hopf/tree/e704400f2fb2f26b2ee7f4372c3e1ecbbc82f3dc",
     "toolchain": "https://github.com/uda-lab/leray-hopf/blob/e704400f2fb2f26b2ee7f4372c3e1ecbbc82f3dc/lean-toolchain",
     "keywords": "流体 纳维 斯托克斯",
+    "links": []
+  },
+  {
+    "project": "Grad-Conjecture",
+    "title": "Counterexamples to Grad’s conjecture",
+    "topic": "Analysis and PDEs",
+    "areas": [
+      "fluids"
+    ],
+    "category": "analysis",
+    "owner": "lukasliehr",
+    "repo": "https://github.com/lukasliehr/Grad-Conjecture",
+    "root": "",
+    "rev": "1b2d0c1e8e06fbabd1c388f2c87238215c8bb0f7",
+    "kind": "project",
+    "lean": "4.33.1",
+    "url": "https://github.com/lukasliehr/Grad-Conjecture/tree/1b2d0c1e8e06fbabd1c388f2c87238215c8bb0f7",
+    "toolchain": "https://github.com/lukasliehr/Grad-Conjecture/blob/1b2d0c1e8e06fbabd1c388f2c87238215c8bb0f7/lean-toolchain",
+    "keywords": "magnetohydrostatic MHD Grad 磁流体静力学",
     "links": []
   },
   {
@@ -4548,6 +4683,25 @@
     "url": "https://github.com/YaelDillies/chandra-furst-lipton/tree/3cead8ce96ea6bb448d24fd35e782bca8400cb0e",
     "toolchain": "https://github.com/YaelDillies/chandra-furst-lipton/blob/3cead8ce96ea6bb448d24fd35e782bca8400cb0e/lean-toolchain",
     "keywords": "",
+    "links": []
+  },
+  {
+    "project": "sum_product",
+    "title": "The sum–product conjecture fails over the reals · conditional on Martinet towers",
+    "topic": "Combinatorics and graphs",
+    "areas": [
+      "additive"
+    ],
+    "category": "combinatorics",
+    "owner": "mathlib-initiative",
+    "repo": "https://github.com/mathlib-initiative/sum_product",
+    "root": "",
+    "rev": "80e4127a67742659d521466204c6d2d7e0ca2b3f",
+    "kind": "project",
+    "lean": "4.31.0-rc1",
+    "url": "https://github.com/mathlib-initiative/sum_product/tree/80e4127a67742659d521466204c6d2d7e0ca2b3f",
+    "toolchain": "https://github.com/mathlib-initiative/sum_product/blob/80e4127a67742659d521466204c6d2d7e0ca2b3f/lean-toolchain",
+    "keywords": "sum-product Erdős–Szemerédi 和积猜想",
     "links": []
   },
   {
@@ -4830,6 +4984,26 @@
         "url": "https://github.com/plasma-ai/erdos-809/blob/bc0cc9f49a8e251f7468f0304c051832e635e791/Solution.lean#L16"
       }
     ]
+  },
+  {
+    "project": "4ct",
+    "title": "Four colour theorem",
+    "topic": "Combinatorics and graphs",
+    "areas": [
+      "coloring",
+      "graph"
+    ],
+    "category": "combinatorics",
+    "owner": "corun1024",
+    "repo": "https://github.com/corun1024/4ct",
+    "root": "",
+    "rev": "3db71e0a786a1f19be04c5266fe3d06fed216885",
+    "kind": "project",
+    "lean": "4.34.0-rc2",
+    "url": "https://github.com/corun1024/4ct/tree/3db71e0a786a1f19be04c5266fe3d06fed216885",
+    "toolchain": "https://github.com/corun1024/4ct/blob/3db71e0a786a1f19be04c5266fe3d06fed216885/lean-toolchain",
+    "keywords": "four color 四色定理",
+    "links": []
   },
   {
     "project": "formal-papers-2024",
@@ -5392,6 +5566,26 @@
     "links": []
   },
   {
+    "project": "erdos-unit-distance",
+    "title": "Erdős planar unit-distance conjecture disproof · conditional",
+    "topic": "Combinatorics and graphs",
+    "areas": [
+      "discrete-geometry",
+      "erdos"
+    ],
+    "category": "combinatorics",
+    "owner": "logical-intelligence",
+    "repo": "https://github.com/logical-intelligence/erdos-unit-distance",
+    "root": "",
+    "rev": "b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e",
+    "kind": "project",
+    "lean": "4.29.1",
+    "url": "https://github.com/logical-intelligence/erdos-unit-distance/tree/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e",
+    "toolchain": "https://github.com/logical-intelligence/erdos-unit-distance/blob/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e/lean-toolchain",
+    "keywords": "unit distance 单位距离",
+    "links": []
+  },
+  {
     "project": "lean-booleanfun",
     "title": "Analysis of Boolean functions",
     "topic": "Combinatorics and graphs",
@@ -5429,6 +5623,26 @@
     "url": "https://github.com/SamuelSchlesinger/sensitivity-conjecture/tree/9d2cff46ed11b43973a38d6150cf74dc8ab9a751",
     "toolchain": "https://github.com/SamuelSchlesinger/sensitivity-conjecture/blob/9d2cff46ed11b43973a38d6150cf74dc8ab9a751/lean-toolchain",
     "keywords": "敏感性猜想",
+    "links": []
+  },
+  {
+    "project": "symmetric-q-stability-lean",
+    "title": "Symmetric q-stability on the discrete cube",
+    "topic": "Combinatorics and graphs",
+    "areas": [
+      "boolean",
+      "information"
+    ],
+    "category": "combinatorics",
+    "owner": "google-research",
+    "repo": "https://github.com/google-research/symmetric-q-stability-lean",
+    "root": "",
+    "rev": "d891d0d792fccc54fb9d4cd7a61ac6756678141d",
+    "kind": "project",
+    "lean": "4.33.1",
+    "url": "https://github.com/google-research/symmetric-q-stability-lean/tree/d891d0d792fccc54fb9d4cd7a61ac6756678141d",
+    "toolchain": "https://github.com/google-research/symmetric-q-stability-lean/blob/d891d0d792fccc54fb9d4cd7a61ac6756678141d/lean-toolchain",
+    "keywords": "Courtade–Kumar noise stability Boolean functions 布尔函数 噪声稳定性",
     "links": []
   },
   {
@@ -5547,6 +5761,25 @@
     "links": []
   },
   {
+    "project": "sequencelib",
+    "title": "OEIS integer sequences",
+    "topic": "Combinatorics and graphs",
+    "areas": [
+      "sequences"
+    ],
+    "category": "combinatorics",
+    "owner": "provables",
+    "repo": "https://github.com/provables/sequencelib",
+    "root": "",
+    "rev": "dfb06c18bba196b5aa5bcb3725fe9d201fb9a61a",
+    "kind": "project",
+    "lean": "4.30.0",
+    "url": "https://github.com/provables/sequencelib/tree/dfb06c18bba196b5aa5bcb3725fe9d201fb9a61a",
+    "toolchain": "https://github.com/provables/sequencelib/blob/dfb06c18bba196b5aa5bcb3725fe9d201fb9a61a/lean-toolchain",
+    "keywords": "OEIS sequences 整数数列",
+    "links": []
+  },
+  {
     "project": "synthetic_euclid_4",
     "title": "Synthetic Euclidean geometry",
     "topic": "Geometry and topology",
@@ -5621,6 +5854,26 @@
     "url": "https://github.com/project-numina/LeanGeo/tree/9212b89ef0cb08adb049b32f6332a1f2b9e551ab",
     "toolchain": "https://github.com/project-numina/LeanGeo/blob/9212b89ef0cb08adb049b32f6332a1f2b9e551ab/lean-toolchain",
     "keywords": "",
+    "links": []
+  },
+  {
+    "project": "LeanEuclid",
+    "title": "Euclidean geometry benchmark · original repository",
+    "topic": "Geometry and topology",
+    "areas": [
+      "euclidean",
+      "benchmarks"
+    ],
+    "category": "geometry",
+    "owner": "loganrjmurphy",
+    "repo": "https://github.com/loganrjmurphy/LeanEuclid",
+    "root": "",
+    "rev": "33a72c0fa83914202532998a2e7b8771295c3cc7",
+    "kind": "benchmark",
+    "lean": "4.19.0",
+    "url": "https://github.com/loganrjmurphy/LeanEuclid/tree/33a72c0fa83914202532998a2e7b8771295c3cc7",
+    "toolchain": "https://github.com/loganrjmurphy/LeanEuclid/blob/33a72c0fa83914202532998a2e7b8771295c3cc7/lean-toolchain",
+    "keywords": "LeanEuclid autoformalization Euclid Elements 欧几里得 几何 基准",
     "links": []
   },
   {
@@ -5748,6 +6001,25 @@
         }
       }
     ]
+  },
+  {
+    "project": "11SquaresFormalized",
+    "title": "Optimal packing of eleven squares · native_decide certificates",
+    "topic": "Geometry and topology",
+    "areas": [
+      "packings"
+    ],
+    "category": "geometry",
+    "owner": "Queuingtheorydotcom",
+    "repo": "https://github.com/Queuingtheorydotcom/11SquaresFormalized",
+    "root": "",
+    "rev": "cdc746ed907d258057c283aeb6d077cb2c27e349",
+    "kind": "project",
+    "lean": "4.34.1",
+    "url": "https://github.com/Queuingtheorydotcom/11SquaresFormalized/tree/cdc746ed907d258057c283aeb6d077cb2c27e349",
+    "toolchain": "https://github.com/Queuingtheorydotcom/11SquaresFormalized/blob/cdc746ed907d258057c283aeb6d077cb2c27e349/lean-toolchain",
+    "keywords": "square packing 正方形装箱",
+    "links": []
   },
   {
     "project": "MovingSofa",
@@ -5963,6 +6235,26 @@
         "url": "https://github.com/project-numina/kakeya-3d/blob/a26427e3c2fcaf9f98694fbd0d4dd49e41dcf5e3/Unconditional/StickyFrostman.lean#L21"
       }
     ]
+  },
+  {
+    "project": "3d-sticky-kakeya",
+    "title": "Sticky Kakeya sets in three dimensions",
+    "topic": "Geometry and topology",
+    "areas": [
+      "incidence",
+      "fourier"
+    ],
+    "category": "geometry",
+    "owner": "M32026",
+    "repo": "https://github.com/M32026/3d-sticky-kakeya",
+    "root": "",
+    "rev": "f9d15cd69ba86ac70a3299413a2a78d763733b74",
+    "kind": "project",
+    "lean": "4.32.0-rc1",
+    "url": "https://github.com/M32026/3d-sticky-kakeya/tree/f9d15cd69ba86ac70a3299413a2a78d763733b74",
+    "toolchain": "https://github.com/M32026/3d-sticky-kakeya/blob/f9d15cd69ba86ac70a3299413a2a78d763733b74/lean-toolchain",
+    "keywords": "Kakeya Wang Zahl Assouad dimension 挂谷",
+    "links": []
   },
   {
     "project": "CoveringSpacesProject",
@@ -6210,6 +6502,66 @@
     "url": "https://github.com/urkud/SardMoreira/tree/14bc8a1eeaedb14f9ae95e125c95a5eb4f47f8c5",
     "toolchain": "https://github.com/urkud/SardMoreira/blob/14bc8a1eeaedb14f9ae95e125c95a5eb4f47f8c5/lean-toolchain",
     "keywords": "",
+    "links": []
+  },
+  {
+    "project": "HopfProblem",
+    "title": "Hopf problem · a complex structure on the six-sphere",
+    "topic": "Geometry and topology",
+    "areas": [
+      "manifolds"
+    ],
+    "category": "geometry",
+    "owner": "plby",
+    "repo": "https://github.com/plby/HopfProblem",
+    "root": "",
+    "rev": "9ac8a456b526527837d7082ff775213ca8bc9809",
+    "kind": "project",
+    "lean": "4.33.0",
+    "url": "https://github.com/plby/HopfProblem/tree/9ac8a456b526527837d7082ff775213ca8bc9809",
+    "toolchain": "https://github.com/plby/HopfProblem/blob/9ac8a456b526527837d7082ff775213ca8bc9809/lean-toolchain",
+    "keywords": "six-sphere S6 complex manifold Alpöge 六维球面 复结构",
+    "links": []
+  },
+  {
+    "project": "differential-geometry",
+    "title": "Differential geometry and Ricci flow",
+    "topic": "Geometry and topology",
+    "areas": [
+      "manifolds",
+      "pde"
+    ],
+    "category": "geometry",
+    "owner": "qinz1yang",
+    "repo": "https://github.com/qinz1yang/differential-geometry",
+    "root": "",
+    "rev": "260d78bde1734eea2c25ed8b015c254d680f481f",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/qinz1yang/differential-geometry/tree/260d78bde1734eea2c25ed8b015c254d680f481f",
+    "toolchain": "https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/lean-toolchain",
+    "keywords": "Riemannian Ricci flow 微分几何 里奇流",
+    "links": []
+  },
+  {
+    "project": "calabi-yau",
+    "title": "Calabi conjecture · Yau’s theorem",
+    "topic": "Geometry and topology",
+    "areas": [
+      "manifolds",
+      "pde",
+      "complex"
+    ],
+    "category": "geometry",
+    "owner": "wxkj99",
+    "repo": "https://github.com/wxkj99/calabi-yau",
+    "root": "",
+    "rev": "91b1ddf000c7028bc42ae6102eba0e2042eb37ff",
+    "kind": "project",
+    "lean": "4.34.1",
+    "url": "https://github.com/wxkj99/calabi-yau/tree/91b1ddf000c7028bc42ae6102eba0e2042eb37ff",
+    "toolchain": "https://github.com/wxkj99/calabi-yau/blob/91b1ddf000c7028bc42ae6102eba0e2042eb37ff/lean-toolchain",
+    "keywords": "Calabi Yau Monge–Ampère Kähler 卡拉比猜想",
     "links": []
   },
   {
@@ -6730,6 +7082,25 @@
     "links": []
   },
   {
+    "project": "Stat-Lean",
+    "title": "Statistical theory",
+    "topic": "Probability and statistics",
+    "areas": [
+      "statistics"
+    ],
+    "category": "probability",
+    "owner": "StatLean",
+    "repo": "https://github.com/StatLean/Stat-Lean",
+    "root": "",
+    "rev": "b972a0814e305fc132179660e3b2f9f1bfaf5b92",
+    "kind": "project",
+    "lean": "4.35.0",
+    "url": "https://github.com/StatLean/Stat-Lean/tree/b972a0814e305fc132179660e3b2f9f1bfaf5b92",
+    "toolchain": "https://github.com/StatLean/Stat-Lean/blob/b972a0814e305fc132179660e3b2f9f1bfaf5b92/lean-toolchain",
+    "keywords": "statistics estimation 统计理论",
+    "links": []
+  },
+  {
     "project": "SampCert",
     "title": "Differential privacy",
     "topic": "Probability and statistics",
@@ -6905,6 +7276,27 @@
     "url": "https://github.com/Robby955/FormalSLT/tree/6299afae8cbb86e97f5a2e852834907fe86afdb7",
     "toolchain": "https://github.com/Robby955/FormalSLT/blob/6299afae8cbb86e97f5a2e852834907fe86afdb7/lean-toolchain",
     "keywords": "统计学习理论 经验 Bernstein",
+    "links": []
+  },
+  {
+    "project": "lean-stat-learning-theory",
+    "title": "Statistical learning theory · empirical processes and minimax rates",
+    "topic": "Machine learning",
+    "areas": [
+      "learning-theory",
+      "concentration",
+      "statistics"
+    ],
+    "category": "learning",
+    "owner": "YuanheZ",
+    "repo": "https://github.com/YuanheZ/lean-stat-learning-theory",
+    "root": "",
+    "rev": "d0f506f0a695018265dccb33bcb05e2f5ca1c876",
+    "kind": "project",
+    "lean": "4.32.0",
+    "url": "https://github.com/YuanheZ/lean-stat-learning-theory/tree/d0f506f0a695018265dccb33bcb05e2f5ca1c876",
+    "toolchain": "https://github.com/YuanheZ/lean-stat-learning-theory/blob/d0f506f0a695018265dccb33bcb05e2f5ca1c876/lean-toolchain",
+    "keywords": "SLT Dudley entropy integral Gaussian concentration least squares 统计学习理论",
     "links": []
   },
   {
@@ -7373,6 +7765,25 @@
     "links": []
   },
   {
+    "project": "LeanEconomics",
+    "title": "Economic theory · Bewley–Huggett–Aiyagari equilibria",
+    "topic": "Optimization and applied mathematics",
+    "areas": [
+      "economics"
+    ],
+    "category": "applied",
+    "owner": "LeanEconomics",
+    "repo": "https://github.com/LeanEconomics/LeanEconomics",
+    "root": "",
+    "rev": "d349b23e5a3aa7c1c5b578d9f9e02c420aa05523",
+    "kind": "project",
+    "lean": "4.34.0",
+    "url": "https://github.com/LeanEconomics/LeanEconomics/tree/d349b23e5a3aa7c1c5b578d9f9e02c420aa05523",
+    "toolchain": "https://github.com/LeanEconomics/LeanEconomics/blob/d349b23e5a3aa7c1c5b578d9f9e02c420aa05523/lean-toolchain",
+    "keywords": "economics stationary equilibrium 经济学 均衡",
+    "links": []
+  },
+  {
     "project": "AgreeToDisagree",
     "title": "Aumann’s agreement theorem",
     "topic": "Optimization and applied mathematics",
@@ -7603,6 +8014,25 @@
     "url": "https://github.com/YnirPaz/PCF-Theory/tree/a9e00b838852da97ae5d1c6f94af14ea78a14317",
     "toolchain": "https://github.com/YnirPaz/PCF-Theory/blob/a9e00b838852da97ae5d1c6f94af14ea78a14317/lean-toolchain",
     "keywords": "",
+    "links": []
+  },
+  {
+    "project": "ConZF",
+    "title": "Consistency of ZF from excluded middle",
+    "topic": "Logic and foundations",
+    "areas": [
+      "sets"
+    ],
+    "category": "logic",
+    "owner": "digama0",
+    "repo": "https://github.com/digama0/ConZF",
+    "root": "",
+    "rev": "ac9f5938defe171bcdbef7e5469bc4a489392c17",
+    "kind": "project",
+    "lean": "4.34.0-rc2",
+    "url": "https://github.com/digama0/ConZF/tree/ac9f5938defe171bcdbef7e5469bc4a489392c17",
+    "toolchain": "https://github.com/digama0/ConZF/blob/ac9f5938defe171bcdbef7e5469bc4a489392c17/lean-toolchain",
+    "keywords": "ZF consistency set theory ZF一致性 集合论",
     "links": []
   },
   {
@@ -8226,6 +8656,27 @@
     "url": "https://github.com/mariovagomarzal/higher_category_theory/tree/0b24e2d7cfdec04e27a8b445abc8b8147282fe86",
     "toolchain": "https://github.com/mariovagomarzal/higher_category_theory/blob/0b24e2d7cfdec04e27a8b445abc8b8147282fe86/lean-toolchain",
     "keywords": "",
+    "links": []
+  },
+  {
+    "project": "topcat-model-category",
+    "title": "Model categories of topological spaces and simplicial sets",
+    "topic": "Logic and foundations",
+    "areas": [
+      "higher",
+      "categories",
+      "topology"
+    ],
+    "category": "logic",
+    "owner": "joelriou",
+    "repo": "https://github.com/joelriou/topcat-model-category",
+    "root": "",
+    "rev": "6c0c356fea469689fe76baeb47ba773460dfacee",
+    "kind": "project",
+    "lean": "4.25.0-rc2",
+    "url": "https://github.com/joelriou/topcat-model-category/tree/6c0c356fea469689fe76baeb47ba773460dfacee",
+    "toolchain": "https://github.com/joelriou/topcat-model-category/blob/6c0c356fea469689fe76baeb47ba773460dfacee/lean-toolchain",
+    "keywords": "Quillen model category simplicial sets 模型范畴 单纯集",
     "links": []
   },
   {
@@ -9306,6 +9757,46 @@
     "links": []
   },
   {
+    "project": "Lean-QIT",
+    "title": "Quantum information theory · channels, coding and higher-order maps",
+    "topic": "Mathematical physics",
+    "areas": [
+      "quantum-information",
+      "information"
+    ],
+    "category": "physics",
+    "owner": "QuAIR",
+    "repo": "https://github.com/QuAIR/Lean-QIT",
+    "root": "",
+    "rev": "8a931d4bda61ba503cfc0728704cfef5dedf2cff",
+    "kind": "project",
+    "lean": "4.34.0",
+    "url": "https://github.com/QuAIR/Lean-QIT/tree/8a931d4bda61ba503cfc0728704cfef5dedf2cff",
+    "toolchain": "https://github.com/QuAIR/Lean-QIT/blob/8a931d4bda61ba503cfc0728704cfef5dedf2cff/lean-toolchain",
+    "keywords": "quantum channels capacity superchannels 量子信息 量子信道",
+    "links": []
+  },
+  {
+    "project": "SIC-existence",
+    "title": "SIC-POVMs exist in every dimension",
+    "topic": "Mathematical physics",
+    "areas": [
+      "quantum-information",
+      "linear"
+    ],
+    "category": "physics",
+    "owner": "marozols",
+    "repo": "https://github.com/marozols/SIC-existence",
+    "root": "",
+    "rev": "91e3a438beb8dd4f580fd56195479981f0db49bd",
+    "kind": "project",
+    "lean": "4.34.1",
+    "url": "https://github.com/marozols/SIC-existence/tree/91e3a438beb8dd4f580fd56195479981f0db49bd",
+    "toolchain": "https://github.com/marozols/SIC-existence/blob/91e3a438beb8dd4f580fd56195479981f0db49bd/lean-toolchain",
+    "keywords": "SIC POVM Zauner equiangular lines 对称信息完备测量",
+    "links": []
+  },
+  {
     "project": "QHL-Lean",
     "title": "Quantum Hoare logic",
     "topic": "Mathematical physics",
@@ -9729,6 +10220,120 @@
     "links": []
   },
   {
+    "project": "batteries",
+    "title": "Batteries · extended standard library for Lean",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "libraries"
+    ],
+    "category": "collections",
+    "owner": "leanprover-community",
+    "repo": "https://github.com/leanprover-community/batteries",
+    "root": "",
+    "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+    "kind": "project",
+    "lean": "4.37.0",
+    "url": "https://github.com/leanprover-community/batteries/tree/18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+    "toolchain": "https://github.com/leanprover-community/batteries/blob/18769424d1fbdc9c879be31a1c59d2f3aa5622b1/lean-toolchain",
+    "keywords": "std4 standard library data structures 标准库",
+    "links": []
+  },
+  {
+    "project": "aesop",
+    "title": "Aesop · white-box proof search automation",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "libraries"
+    ],
+    "category": "collections",
+    "owner": "leanprover-community",
+    "repo": "https://github.com/leanprover-community/aesop",
+    "root": "",
+    "rev": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+    "kind": "project",
+    "lean": "4.37.0",
+    "url": "https://github.com/leanprover-community/aesop/tree/ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+    "toolchain": "https://github.com/leanprover-community/aesop/blob/ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2/lean-toolchain",
+    "keywords": "tactic automation proof search 自动化 证明搜索",
+    "links": []
+  },
+  {
+    "project": "duper",
+    "title": "Duper · superposition prover tactic",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "libraries"
+    ],
+    "category": "collections",
+    "owner": "leanprover-community",
+    "repo": "https://github.com/leanprover-community/duper",
+    "root": "",
+    "rev": "0958200fe25740c5a171bb2bf67559d631165d59",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/leanprover-community/duper/tree/0958200fe25740c5a171bb2bf67559d631165d59",
+    "toolchain": "https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/lean-toolchain",
+    "keywords": "ATP superposition tactic automation 自动定理证明",
+    "links": []
+  },
+  {
+    "project": "lean-auto",
+    "title": "Lean-auto · interface to external automated provers",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "libraries"
+    ],
+    "category": "collections",
+    "owner": "leanprover-community",
+    "repo": "https://github.com/leanprover-community/lean-auto",
+    "root": "",
+    "rev": "1b07c5c089785e5811165f2c67d11ec3ffb3e58c",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/leanprover-community/lean-auto/tree/1b07c5c089785e5811165f2c67d11ec3ffb3e58c",
+    "toolchain": "https://github.com/leanprover-community/lean-auto/blob/1b07c5c089785e5811165f2c67d11ec3ffb3e58c/lean-toolchain",
+    "keywords": "ATP SMT automation hammer 自动化",
+    "links": []
+  },
+  {
+    "project": "LeanHammer",
+    "title": "LeanHammer · premise selection with automated provers",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "libraries"
+    ],
+    "category": "collections",
+    "owner": "JOSHCLUNE",
+    "repo": "https://github.com/JOSHCLUNE/LeanHammer",
+    "root": "",
+    "rev": "93ab54b694b29352ac4a5862cd218a314c4501bd",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/JOSHCLUNE/LeanHammer/tree/93ab54b694b29352ac4a5862cd218a314c4501bd",
+    "toolchain": "https://github.com/JOSHCLUNE/LeanHammer/blob/93ab54b694b29352ac4a5862cd218a314c4501bd/lean-toolchain",
+    "keywords": "hammer premise selection ATP 自动化",
+    "links": []
+  },
+  {
+    "project": "lean-smt",
+    "title": "Lean-SMT · tactics for SMT solvers",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "libraries"
+    ],
+    "category": "collections",
+    "owner": "ufmg-smite",
+    "repo": "https://github.com/ufmg-smite/lean-smt",
+    "root": "",
+    "rev": "0377cb93f787805f8b39f1713e35bca1e6e25c24",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/ufmg-smite/lean-smt/tree/0377cb93f787805f8b39f1713e35bca1e6e25c24",
+    "toolchain": "https://github.com/ufmg-smite/lean-smt/blob/0377cb93f787805f8b39f1713e35bca1e6e25c24/lean-toolchain",
+    "keywords": "SMT cvc5 tactic automation 自动化",
+    "links": []
+  },
+  {
     "project": "ConvolutedProofs",
     "title": "Alternative proofs of elementary results",
     "topic": "Libraries and problem sets",
@@ -9924,6 +10529,25 @@
         "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/FermatLastTheorem.lean#L32"
       }
     ]
+  },
+  {
+    "project": "ten-proofs",
+    "title": "OpenAI ten advances · sphere packing, codes and non-sofic groups",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "papers"
+    ],
+    "category": "collections",
+    "owner": "openai",
+    "repo": "https://github.com/openai/ten-proofs",
+    "root": "",
+    "rev": "94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6",
+    "kind": "project",
+    "lean": "4.32.0",
+    "url": "https://github.com/openai/ten-proofs/tree/94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6",
+    "toolchain": "https://github.com/openai/ten-proofs/blob/94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6/lean-toolchain",
+    "keywords": "OpenAI ten proofs 十项进展",
+    "links": []
   },
   {
     "project": "erdos-public",
@@ -10126,6 +10750,86 @@
     "url": "https://github.com/project-numina/LeanTriathlon/tree/2aede4209c203ae9901eff870744e4b77dc6173f",
     "toolchain": "https://github.com/project-numina/LeanTriathlon/blob/2aede4209c203ae9901eff870744e4b77dc6173f/lean-toolchain",
     "keywords": "",
+    "links": []
+  },
+  {
+    "project": "PutnamBench",
+    "title": "PutnamBench · Putnam competition problems",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "benchmarks",
+      "competitions"
+    ],
+    "category": "collections",
+    "owner": "trishullab",
+    "repo": "https://github.com/trishullab/PutnamBench",
+    "root": "lean4",
+    "rev": "5fb50bbcdc24954889e571005dee91c199384360",
+    "kind": "benchmark",
+    "lean": "4.33.1",
+    "url": "https://github.com/trishullab/PutnamBench/tree/5fb50bbcdc24954889e571005dee91c199384360/lean4",
+    "toolchain": "https://github.com/trishullab/PutnamBench/blob/5fb50bbcdc24954889e571005dee91c199384360/lean4/lean-toolchain",
+    "keywords": "Putnam benchmark 普特南 基准",
+    "links": []
+  },
+  {
+    "project": "miniF2F-lean4",
+    "title": "miniF2F · olympiad-level problems in Lean 4",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "benchmarks",
+      "competitions"
+    ],
+    "category": "collections",
+    "owner": "yangky11",
+    "repo": "https://github.com/yangky11/miniF2F-lean4",
+    "root": "",
+    "rev": "5746b7d6c47855ce1294bed87329618ff7f1bc31",
+    "kind": "benchmark",
+    "lean": "4.24.0",
+    "url": "https://github.com/yangky11/miniF2F-lean4/tree/5746b7d6c47855ce1294bed87329618ff7f1bc31",
+    "toolchain": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/lean-toolchain",
+    "keywords": "miniF2F AIME AMC IMO benchmark 基准",
+    "links": []
+  },
+  {
+    "project": "ProofNet-lean4",
+    "title": "ProofNet · undergraduate textbook theorems",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "benchmarks"
+    ],
+    "category": "collections",
+    "owner": "rahul3613",
+    "repo": "https://github.com/rahul3613/ProofNet-lean4",
+    "root": "",
+    "rev": "6deae98b38954dadf732746d023e8be65c56f246",
+    "kind": "benchmark",
+    "lean": "4.20.0",
+    "url": "https://github.com/rahul3613/ProofNet-lean4/tree/6deae98b38954dadf732746d023e8be65c56f246",
+    "toolchain": "https://github.com/rahul3613/ProofNet-lean4/blob/6deae98b38954dadf732746d023e8be65c56f246/lean-toolchain",
+    "keywords": "ProofNet autoformalization benchmark 自动形式化 基准",
+    "links": []
+  },
+  {
+    "project": "CombiBench",
+    "title": "CombiBench · combinatorics problems",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "benchmarks",
+      "competitions",
+      "enumeration"
+    ],
+    "category": "collections",
+    "owner": "MoonshotAI",
+    "repo": "https://github.com/MoonshotAI/CombiBench",
+    "root": "lean",
+    "rev": "c67e4213597b1477351d9ef5ca37fb622084cc78",
+    "kind": "benchmark",
+    "lean": "4.24.0",
+    "url": "https://github.com/MoonshotAI/CombiBench/tree/c67e4213597b1477351d9ef5ca37fb622084cc78/lean",
+    "toolchain": "https://github.com/MoonshotAI/CombiBench/blob/c67e4213597b1477351d9ef5ca37fb622084cc78/lean/lean-toolchain",
+    "keywords": "combinatorics benchmark 组合 基准",
     "links": []
   }
 ]

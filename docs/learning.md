@@ -7,7 +7,7 @@
 
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/learning.json](../data/learning.json)
 
-- [Statistical learning and generalization · 统计学习与泛化界](#learning-theory) (7)
+- [Statistical learning and generalization · 统计学习与泛化界](#learning-theory) (8)
 - [Neural networks · 神经网络](#networks) (3)
 - [Reinforcement learning and control · 强化学习与控制](#rl) (3)
 
@@ -20,6 +20,7 @@
 - [Probability, statistics and learning theory](https://github.com/Lean-MoDS/StatsMLlib/tree/edcd3104f1eaf6b2eba9d2fc7ecb0f09aa7f606f) · `Lean-MoDS/StatsMLlib` · [Lean 4.35.0](https://github.com/Lean-MoDS/StatsMLlib/blob/edcd3104f1eaf6b2eba9d2fc7ecb0f09aa7f606f/lean-toolchain)
 - [Rademacher complexity and generalization bounds](https://github.com/auto-res/lean-rademacher/tree/db9f18714b0b9934553c37db1b41250462dc7faa) · `auto-res/lean-rademacher` · [Lean 4.32.0](https://github.com/auto-res/lean-rademacher/blob/db9f18714b0b9934553c37db1b41250462dc7faa/lean-toolchain)
 - [Statistical learning and empirical Bernstein inequalities](https://github.com/Robby955/FormalSLT/tree/6299afae8cbb86e97f5a2e852834907fe86afdb7) · `Robby955/FormalSLT` · [Lean 4.32.2](https://github.com/Robby955/FormalSLT/blob/6299afae8cbb86e97f5a2e852834907fe86afdb7/lean-toolchain)
+- [Statistical learning theory · empirical processes and minimax rates](https://github.com/YuanheZ/lean-stat-learning-theory/tree/d0f506f0a695018265dccb33bcb05e2f5ca1c876) · `YuanheZ/lean-stat-learning-theory` · [Lean 4.32.0](https://github.com/YuanheZ/lean-stat-learning-theory/blob/d0f506f0a695018265dccb33bcb05e2f5ca1c876/lean-toolchain)
 - [Estimation error in latent factor models](https://github.com/AxiomMath/LatentError/tree/7996b27ac9fc7d18a9899c947ce056c98e778101) · `AxiomMath/LatentError` · [Lean 4.28.0](https://github.com/AxiomMath/LatentError/blob/7996b27ac9fc7d18a9899c947ce056c98e778101/lean-toolchain)
 - [Principal component error in high-dimensional factor models](https://github.com/AxiomMath/PrincipalComponentError/tree/ac419e26b93ef95e3ef9826f29344540be25f6a5) · `AxiomMath/PrincipalComponentError` · [Lean 4.35.0-rc2](https://github.com/AxiomMath/PrincipalComponentError/blob/ac419e26b93ef95e3ef9826f29344540be25f6a5/lean-toolchain)
 

@@ -8,7 +8,7 @@
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/physics.json](../data/physics.json)
 
 - [Quantum mechanics and foundations · 量子力学与基础](#quantum) (4)
-- [Quantum information and many-body systems · 量子信息与多体系统](#quantum-information) (8)
+- [Quantum information and many-body systems · 量子信息与多体系统](#quantum-information) (10)
 - [Quantum algorithms and computing · 量子计算与算法](#quantum-computing) (7)
 - [Field theory and gauge theory · 场论与规范理论](#qft) (7)
 - [Mechanics and physical models · 经典力学与物理建模](#mechanics) (6)
@@ -31,6 +31,8 @@
 - [Absolutely maximally entangled states](https://github.com/zblore/fc-ame-12-5/tree/e8c1e58c7e4dd324868b6ed6a4ce59b103e2797f) · `zblore/fc-ame-12-5` · [Lean 4.35.0-rc3](https://github.com/zblore/fc-ame-12-5/blob/e8c1e58c7e4dd324868b6ed6a4ce59b103e2797f/lean-toolchain)
 - [Quantum error correction](https://github.com/QECLean/QECLean/tree/564bf7e82822d45e53a7b612715851c761840bc9) · `QECLean/QECLean` · [Lean 4.36.0-rc2](https://github.com/QECLean/QECLean/blob/564bf7e82822d45e53a7b612715851c761840bc9/lean-toolchain)
 - [Quantum information theory](https://github.com/Timeroot/Lean-QuantumInfo/tree/94d3fdd8458f2b63c6893d66b1dc62ee12263044) · `Timeroot/Lean-QuantumInfo` · [Lean 4.33.0](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/lean-toolchain)
+- [Quantum information theory · channels, coding and higher-order maps](https://github.com/QuAIR/Lean-QIT/tree/8a931d4bda61ba503cfc0728704cfef5dedf2cff) · `QuAIR/Lean-QIT` · [Lean 4.34.0](https://github.com/QuAIR/Lean-QIT/blob/8a931d4bda61ba503cfc0728704cfef5dedf2cff/lean-toolchain)
+- [SIC-POVMs exist in every dimension](https://github.com/marozols/SIC-existence/tree/91e3a438beb8dd4f580fd56195479981f0db49bd) · `marozols/SIC-existence` · [Lean 4.34.1](https://github.com/marozols/SIC-existence/blob/91e3a438beb8dd4f580fd56195479981f0db49bd/lean-toolchain)
 - [Single-qudit Clifford group](https://github.com/marozols/clifford-project/tree/b2d42aefdeef5bcc5f120598fea548fc9cf63e3c) · `marozols/clifford-project` · [Lean 4.31.0](https://github.com/marozols/clifford-project/blob/b2d42aefdeef5bcc5f120598fea548fc9cf63e3c/lean-toolchain)
 - [Tensor networks and matrix product states](https://github.com/LionSR/TNLean/tree/7e6de295be4ba18b89d8118b8fdb298b52eb9c3b) · `LionSR/TNLean` · [Lean 4.37.0-rc2](https://github.com/LionSR/TNLean/blob/7e6de295be4ba18b89d8118b8fdb298b52eb9c3b/lean-toolchain)
 - [Two-dimensional area law under a global spectral gap](https://github.com/AxiomMath/AreaLaw2D/tree/7768136b2e90d736e5de25a6d857b2ea4fdea7b2) · `AxiomMath/AreaLaw2D` · [Lean 4.33.0](https://github.com/AxiomMath/AreaLaw2D/blob/7768136b2e90d736e5de25a6d857b2ea4fdea7b2/lean-toolchain)

@@ -223,6 +223,14 @@
     "lean": "4.37.0-rc1"
   },
   {
+    "areas": ["statistics"],
+    "repo": "StatLean/Stat-Lean",
+    "title": "Statistical theory",
+    "rev": "b972a0814e305fc132179660e3b2f9f1bfaf5b92",
+    "lean": "4.35.0",
+    "keywords": "statistics estimation 统计理论"
+  },
+  {
     "areas": ["information", "statistics"],
     "repo": "leanprover/SampCert",
     "title": "Differential privacy",
