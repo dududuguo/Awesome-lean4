@@ -1,7 +1,7 @@
 <!-- Generated from topics.json and data/*.json with python code/awesome.py --readme -->
 # Reuse examples · 按用途找引理
 
-[All subjects](../README.md) · [中文目录](../readme_zh.md) · [搜索更多引理](usage.md#lemmas)
+[All subjects](../README.md) · [中文目录](../README_zh.md) · [搜索更多引理](usage.md#lemmas)
 
 Select a Lean name to read its statement. **See use** opens a proof that calls it at the same commit.
 

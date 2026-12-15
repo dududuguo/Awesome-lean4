@@ -1,6 +1,6 @@
 # Find an intermediate lemma · 查找中间引理
 
-[All subjects](../README.md) · [中文目录](../readme_zh.md) · [使用说明 / Guide](usage.md#lemmas)
+[All subjects](../README.md) · [中文目录](../README_zh.md) · [使用说明 / Guide](usage.md#lemmas)
 
 Start with the facts you already have and the next result you need.
 The catalog locates candidate projects. The optional source search looks inside

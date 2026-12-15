@@ -1,14 +1,15 @@
 # Using Awesome Lean 4 · 使用说明
 
-[Awesome Lean 4](../README.md) · [中文目录](../readme_zh.md) · [按团队查找](teams.md) · [收录规范](../CONTRIBUTING.md)
+[Awesome Lean 4](../README.md) · [中文目录](../README_zh.md) · [按团队查找](teams.md) · [收录规范](../CONTRIBUTING.md)
 
 | I want to… | 从这里开始 |
 | --- | --- |
-| Browse a research area | 打开[分类目录](../readme_zh.md)，例如[概率与统计](probability.md) → [随机矩阵](probability.md#random-matrices) |
+| Browse a research area | 打开[分类目录](../README_zh.md)，例如[概率与统计](probability.md) → [随机矩阵](probability.md#random-matrices) |
 | Find a team or a problem | 看[团队索引](teams.md)、[Erdős 题集](collections.md#erdos)或[数学竞赛](collections.md#competitions) |
 | See how a lemma is used | [按用途找引理](examples.md)，对照声明和同一版本中的实际调用 |
 | Search by keyword or Lean version | [离线搜索](#catalog) |
 | Find a lemma from its hypotheses and conclusion | [按前提和结论搜源码](#lemmas) · [完整示例](lemmas.md) |
+| Choose a Lean MCP server | [按用途查找 MCP 工具](mcp.md) · [搜索命令](#mcp) |
 | Connect an AI agent | [读取 JSON 索引](#agents) |
 
 **Browsing needs no setup.** Each project title opens a source snapshot. Its Lean version links to the toolchain file. Selected results link to individual declarations.
@@ -78,6 +79,20 @@ Use `--checkout` when the project has no selected links or the quick scan misses
 
 `--checkout` 读取本地 Git 对象，不切换工作分支。`--path` 相对于项目根目录。两种模式都只做源码检索，不运行 Lean。未命中时先减少 `--given` 条件，再换同义符号或扩大范围。
 
+<a name="mcp"></a>
+
+## Lean MCP servers · 查找工具
+
+[Browse by task](mcp.md) or search the [MCP catalog](../data/tools/mcp.json) by tool name, use case or repository owner. These commands search metadata only.
+
+```sh
+python code/awesome.py mcp 依赖分析
+python code/awesome.py --kind mcp search_shape
+python code/awesome.py --kind mcp --owner leanprover
+```
+
+`setup` 指向固定版本的配置文档，`entry` 是上游入口，`tools` 列出代表性工具。查询不会安装或启动服务。
+
 <a name="agents"></a>
 
 ## For AI agents · 读取 JSON 索引
@@ -90,3 +105,15 @@ Use `--checkout` when the project has no selected links or the quick scan misses
 给 AI 的示例任务可以这样写。
 
 > 从集中不等式方向找独立有界随机变量求和的次高斯矩母函数界。优先查精选声明，再按前提和结论检索候选仓库。返回 Lean 版本、声明名、源码链接、还需补充的假设和一个调用位置。若未命中，请注明查过哪些文件。
+
+<a name="sources"></a>
+
+## Sources and maintenance · 来源与维护
+
+Project discovery draws on the [Reservoir index](https://github.com/leanprover/reservoir-index/tree/eb0ab9db96136db121cf71a09c793353e4ab33f3), the [Lean community list](https://leanprover-community.github.io/lean_projects.html) and [formalization-corpus](https://github.com/dzackgarza/formalization-corpus/blob/c0ad339d4fc38bd952ad34bc6943c71102e72f97/sources.tsv). Linked projects retain their own licenses.
+
+```sh
+python code/awesome.py --readme
+python code/awesome.py --check
+python -B -m unittest discover -s code
+```

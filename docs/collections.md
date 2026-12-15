@@ -3,7 +3,7 @@
 
 # Libraries and problem sets · 综合数学库与题集
 
-[All subjects](../README.md) · [中文目录](../readme_zh.md) · [By team](teams.md) · [使用说明 / Guide](usage.md)
+[All subjects](../README.md) · [中文目录](../README_zh.md) · [By team](teams.md) · [使用说明 / Guide](usage.md)
 
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/collections.json](../data/collections.json)
 

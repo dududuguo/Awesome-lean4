@@ -5,7 +5,7 @@
 
 这里按数学领域整理了 Lean 4 数学库和形式化项目。你可以直接查看定理的源码，也可以[看别人如何在证明中使用引理](docs/examples.md)。
 
-[English](README.md) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · [更新日志](CHANGELOG.md) · [提交你的仓库](CONTRIBUTING.md)
+[English](README.md) · [Lean MCP 工具](docs/mcp.md) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · [更新日志](CHANGELOG.md) · [提交你的仓库](CONTRIBUTING.md)
 
 ## 数学领域
 

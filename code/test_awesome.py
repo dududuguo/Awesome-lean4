@@ -6,6 +6,7 @@ from urllib.parse import urlsplit
 from awesome import pages
 from catalog import AREAS, ROOT, TOPICS, projects, search
 from find_lemmas import match_card, path_in_root
+from mcp_index import GROUPS, search_servers, servers
 
 
 class LemmaTest(unittest.TestCase):
@@ -68,15 +69,29 @@ class CatalogTest(unittest.TestCase):
         guide = (ROOT / "docs/usage.md").read_text(encoding="utf-8")
         self.assertNotIn("docs/usage.md", self.outputs)
         self.assertNotIn("CHANGELOG.md", self.outputs)
-        for name, other in (("README.md", "readme_zh.md"), ("readme_zh.md", "README.md")):
+        for name, other in (("README.md", "README_zh.md"), ("README_zh.md", "README.md")):
             index = self.outputs[name]
             self.assertIn(f"]({other})", index)
             self.assertIn("](docs/usage.md)", index)
+            self.assertIn("](docs/mcp.md)", index)
             self.assertIn("](CHANGELOG.md)", index)
             self.assertIn(f"](../{name})", guide)
             for command in ("python code/awesome.py", "python code/find_lemmas.py"):
                 self.assertNotIn(command, re.sub(r"<!--.*?-->", "", index))
                 self.assertIn(command, guide)
+
+    def test_mcp_directory_and_queries(self):
+        entries = list(servers())
+        self.assertEqual({e["group"] for e in entries}, set(GROUPS))
+        page = self.outputs["docs/mcp.md"]
+        for entry in entries:
+            self.assertEqual(page.count(f"]({entry['setup']})"), 1)
+            self.assertIn(f"/blob/{entry['rev']}/", entry["setup"])
+            self.assertIn(entry, list(search_servers([entry["repo"]])))
+        self.assertEqual([s["repo"] for s in search_servers(["search_shape"], "dududuguo")],
+                         ["dududuguo/lean-local-search-mcp"])
+        self.assertTrue(list(search_servers(["依赖分析"])))
+        self.assertFalse(list(search_servers(["no-such-lean-mcp-server-here"])))
 
     def test_examples_pair_declarations_with_calls(self):
         page = self.outputs["docs/examples.md"]
@@ -102,7 +117,7 @@ class CatalogTest(unittest.TestCase):
 
     def test_all_areas_from_both_languages(self):
         english = self.outputs["README.md"]
-        chinese = self.outputs["readme_zh.md"]
+        chinese = self.outputs["README_zh.md"]
         for slug, area in AREAS.items():
             path = f"docs/{area['topic']}.md"
             self.assertIn(f"[{area['title']}]({path}#{slug})", english)

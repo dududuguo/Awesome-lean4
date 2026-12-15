@@ -3,7 +3,7 @@
 
 # Machine learning · 机器学习
 
-[All subjects](../README.md) · [中文目录](../readme_zh.md) · [By team](teams.md) · [使用说明 / Guide](usage.md)
+[All subjects](../README.md) · [中文目录](../README_zh.md) · [By team](teams.md) · [使用说明 / Guide](usage.md)
 
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/learning.json](../data/learning.json)
 
