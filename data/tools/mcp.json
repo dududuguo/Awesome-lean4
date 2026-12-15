@@ -22,6 +22,17 @@
     "guide": "docs/mcp-server.md#L44"
   },
   {
+    "repo": "BeaconLight-Research/beaconlight-math-mcp",
+    "rev": "03b625cbf0c66cb1c20f9251cb594b993101ca78",
+    "group": "search",
+    "mode": "hybrid",
+    "title": "Search BeaconLight preprints and Lean theorems, with signatures, source paths and line numbers",
+    "zh": "检索 BeaconLight 的预印本和 Lean 定理，查看声明签名、文件路径与行号",
+    "tools": ["search_lean_theorems", "search_papers", "get_paper"],
+    "entry": "npx -y @beaconlight-research/math-mcp",
+    "guide": "README.md#L27"
+  },
+  {
     "repo": "CriticalLine/lean-mathlib-docs-mcp",
     "rev": "313e56f327c50716ca2dd24978abf1a2d3f624d7",
     "group": "search",

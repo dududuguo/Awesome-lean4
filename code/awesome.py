@@ -6,7 +6,7 @@ import re
 import sys
 
 from catalog import AREAS, ROOT, TEAMS, TOPICS, normalize, projects, search
-from mcp_index import directory as mcp_directory, search_servers
+from mcp_index import directory as mcp_directory, overview as mcp_overview, search_servers
 
 HEADER = "<!-- Generated from topics.json and data/*.json with python code/awesome.py --readme -->"
 
@@ -116,13 +116,13 @@ def homepage(lang):
     if lang == "zh":
         intro = ("这里按数学领域整理了 Lean 4 数学库和形式化项目。"
                  "你可以直接查看定理的源码，也可以[看别人如何在证明中使用引理](docs/examples.md)。")
-        nav = ("[English](README.md) · [Lean MCP 工具](docs/mcp.md) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · "
+        nav = ("[English](README.md) · [Lean MCP 工具](#lean-mcp-工具) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · "
                "[更新日志](CHANGELOG.md) · [提交你的仓库](CONTRIBUTING.md)")
         subjects_heading, teams_heading = "数学领域", "团队"
     else:
         intro = ("A collection of mathematical libraries and proofs in Lean 4, organized by topic. "
                  "Jump to a theorem’s source or [see how a lemma is used in another proof](docs/examples.md).")
-        nav = ("[简体中文](README_zh.md) · [Lean MCP servers](docs/mcp.md) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · "
+        nav = ("[简体中文](README_zh.md) · [Lean MCP servers](#lean-mcp-servers) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · "
                "[Changelog](CHANGELOG.md) · [Add your project](CONTRIBUTING.md)")
         subjects_heading, teams_heading = "Subjects", "Teams"
     return markdown([
@@ -130,7 +130,8 @@ def homepage(lang):
         "[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) "
         "[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)",
         "", intro, "", nav, "",
-        f"## {subjects_heading}", "", *topic_table(lang), "", f"## {teams_heading}", "", teams,
+        f"## {subjects_heading}", "", *topic_table(lang), "",
+        *mcp_overview(lang), "", f"## {teams_heading}", "", teams,
     ])
 
 

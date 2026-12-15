@@ -5,7 +5,7 @@
 
 A collection of mathematical libraries and proofs in Lean 4, organized by topic. Jump to a theorem’s source or [see how a lemma is used in another proof](docs/examples.md).
 
-[简体中文](README_zh.md) · [Lean MCP servers](docs/mcp.md) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · [Changelog](CHANGELOG.md) · [Add your project](CONTRIBUTING.md)
+[简体中文](README_zh.md) · [Lean MCP servers](#lean-mcp-servers) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · [Changelog](CHANGELOG.md) · [Add your project](CONTRIBUTING.md)
 
 ## Subjects
 
@@ -23,6 +23,20 @@ A collection of mathematical libraries and proofs in Lean 4, organized by topic.
 | **[Theoretical computer science](docs/computation.md)** | [Algorithms and data structures](docs/computation.md#algorithms) · [Complexity and lower bounds](docs/computation.md#complexity) · [Automata and formal languages](docs/computation.md#automata) · [Cryptography](docs/computation.md#crypto) · [Proof systems and certificates](docs/computation.md#proof-systems) · [Distributed and concurrent systems](docs/computation.md#distributed) |
 | **[Mathematical physics](docs/physics.md)** | [Quantum mechanics and foundations](docs/physics.md#quantum) · [Quantum information and many-body systems](docs/physics.md#quantum-information) · [Quantum algorithms and computing](docs/physics.md#quantum-computing) · [Field theory and gauge theory](docs/physics.md#qft) · [Mechanics and physical models](docs/physics.md#mechanics) |
 | **[Libraries and problem sets](docs/collections.md)** | [General libraries](docs/collections.md#libraries) · [Research papers and collections](docs/collections.md#papers) · [Erdős problems](docs/collections.md#erdos) · [IMO and Putnam](docs/collections.md#competitions) · [Conjectures and benchmarks](docs/collections.md#benchmarks) |
+
+## Lean MCP servers
+
+Choose a server to open its repository or a task for [setup instructions and available tools](docs/mcp.md).
+
+| Task | MCP servers |
+| --- | --- |
+| **[Find theorems and source](docs/mcp.md#search)** | [dududuguo/lean-local-search-mcp](https://github.com/dududuguo/lean-local-search-mcp) · [lean-explore/lean-explore](https://github.com/lean-explore/lean-explore) · [BeaconLight-Research/beaconlight-math-mcp](https://github.com/BeaconLight-Research/beaconlight-math-mcp) · [CriticalLine/lean-mathlib-docs-mcp](https://github.com/CriticalLine/lean-mathlib-docs-mcp) · [StatLean/Stoogle](https://github.com/StatLean/Stoogle) · [magicknight/lean-pathfinder](https://github.com/magicknight/lean-pathfinder) · [Archerkattri/mathlas](https://github.com/Archerkattri/mathlas) |
+| **[Trace dependencies](docs/mcp.md#dependencies)** | [optsuite/lean-tools-mcp](https://github.com/optsuite/lean-tools-mcp) · [iiis-lean/lean-mcp-toolkit](https://github.com/iiis-lean/lean-mcp-toolkit) · [Knuckles-Team/lean-mcp](https://github.com/Knuckles-Team/lean-mcp) |
+| **[Inspect goals and try tactics](docs/mcp.md#interactive)** | [oOo0oOo/lean-lsp-mcp](https://github.com/oOo0oOo/lean-lsp-mcp) · [leanprover/lean-beam](https://github.com/leanprover/lean-beam) · [epfl-lara/LeanProbe](https://github.com/epfl-lara/LeanProbe) · [jcreinhold/lean-host-mcp](https://github.com/jcreinhold/lean-host-mcp) · [r-irbe/lean4-lsp-mcp](https://github.com/r-irbe/lean4-lsp-mcp) · [RIvance/lean4-mcp](https://github.com/RIvance/lean4-mcp) · [richard-schmidt/LeanMCP](https://github.com/richard-schmidt/LeanMCP) |
+| **[Check files and automate proofs](docs/mcp.md#automation)** | [padieul/lean-proof-auto-mcp](https://github.com/padieul/lean-proof-auto-mcp) · [Linyxus/lean4check](https://github.com/Linyxus/lean4check) · [HyoAkira/lean-mcp](https://github.com/HyoAkira/lean-mcp) |
+| **[Notebooks and learning](docs/mcp.md#notebooks)** | [Verilean/xeus-lean](https://github.com/Verilean/xeus-lean) · [wxyshihxs/lean4-mcp](https://github.com/wxyshihxs/lean4-mcp) |
+| **[Submit proof jobs](docs/mcp.md#remote)** | [AxiomMath/axle-mcp-server](https://github.com/AxiomMath/axle-mcp-server) · [Axiomatic-AI/ax-prover-base-mcp](https://github.com/Axiomatic-AI/ax-prover-base-mcp) · [sandraschi/leanforge-mcp](https://github.com/sandraschi/leanforge-mcp) |
+| **[Aristotle adapters](docs/mcp.md#adapters)** | [gleachkr/aristotle-mcp](https://github.com/gleachkr/aristotle-mcp) · [septract/lean-aristotle-mcp](https://github.com/septract/lean-aristotle-mcp) |
 
 ## Teams
 

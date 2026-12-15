@@ -25,6 +25,9 @@ Choose a task, then open **Setup** for the upstream instructions at the indexed 
 - **[lean-explore/lean-explore](https://github.com/lean-explore/lean-explore)** · Hybrid / 混合 · [Setup / 配置](https://github.com/lean-explore/lean-explore/blob/6cfbc6303a1992169003c53323d5adfa514c1e0a/docs/mcp-server.md#L44)
   - Find a result by description, then retrieve its source and dependencies · 用自然语言找定理，再查源码和依赖，可选本地索引或托管 API
   - `search_summary` · `get_source_link` · `get_dependencies`
+- **[BeaconLight-Research/beaconlight-math-mcp](https://github.com/BeaconLight-Research/beaconlight-math-mcp)** · Hybrid / 混合 · [Setup / 配置](https://github.com/BeaconLight-Research/beaconlight-math-mcp/blob/03b625cbf0c66cb1c20f9251cb594b993101ca78/README.md#L27)
+  - Search BeaconLight preprints and Lean theorems, with signatures, source paths and line numbers · 检索 BeaconLight 的预印本和 Lean 定理，查看声明签名、文件路径与行号
+  - `search_lean_theorems` · `search_papers` · `get_paper`
 - **[CriticalLine/lean-mathlib-docs-mcp](https://github.com/CriticalLine/lean-mathlib-docs-mcp)** · Local / 本地 · [Setup / 配置](https://github.com/CriticalLine/lean-mathlib-docs-mcp/blob/313e56f327c50716ca2dd24978abf1a2d3f624d7/README.md#L74)
   - Look up Mathlib notation and names in a documentation index · 按符号、名称检索 Mathlib 文档，按结论搜索需额外的 docgen 数据
   - `search_declaration` · `search_by_notation` · `search_by_conclusion`

@@ -93,6 +93,19 @@ class CatalogTest(unittest.TestCase):
         self.assertTrue(list(search_servers(["依赖分析"])))
         self.assertFalse(list(search_servers(["no-such-lean-mcp-server-here"])))
 
+    def test_homepages_show_all_mcp_servers_by_task(self):
+        entries = list(servers())
+        for filename, column in (("README.md", 0), ("README_zh.md", 1)):
+            page = self.outputs[filename]
+            for group, label in GROUPS.items():
+                task = label.split(" · ")[column]
+                link = f"[{task}](docs/mcp.md#{group})"
+                row, = [line for line in page.splitlines() if link in line]
+                for entry in entries:
+                    server = f"[{entry['repo']}]({entry['url']})"
+                    self.assertEqual(server in row, entry["group"] == group)
+                    self.assertEqual(page.count(server), 1)
+
     def test_examples_pair_declarations_with_calls(self):
         page = self.outputs["docs/examples.md"]
         examples = self.find(kind="examples")

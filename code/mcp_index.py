@@ -46,6 +46,29 @@ def search_servers(words, owner=None):
             yield row
 
 
+def overview(lang):
+    """Show every server on both homepages, grouped by the task it supports."""
+    rows = list(servers())
+    if lang == "zh":
+        yield "## Lean MCP 工具"
+        yield ""
+        yield "点击工具名打开项目，点击用途查看[配置说明和可调用的工具](docs/mcp.md)。"
+        yield ""
+        yield "| 用途 | MCP 服务 |"
+    else:
+        yield "## Lean MCP servers"
+        yield ""
+        yield "Choose a server to open its repository or a task for [setup instructions and available tools](docs/mcp.md)."
+        yield ""
+        yield "| Task | MCP servers |"
+    yield "| --- | --- |"
+    for key, title in GROUPS.items():
+        en, zh = title.split(" · ", 1)
+        label = zh if lang == "zh" else en
+        links = " · ".join(f"[{row['repo']}]({row['url']})" for row in rows if row["group"] == key)
+        yield f"| **[{label}](docs/mcp.md#{key})** | {links} |"
+
+
 def directory():
     rows = list(servers())
     lines = [

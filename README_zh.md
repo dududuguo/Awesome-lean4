@@ -5,7 +5,7 @@
 
 这里按数学领域整理了 Lean 4 数学库和形式化项目。你可以直接查看定理的源码，也可以[看别人如何在证明中使用引理](docs/examples.md)。
 
-[English](README.md) · [Lean MCP 工具](docs/mcp.md) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · [更新日志](CHANGELOG.md) · [提交你的仓库](CONTRIBUTING.md)
+[English](README.md) · [Lean MCP 工具](#lean-mcp-工具) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · [更新日志](CHANGELOG.md) · [提交你的仓库](CONTRIBUTING.md)
 
 ## 数学领域
 
@@ -23,6 +23,20 @@
 | **[理论计算机科学](docs/computation.md)** | [算法与数据结构](docs/computation.md#algorithms) · [计算复杂性与下界](docs/computation.md#complexity) · [自动机与形式语言](docs/computation.md#automata) · [密码学](docs/computation.md#crypto) · [证明系统与证书](docs/computation.md#proof-systems) · [分布式与并发系统](docs/computation.md#distributed) |
 | **[数学物理](docs/physics.md)** | [量子力学与基础](docs/physics.md#quantum) · [量子信息与多体系统](docs/physics.md#quantum-information) · [量子计算与算法](docs/physics.md#quantum-computing) · [场论与规范理论](docs/physics.md#qft) · [经典力学与物理建模](docs/physics.md#mechanics) |
 | **[综合数学库与题集](docs/collections.md)** | [综合数学库](docs/collections.md#libraries) · [论文与研究成果集](docs/collections.md#papers) · [埃尔德什问题](docs/collections.md#erdos) · [数学竞赛与奥赛](docs/collections.md#competitions) · [猜想与基准题集](docs/collections.md#benchmarks) |
+
+## Lean MCP 工具
+
+点击工具名打开项目，点击用途查看[配置说明和可调用的工具](docs/mcp.md)。
+
+| 用途 | MCP 服务 |
+| --- | --- |
+| **[定理检索](docs/mcp.md#search)** | [dududuguo/lean-local-search-mcp](https://github.com/dududuguo/lean-local-search-mcp) · [lean-explore/lean-explore](https://github.com/lean-explore/lean-explore) · [BeaconLight-Research/beaconlight-math-mcp](https://github.com/BeaconLight-Research/beaconlight-math-mcp) · [CriticalLine/lean-mathlib-docs-mcp](https://github.com/CriticalLine/lean-mathlib-docs-mcp) · [StatLean/Stoogle](https://github.com/StatLean/Stoogle) · [magicknight/lean-pathfinder](https://github.com/magicknight/lean-pathfinder) · [Archerkattri/mathlas](https://github.com/Archerkattri/mathlas) |
+| **[依赖分析](docs/mcp.md#dependencies)** | [optsuite/lean-tools-mcp](https://github.com/optsuite/lean-tools-mcp) · [iiis-lean/lean-mcp-toolkit](https://github.com/iiis-lean/lean-mcp-toolkit) · [Knuckles-Team/lean-mcp](https://github.com/Knuckles-Team/lean-mcp) |
+| **[交互证明](docs/mcp.md#interactive)** | [oOo0oOo/lean-lsp-mcp](https://github.com/oOo0oOo/lean-lsp-mcp) · [leanprover/lean-beam](https://github.com/leanprover/lean-beam) · [epfl-lara/LeanProbe](https://github.com/epfl-lara/LeanProbe) · [jcreinhold/lean-host-mcp](https://github.com/jcreinhold/lean-host-mcp) · [r-irbe/lean4-lsp-mcp](https://github.com/r-irbe/lean4-lsp-mcp) · [RIvance/lean4-mcp](https://github.com/RIvance/lean4-mcp) · [richard-schmidt/LeanMCP](https://github.com/richard-schmidt/LeanMCP) |
+| **[检查与自动化](docs/mcp.md#automation)** | [padieul/lean-proof-auto-mcp](https://github.com/padieul/lean-proof-auto-mcp) · [Linyxus/lean4check](https://github.com/Linyxus/lean4check) · [HyoAkira/lean-mcp](https://github.com/HyoAkira/lean-mcp) |
+| **[笔记本与学习](docs/mcp.md#notebooks)** | [Verilean/xeus-lean](https://github.com/Verilean/xeus-lean) · [wxyshihxs/lean4-mcp](https://github.com/wxyshihxs/lean4-mcp) |
+| **[证明任务](docs/mcp.md#remote)** | [AxiomMath/axle-mcp-server](https://github.com/AxiomMath/axle-mcp-server) · [Axiomatic-AI/ax-prover-base-mcp](https://github.com/Axiomatic-AI/ax-prover-base-mcp) · [sandraschi/leanforge-mcp](https://github.com/sandraschi/leanforge-mcp) |
+| **[第三方适配器](docs/mcp.md#adapters)** | [gleachkr/aristotle-mcp](https://github.com/gleachkr/aristotle-mcp) · [septract/lean-aristotle-mcp](https://github.com/septract/lean-aristotle-mcp) |
 
 ## 团队
 
