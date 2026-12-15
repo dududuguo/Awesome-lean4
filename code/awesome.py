@@ -108,7 +108,7 @@ def topic_table(lang):
     for key, info in TOPICS.items():
         page = f"docs/{key}.md"
         links = " · ".join(f"[{a[lang]}]({page}#{slug})" for slug, a in info["areas"].items())
-        yield f"| **[{info[lang]}]({page})** | {links} |"
+        yield f"| **{info[lang]}** | {links} |"
 
 
 def homepage(lang):

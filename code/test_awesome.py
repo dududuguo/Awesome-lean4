@@ -131,6 +131,9 @@ class CatalogTest(unittest.TestCase):
     def test_all_areas_from_both_languages(self):
         english = self.outputs["README.md"]
         chinese = self.outputs["README_zh.md"]
+        for topic in TOPICS.values():
+            self.assertIn(f"| **{topic['title']}** |", english)
+            self.assertIn(f"| **{topic['zh']}** |", chinese)
         for slug, area in AREAS.items():
             path = f"docs/{area['topic']}.md"
             self.assertIn(f"[{area['title']}]({path}#{slug})", english)

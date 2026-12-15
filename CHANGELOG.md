@@ -9,3 +9,4 @@
 - 新增 [Lean MCP 工具目录](docs/mcp.md)，按用途收录 26 个服务，支持中英文关键词和工具名检索。
 - 中文首页改名为 [README_zh.md](README_zh.md)，投稿页新增可直接交给 Agent 的提示词。
 - 中英文首页按用途列出全部 Lean MCP 服务，新增 [BeaconLight 数学检索](docs/mcp.md#search)。
+- 中英文首页移除学科名称上的链接，保留各研究方向的直达链接。
