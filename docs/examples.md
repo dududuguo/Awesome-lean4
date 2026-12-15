@@ -7,18 +7,29 @@ Select a Lean name to read its statement. **See use** opens a proof that calls i
 
 点声明名看需要满足的假设，点**看用法**看其他证明怎样传参或改写目标。
 
-[Number theory / 数论](#number-theory) · [Analysis and PDEs / 分析与偏微分方程](#analysis) · [Combinatorics and graphs / 组合与图论](#combinatorics) · [Geometry and topology / 几何与拓扑](#geometry) · [Probability and statistics / 概率与统计](#probability)
+[Number theory / 数论](#number-theory) · [Algebra and algebraic geometry / 代数与代数几何](#algebra) · [Analysis and PDEs / 分析与偏微分方程](#analysis) · [Combinatorics and graphs / 组合与图论](#combinatorics) · [Geometry and topology / 几何与拓扑](#geometry) · [Probability and statistics / 概率与统计](#probability)
 
 <a name="number-theory"></a>
 
 ## Number theory · 数论
 
+- **Combine an Ackermann bound with the other bounds for cosets** · 将阿克曼界与其他界合并，得到陪集上的有效法尔廷斯定理
+  - [`w601852.w314313`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/EffectiveFaltingsCosetsProved.lean#L208) · [See use / 看用法](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/EffectiveFaltingsCosetsProved.lean#L215) · [alpoge-dec14 / project-05](https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05) · [Lean 4.34.1](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/lean-toolchain)
+- **Derive the joint statement from effective Mordell** · 用有效莫德尔定理推出联合命题
+  - [`w739354.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveMordellProved.lean#L20) · [See use / 看用法](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveMordellProved.lean#L23) · [alpoge-dec14 / project-03](https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03) · [Lean 4.34.1](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/lean-toolchain)
 - **Factor an element into a uniformizer power and a unit** · 把非零元分解为一致化元的幂与单位的乘积
   - [`IsDedekindDomain.HeightOneSpectrum.adicCompletion.eq_pow_uniformizer_mul_unit`](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/FLT/DedekindDomain/AdicValuation.lean#L498) · [See use / 看用法](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/FLT/DedekindDomain/AdicValuation.lean#L525) · [Imperial FLT](https://github.com/ImperialCollegeLondon/FLT/tree/d8c19373a2800e8c658e5a8aa59d87f565ef30c7) · [Lean 4.36.0](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/lean-toolchain)
 - **Specialize a statement about Dirichlet L-function zeros to primitive characters** · 将狄利克雷 L 函数零点的结论用于本原特征
   - [`LFunction_eq_zero_re`](https://github.com/leanprover-community/riemann-hypothesis/blob/5b1449801724868df8f2f0d652a040ebc48421c8/src/Main.lean#L21) · [See use / 看用法](https://github.com/leanprover-community/riemann-hypothesis/blob/5b1449801724868df8f2f0d652a040ebc48421c8/src/Main.lean#L26) · [riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis/tree/5b1449801724868df8f2f0d652a040ebc48421c8) · [Lean 4.37.0-rc1](https://github.com/leanprover-community/riemann-hypothesis/blob/5b1449801724868df8f2f0d652a040ebc48421c8/lean-toolchain)
 - **Use a zero-free region to prove holomorphy of the logarithmic derivative** · 用无零区域证明对数导数全纯
   - [`ZetaZeroFree1`](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/471f10c8164d59ed782680c5cd5d884e632e43c9/PrimeNumberTheoremAnd/StrongPNT.lean#L2885) · [See use / 看用法](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/471f10c8164d59ed782680c5cd5d884e632e43c9/PrimeNumberTheoremAnd/StrongPNT.lean#L2903) · [PrimeNumberTheoremAnd](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/471f10c8164d59ed782680c5cd5d884e632e43c9) · [Lean 4.36.0](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/471f10c8164d59ed782680c5cd5d884e632e43c9/lean-toolchain)
+
+<a name="algebra"></a>
+
+## Algebra and algebraic geometry · 代数与代数几何
+
+- **Combine the rational case with the integer case of Fueter–Pólya** · 将有理数情形与整数情形合并，得到 Fueter–Pólya 的完整命题
+  - [`w484705.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/FueterPolyaConjectureProvedB.lean#L198) · [See use / 看用法](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/FueterPolyaConjectureProvedB.lean#L202) · [alpoge-dec14 / project-05](https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05) · [Lean 4.34.1](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/lean-toolchain)
 
 <a name="analysis"></a>
 

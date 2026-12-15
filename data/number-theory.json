@@ -131,7 +131,7 @@
     "rev": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
     "lean": "4.33.0-rc2",
     "root": "zeta23",
-    "keywords": "Levent Alpoge 莱文特 黎曼ζ函数",
+    "keywords": "Levent Alpöge 黎曼ζ函数",
     "links": [
       {
         "title": "Simple zeros on the critical line",
@@ -190,7 +190,7 @@
     "title": "Riemann hypothesis and Dirichlet GRH · community adaptation of Levent Alpöge’s work",
     "rev": "5b1449801724868df8f2f0d652a040ebc48421c8",
     "lean": "4.37.0-rc1",
-    "keywords": "Levent Alpoge RH 黎曼猜想 广义黎曼猜想 莱文特 Claude",
+    "keywords": "Levent Alpöge RH 黎曼猜想 广义黎曼猜想 Claude",
     "links": [
       {
         "title": "RH declaration · community version",
@@ -242,7 +242,7 @@
     "rev": "54f24d40f22dda515b978dfacfb3164991d30317",
     "lean": "4.33.1",
     "root": "lean",
-    "keywords": "黎曼猜想 广义黎曼猜想 Riemann hypothesis 莱文特",
+    "keywords": "黎曼猜想 广义黎曼猜想 Riemann hypothesis Levent Alpöge",
     "links": [
       {
         "title": "RH declaration · release mirror",
@@ -542,6 +542,619 @@
     "title": "Exceptional cases of the abc conjecture",
     "rev": "d8ace7bbaa232b2b3df40f1cbd8ff4b45eed16d3",
     "lean": "4.21.0-rc3"
+  },
+  {
+    "areas": ["diophantine", "birational", "number-fields"],
+    "repo": "Deicyde/alpoge-dec14",
+    "title": "Lang–Silverman, torsion and Shafarevich bounds · Levent Alpöge et al. (mirror)",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "lean": "4.34.1",
+    "root": "Arithmetic/project-01",
+    "kind": "mirror",
+    "name": "alpoge-dec14 / project-01",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Lang–Vojta finiteness",
+        "decl": "w692440.w765667",
+        "source": "Arithmetic/project-01/src/Statements/BombieriLangConjectureProvedB.lean#L45",
+        "keywords": "BombieriLangConjecture.LangVojtaFiniteness 朗 猜想 沃伊塔 有限性 Bombieri Lang Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      },
+      {
+        "title": "Lang–Silverman conjecture",
+        "decl": "w189314.w765667",
+        "source": "Arithmetic/project-01/src/Statements/LangSilvermanConjectureProved.lean#L136",
+        "keywords": "LangSilvermanConjecture.Statement 朗 西尔弗曼 阿贝尔簇 典范高度 abelian varieties canonical height Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      },
+      {
+        "title": "Shafarevich for hypersurfaces",
+        "decl": "w190838.w765667",
+        "source": "Arithmetic/project-01/src/Statements/ShafarevichVarietiesProvedA.lean#L16",
+        "keywords": "ShafarevichVarieties.Hypersurfaces 沙法列维奇 猜想 超曲面 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      },
+      {
+        "title": "Shafarevich for varieties",
+        "decl": "w836680.w765667",
+        "source": "Arithmetic/project-01/src/Statements/ShafarevichVarietiesProvedB.lean#L60",
+        "keywords": "ShafarevichVarieties.Varieties 沙法列维奇 猜想 代数簇 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      },
+      {
+        "title": "Sharp Szpiro over number fields",
+        "decl": "w791800.w765667",
+        "source": "Arithmetic/project-01/src/Statements/SzpiroConjectureSharpProvedF.lean#L33",
+        "keywords": "SzpiroConjectureSharp.OverField 斯皮罗 猜想 数域 椭圆曲线 elliptic curves Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "number-fields"]
+      },
+      {
+        "title": "Torsion conjecture",
+        "decl": "w200431.w765667",
+        "source": "Arithmetic/project-01/src/Statements/TorsionConjectureProved.lean#L44",
+        "keywords": "TorsionConjecture.Statement 扭点 挠点 猜想 阿贝尔簇 abelian varieties Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      }
+    ]
+  },
+  {
+    "areas": ["diophantine", "number-fields", "birational"],
+    "repo": "Deicyde/alpoge-dec14",
+    "title": "Effective Faltings, sharp Mordell and relative abc · Levent Alpöge et al. (mirror)",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "lean": "4.34.1",
+    "root": "Arithmetic/project-02",
+    "kind": "mirror",
+    "name": "alpoge-dec14 / project-02",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Relative abc in all degrees",
+        "decl": "w079092.w765667",
+        "source": "Arithmetic/project-02/src/Statements/AbcInequalityRelativeProvedB.lean#L20",
+        "keywords": "AbcInequalityRelative.AllDegrees abc猜想 相对 abc 不等式 全部次数 数域 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "number-fields"]
+      },
+      {
+        "title": "Bogomolov–Miyaoka–Yau",
+        "decl": "w954115.w765667",
+        "source": "Arithmetic/project-02/src/Statements/BogomolovMiyaokaYauProved.lean#L10",
+        "keywords": "BogomolovMiyaokaYau.Statement BMY 不等式 曲面 宫冈 丘成桐 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      },
+      {
+        "title": "Effective Faltings",
+        "decl": "w490576.w765667",
+        "source": "Arithmetic/project-02/src/Statements/EffectiveFaltingsProved.lean#L26",
+        "keywords": "EffectiveFaltings.Statement 有效法尔廷斯 有效性 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      },
+      {
+        "title": "Effective Shafarevich",
+        "decl": "w729630.w765667",
+        "source": "Arithmetic/project-02/src/Statements/EffectiveShafarevichProved.lean#L4",
+        "keywords": "EffectiveShafarevich.Statement 有效沙法列维奇 有效性 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      },
+      {
+        "title": "Sharp Mordell conjecture",
+        "decl": "w256726.w765667",
+        "source": "Arithmetic/project-02/src/Statements/SharpMordellConjectureProved.lean#L49",
+        "keywords": "SharpMordellConjecture.Statement 莫德尔 猜想 锐界 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine"]
+      }
+    ]
+  },
+  {
+    "areas": ["diophantine", "irrationality", "number-fields", "additive", "polynomial", "arithmetic", "sequences"],
+    "repo": "Deicyde/alpoge-dec14",
+    "title": "Effective Mordell, recurrence sequences and sum–product bounds · Levent Alpöge et al. (mirror)",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "lean": "4.34.1",
+    "root": "Arithmetic/project-03",
+    "kind": "mirror",
+    "name": "alpoge-dec14 / project-03",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Effective Mordell",
+        "decl": "w739354.w765667",
+        "source": "Arithmetic/project-03/src/Statements/EffectiveMordellProved.lean#L20",
+        "keywords": "EffectiveMordell.Statement 有效莫德尔 有理点 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine"],
+        "example": {
+          "title": "Derive the joint statement from effective Mordell",
+          "zh": "用有效莫德尔定理推出联合命题",
+          "area": "diophantine",
+          "source": "Arithmetic/project-03/src/Statements/EffectiveMordellProved.lean#L23"
+        }
+      },
+      {
+        "title": "Effective Mordell joint statement",
+        "decl": "w739354.row",
+        "source": "Arithmetic/project-03/src/Statements/EffectiveMordellProved.lean#L23",
+        "keywords": "EffectiveMordell.JointStatement 有效莫德尔 联合命题 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine"]
+      },
+      {
+        "title": "Sharp effective Mordell special case",
+        "decl": "w281325.w765667",
+        "source": "Arithmetic/project-03/src/Statements/EffectiveMordellSharpProvedA.lean#L20",
+        "keywords": "EffectiveMordellSharp.Special 有效莫德尔 锐界 特例 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine"]
+      },
+      {
+        "title": "Effective Ridout",
+        "decl": "w893560.w765667",
+        "source": "Arithmetic/project-03/src/Statements/EffectiveRidoutProved.lean#L16",
+        "keywords": "EffectiveRidout.Statement 有效里道特 丢番图逼近 Diophantine approximation Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "irrationality"]
+      },
+      {
+        "title": "Erdős–Szemerédi sum–product bounds over number fields",
+        "decl": "w574923.w765667",
+        "source": "Arithmetic/project-03/src/Statements/ErdosSzemerediProved.lean#L20",
+        "keywords": "ErdosSzemeredi.Statement Erdos Szemeredi sum product 埃尔德什 艾尔德什 数域 和积 和乘积 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["number-fields", "additive"]
+      },
+      {
+        "title": "Explicit Fueter–Pólya",
+        "decl": "w223513.w765667",
+        "source": "Arithmetic/project-03/src/Statements/FueterPolyaExplicitProved.lean#L11",
+        "keywords": "FueterPolyaExplicit.Statement Fueter Polya 配对多项式 显式界 pairing polynomial Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "polynomial"]
+      },
+      {
+        "title": "Height conjecture",
+        "decl": "w390513.w765667",
+        "source": "Arithmetic/project-03/src/Statements/HeightConjectureProved.lean#L5",
+        "keywords": "HeightConjecture.Statement 高度猜想 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine"]
+      },
+      {
+        "title": "Positivity of recurrence sequences",
+        "decl": "w888854.w765667",
+        "source": "Arithmetic/project-03/src/Statements/SkolemPositivityProved.lean#L55",
+        "keywords": "SkolemPositivity.Statement 斯科伦 线性递推序列 正性 正值性 Skolem Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["arithmetic", "sequences"]
+      },
+      {
+        "title": "Skolem problem",
+        "decl": "w106464.w765667",
+        "source": "Arithmetic/project-03/src/Statements/SkolemProblemProved.lean#L43",
+        "keywords": "SkolemProblem.Statement 斯科伦 问题 线性递推序列 零点 linear recurrence Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["arithmetic", "sequences"]
+      },
+      {
+        "title": "Sharp uniform Mordell point count",
+        "decl": "w767795.w765667",
+        "source": "Arithmetic/project-03/src/Statements/UniformMordellCountSharpProvedC.lean#L36",
+        "keywords": "UniformMordellCountSharp.Count 一致莫德尔 有理点 计数 锐界 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine"]
+      }
+    ]
+  },
+  {
+    "areas": ["diophantine", "birational", "number-fields"],
+    "repo": "Deicyde/alpoge-dec14",
+    "title": "Uniform Bombieri–Lang and strong Serre uniformity · Levent Alpöge et al. (mirror)",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "lean": "4.34.1",
+    "root": "Arithmetic/project-04",
+    "kind": "mirror",
+    "name": "alpoge-dec14 / project-04",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Bombieri–Lang heights from equations",
+        "decl": "w623813.w765667",
+        "source": "Arithmetic/project-04/src/Statements/BombieriLangHeightsProvedA.lean#L105",
+        "keywords": "BombieriLangHeights.FromEquations 邦别里 朗 猜想 高度 方程 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      },
+      {
+        "title": "Bombieri–Lang for hypersurfaces",
+        "decl": "w702949.w765667",
+        "source": "Arithmetic/project-04/src/Statements/BombieriLangHypersurfaceProved.lean#L58",
+        "keywords": "BombieriLangHypersurface.Statement 邦别里 朗 猜想 超曲面 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      },
+      {
+        "title": "Strong Serre uniformity",
+        "decl": "w764040.w765667",
+        "source": "Arithmetic/project-04/src/Statements/SerreUniformityQuestionProvedWB.lean#L13",
+        "keywords": "SerreUniformityQuestion.StrongUniformity 塞尔 一致性 伽罗瓦表示 椭圆曲线 Galois representations elliptic curves Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "number-fields"]
+      },
+      {
+        "title": "Uniform Bombieri–Lang",
+        "decl": "w823025.w765667",
+        "source": "Arithmetic/project-04/src/Statements/UniformBombieriLangProved.lean#L21",
+        "keywords": "UniformBombieriLang.Statement 邦别里 朗 猜想 一致性 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      }
+    ]
+  },
+  {
+    "areas": ["diophantine", "birational", "polynomial", "number-fields"],
+    "repo": "Deicyde/alpoge-dec14",
+    "title": "Bombieri–Lang, Faltings cosets and Szpiro over number fields · Levent Alpöge et al. (mirror)",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "lean": "4.34.1",
+    "root": "Arithmetic/project-05",
+    "kind": "mirror",
+    "name": "alpoge-dec14 / project-05",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Bombieri–Lang bound",
+        "decl": "w453711.w765667",
+        "source": "Arithmetic/project-05/src/Statements/BombieriLangConjectureProvedA.lean#L50",
+        "keywords": "BombieriLangConjecture.BombieriLangBound 邦别里 朗 猜想 上界 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      },
+      {
+        "title": "Bombieri–Lang heights with forms",
+        "decl": "w193599.w765667",
+        "source": "Arithmetic/project-05/src/Statements/BombieriLangHeightsProvedC.lean#L34",
+        "keywords": "BombieriLangHeights.WithForms 邦别里 朗 猜想 高度 型 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      },
+      {
+        "title": "Ackermann bounds for cosets",
+        "decl": "w601852.w314313",
+        "source": "Arithmetic/project-05/src/Statements/EffectiveFaltingsCosetsProved.lean#L208",
+        "keywords": "EffectiveFaltingsCosets.AckermannBounds 有效法尔廷斯 阿克曼 界 陪集 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"],
+        "example": {
+          "title": "Combine an Ackermann bound with the other bounds for cosets",
+          "zh": "将阿克曼界与其他界合并，得到陪集上的有效法尔廷斯定理",
+          "area": "diophantine",
+          "source": "Arithmetic/project-05/src/Statements/EffectiveFaltingsCosetsProved.lean#L215"
+        }
+      },
+      {
+        "title": "Weight cutoff for cosets",
+        "decl": "w601852.w754360",
+        "source": "Arithmetic/project-05/src/Statements/EffectiveFaltingsCosetsProved.lean#L211",
+        "keywords": "EffectiveFaltingsCosets.CutOutInWeight 有效法尔廷斯 权重 陪集 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      },
+      {
+        "title": "Effective Faltings for cosets",
+        "decl": "w601852.w765667",
+        "source": "Arithmetic/project-05/src/Statements/EffectiveFaltingsCosetsProved.lean#L214",
+        "keywords": "EffectiveFaltingsCosets.Statement 有效法尔廷斯 陪集 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      },
+      {
+        "title": "Fueter–Pólya over ℚ",
+        "decl": "w484705.w765667",
+        "source": "Arithmetic/project-05/src/Statements/FueterPolyaConjectureProvedB.lean#L198",
+        "keywords": "FueterPolyaConjecture.RationalCase Fueter Polya 配对多项式 有理数 pairing polynomial Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "polynomial"],
+        "example": {
+          "title": "Combine the rational case with the integer case of Fueter–Pólya",
+          "zh": "将有理数情形与整数情形合并，得到 Fueter–Pólya 的完整命题",
+          "area": "polynomial",
+          "source": "Arithmetic/project-05/src/Statements/FueterPolyaConjectureProvedB.lean#L202"
+        }
+      },
+      {
+        "title": "Szpiro over number fields and computable constant",
+        "decl": "w307933.w765667",
+        "source": "Arithmetic/project-05/src/Statements/SzpiroConjectureProvedA.lean#L40",
+        "keywords": "SzpiroConjecture.OverField 斯皮罗 猜想 数域 可计算常数 椭圆曲线 elliptic curves Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "number-fields"]
+      }
+    ]
+  },
+  {
+    "areas": ["diophantine", "number-fields", "birational"],
+    "repo": "Deicyde/alpoge-dec14",
+    "title": "Vojta, sharp effective Mordell and large Galois images · Levent Alpöge et al. (mirror)",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "lean": "4.34.1",
+    "root": "Arithmetic/project-06",
+    "kind": "mirror",
+    "name": "alpoge-dec14 / project-06",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Sharp effective Mordell in all degrees",
+        "decl": "w638209.w765667",
+        "source": "Arithmetic/project-06/src/Statements/EffectiveMordellSharpProvedB.lean#L21",
+        "keywords": "EffectiveMordellSharp.AllDegrees 有效莫德尔 锐界 所有次数 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine"]
+      },
+      {
+        "title": "Serre large-image bound",
+        "decl": "w081103.w765667",
+        "source": "Arithmetic/project-06/src/Statements/SerreUniformityQuestionProvedWA.lean#L22",
+        "keywords": "SerreUniformityQuestion.LargeImageAbove 塞尔 一致性 大像 伽罗瓦表示 椭圆曲线 Galois representations elliptic curves Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "number-fields"]
+      },
+      {
+        "title": "Vojta conjecture",
+        "decl": "w946862.w765667",
+        "source": "Arithmetic/project-06/src/Statements/VojtaConjectureProved.lean#L4",
+        "keywords": "VojtaConjecture.Statement 沃伊塔 猜想 伏伊塔 沃伊塔猜想 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      }
+    ]
+  },
+  {
+    "areas": ["diophantine", "polynomial", "number-fields"],
+    "repo": "Deicyde/alpoge-dec14",
+    "title": "Fueter–Pólya, polynomial values and Serre uniformity over ℚ · Levent Alpöge et al. (mirror)",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "lean": "4.34.1",
+    "root": "Arithmetic/project-07",
+    "kind": "mirror",
+    "name": "alpoge-dec14 / project-07",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Fueter–Pólya over the integers",
+        "decl": "w966573.w765667",
+        "source": "Arithmetic/project-07/src/Statements/FueterPolyaConjectureProvedA.lean#L19",
+        "keywords": "FueterPolyaConjecture.IntegerStatement Fueter Polya 配对多项式 整数 pairing polynomial Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "polynomial"]
+      },
+      {
+        "title": "Few polynomial values",
+        "decl": "w364194.w765667",
+        "source": "Arithmetic/project-07/src/Statements/PolynomialValuesProvedA.lean#L17",
+        "keywords": "PolynomialValues.FewValues 多项式 取值 值集 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "polynomial"]
+      },
+      {
+        "title": "Polynomial packing in sectors",
+        "decl": "w338165.w765667",
+        "source": "Arithmetic/project-07/src/Statements/PolynomialValuesProvedB.lean#L16",
+        "keywords": "PolynomialValues.Sectors 多项式 扇形 配对多项式 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "polynomial"]
+      },
+      {
+        "title": "Serre uniformity threshold over ℚ",
+        "decl": "w041520.w765667",
+        "source": "Arithmetic/project-07/src/Statements/SerreUniformityQuestionProvedWD.lean#L13",
+        "keywords": "SerreUniformityQuestion.SerreUniformityRatAbove 塞尔 一致性 有理数 椭圆曲线 Galois representations elliptic curves Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "number-fields"]
+      }
+    ]
+  },
+  {
+    "areas": ["diophantine", "number-fields"],
+    "repo": "Deicyde/alpoge-dec14",
+    "title": "Uniform Mordell counts and Serre uniformity · Levent Alpöge et al. (mirror)",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "lean": "4.34.1",
+    "root": "Arithmetic/project-08",
+    "kind": "mirror",
+    "name": "alpoge-dec14 / project-08",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Serre uniformity",
+        "decl": "w245239.w765667",
+        "source": "Arithmetic/project-08/src/Statements/SerreUniformityQuestionProvedWC.lean#L13",
+        "keywords": "SerreUniformityQuestion.SerreUniformity 塞尔 一致性 伽罗瓦表示 椭圆曲线 Galois representations elliptic curves"
+      },
+      {
+        "title": "Uniform Mordell count",
+        "decl": "w958279.w765667",
+        "source": "Arithmetic/project-08/src/Statements/UniformMordellCountProved.lean#L19",
+        "keywords": "UniformMordellCount.Statement 一致莫德尔 有理点 计数 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine"]
+      },
+      {
+        "title": "Sharp uniform Mordell model bound",
+        "decl": "w138221.w765667",
+        "source": "Arithmetic/project-08/src/Statements/UniformMordellCountSharpProvedM.lean#L58",
+        "keywords": "UniformMordellCountSharp.Model 一致莫德尔 模型 锐界 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine"]
+      }
+    ]
+  },
+  {
+    "areas": ["diophantine", "birational"],
+    "repo": "Deicyde/alpoge-dec14",
+    "title": "Explicit Bombieri–Lang height bounds · Levent Alpöge et al. (mirror)",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "lean": "4.34.1",
+    "root": "Arithmetic/project-09",
+    "kind": "mirror",
+    "name": "alpoge-dec14 / project-09",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Explicit computation of Bombieri–Lang heights",
+        "decl": "w349047.w765667",
+        "source": "Arithmetic/project-09/src/Statements/BombieriLangHeightsProvedD.lean#L37",
+        "keywords": "BombieriLangHeights.ExplicitlyComputed 邦别里 朗 猜想 高度 显式计算"
+      }
+    ]
+  },
+  {
+    "areas": ["diophantine"],
+    "repo": "Deicyde/alpoge-dec14",
+    "title": "Szpiro inequalities over ℚ · Levent Alpöge et al. (mirror)",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "lean": "4.34.1",
+    "root": "Arithmetic/project-10",
+    "kind": "mirror",
+    "name": "alpoge-dec14 / project-10",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Szpiro over ℚ",
+        "decl": "w266767.w765667",
+        "source": "Arithmetic/project-10/src/Statements/SzpiroConjectureProvedB.lean#L77",
+        "keywords": "SzpiroConjecture.OverRationals 斯皮罗 猜想 有理数 椭圆曲线 elliptic curves"
+      },
+      {
+        "title": "Sharp Szpiro over ℚ",
+        "decl": "w345333.w765667",
+        "source": "Arithmetic/project-10/src/Statements/SzpiroConjectureSharpProvedQ.lean#L91",
+        "keywords": "SzpiroConjectureSharp.OverRationals 斯皮罗 猜想 锐界 有理数 椭圆曲线 elliptic curves"
+      }
+    ]
+  },
+  {
+    "areas": ["diophantine", "number-fields", "irrationality", "birational"],
+    "repo": "Deicyde/alpoge-dec14",
+    "title": "abc over ℚ, class groups and effective Roth · Levent Alpöge et al. (mirror)",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "lean": "4.34.1",
+    "root": "Arithmetic/project-11",
+    "kind": "mirror",
+    "name": "alpoge-dec14 / project-11",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "abc inequality over ℚ",
+        "decl": "w072955.w765667",
+        "source": "Arithmetic/project-11/src/Statements/AbcInequalityRationalsProved.lean#L16",
+        "keywords": "AbcInequalityRationals.Statement abc猜想 abc 不等式 有理数 整数 classical abc rational numbers Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine"]
+      },
+      {
+        "title": "Class groups and number fields",
+        "decl": "w193900.w765667",
+        "source": "Arithmetic/project-11/src/Statements/ClassGroupsAndFieldsProved.lean#L32",
+        "keywords": "ClassGroupsAndFields.Statement 类群 数域 代数数论 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["number-fields"]
+      },
+      {
+        "title": "Effective Roth theorem",
+        "decl": "w310549.w765667",
+        "source": "Arithmetic/project-11/src/Statements/EffectiveRothProved.lean#L12",
+        "keywords": "EffectiveRoth.Statement 有效罗特 定理 丢番图逼近 Diophantine approximation Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "irrationality"]
+      },
+      {
+        "title": "Effective subspace theorem",
+        "decl": "w546447.w765667",
+        "source": "Arithmetic/project-11/src/Statements/EffectiveSubspaceProved.lean#L20",
+        "keywords": "EffectiveSubspace.Statement 有效子空间定理 丢番图逼近 Diophantine approximation Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "irrationality"]
+      },
+      {
+        "title": "Mordell for plane curves",
+        "decl": "w363960.w765667",
+        "source": "Arithmetic/project-11/src/Statements/MordellPlaneCurvesProved.lean#L16",
+        "keywords": "MordellPlaneCurves.Statement 莫德尔 平面曲线 有理点 Levent Alpöge 2026-12-14 12月14日",
+        "areas": ["diophantine", "birational"]
+      }
+    ]
+  },
+  {
+    "areas": ["diophantine"],
+    "repo": "Deicyde/alpoge-dec14",
+    "title": "Height bounds for four-term diagonal equations · Levent Alpöge et al. (mirror)",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "lean": "4.34.1",
+    "root": "Arithmetic/project-12",
+    "kind": "mirror",
+    "name": "alpoge-dec14 / project-12",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Four-term equation off lines",
+        "decl": "w532850.w765667",
+        "source": "Arithmetic/project-12/src/Statements/FourTermEquationProvedA.lean#L16",
+        "keywords": "FourTermEquation.Bound 四项方程 高度界 对角方程"
+      }
+    ]
+  },
+  {
+    "areas": ["diophantine", "number-fields"],
+    "repo": "Deicyde/alpoge-dec14",
+    "title": "Number-field abc and the relative abc inequality · Levent Alpöge et al. (mirror)",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "lean": "4.34.1",
+    "root": "Arithmetic/project-13",
+    "kind": "mirror",
+    "name": "alpoge-dec14 / project-13",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "abc inequality over number fields",
+        "decl": "w490576.w765667",
+        "source": "Arithmetic/project-13/src/Statements/AbcInequalityFieldsProved.lean#L24",
+        "keywords": "AbcInequalityFields.Statement abc猜想 abc 不等式 数域"
+      },
+      {
+        "title": "Relative abc inequality",
+        "decl": "w001493.w765667",
+        "source": "Arithmetic/project-13/src/Statements/AbcInequalityRelativeProvedA.lean#L17",
+        "keywords": "AbcInequalityRelative.RelativeForm abc猜想 相对 abc 不等式 数域"
+      }
+    ]
+  },
+  {
+    "areas": ["zeta", "number-fields", "complex"],
+    "repo": "Deicyde/alpoge-dec14",
+    "title": "Extended Riemann hypothesis, Artin holomorphy and Dedekind zeta quotients · Levent Alpöge et al. (mirror)",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "lean": "4.34.1",
+    "root": "Arithmetic/project-zeros",
+    "kind": "mirror",
+    "name": "alpoge-dec14 / project-zeros",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Artin holomorphy",
+        "decl": "w897157",
+        "source": "Arithmetic/project-zeros/src/Statements/ArtinHolomorphyProved.lean#L4",
+        "keywords": "ArtinHolomorphy.Statement 阿廷 猜想 全纯性 L函数 Artin L-functions"
+      },
+      {
+        "title": "Dedekind zeta quotient",
+        "decl": "w257247.w765667",
+        "source": "Arithmetic/project-zeros/src/Statements/DedekindConjectureProvedC.lean#L8",
+        "keywords": "DedekindConjecture.Quotient 戴德金 猜想 ζ函数 商"
+      },
+      {
+        "title": "Dedekind zeta for a compositum",
+        "decl": "w638770.w765667",
+        "source": "Arithmetic/project-zeros/src/Statements/DedekindConjectureProvedE.lean#L87",
+        "keywords": "DedekindConjecture.Compositum 戴德金 猜想 ζ函数 合成域"
+      },
+      {
+        "title": "Extended Riemann hypothesis for Dedekind zeta",
+        "decl": "w493061.w765667",
+        "source": "Arithmetic/project-zeros/src/Statements/ExtendedRiemannHypothesisProvedB.lean#L10",
+        "keywords": "ExtendedRiemannHypothesis.Statement ERH 黎曼猜想 扩展黎曼猜想 戴德金 ζ函数 数域"
+      }
+    ]
+  },
+  {
+    "areas": ["diophantine", "birational"],
+    "repo": "Deicyde/alpoge-dec14",
+    "title": "Zilber–Pink and height bounds · Levent Alpöge et al. (mirror)",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "lean": "4.34.1",
+    "root": "Arithmetic/project-zilber-pink",
+    "kind": "mirror",
+    "name": "alpoge-dec14 / project-zilber-pink",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Zilber–Pink conjecture",
+        "decl": "w078528.w765667",
+        "source": "Arithmetic/project-zilber-pink/src/Statements/ZilberPinkConjectureProvedC.lean#L5",
+        "keywords": "ZilberPinkConjecture.Statement Zilber Pink 齐尔伯 平克 猜想 unlikely intersections 非典型相交"
+      },
+      {
+        "title": "Zilber–Pink heights",
+        "decl": "w225141.w765667",
+        "source": "Arithmetic/project-zilber-pink/src/Statements/ZilberPinkHeightsProvedC.lean#L4",
+        "keywords": "ZilberPinkHeights.Statement Zilber Pink 齐尔伯 平克 高度 非典型相交"
+      }
+    ]
   },
   {
     "areas": ["diophantine"],

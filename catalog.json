@@ -284,7 +284,7 @@
     "lean": "4.33.0-rc2",
     "url": "https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b/zeta23",
     "toolchain": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/zeta23/lean-toolchain",
-    "keywords": "Levent Alpoge 莱文特 黎曼ζ函数",
+    "keywords": "Levent Alpöge 黎曼ζ函数",
     "links": [
       {
         "title": "Simple zeros on the critical line",
@@ -434,7 +434,7 @@
     "lean": "4.37.0-rc1",
     "url": "https://github.com/leanprover-community/riemann-hypothesis/tree/5b1449801724868df8f2f0d652a040ebc48421c8",
     "toolchain": "https://github.com/leanprover-community/riemann-hypothesis/blob/5b1449801724868df8f2f0d652a040ebc48421c8/lean-toolchain",
-    "keywords": "Levent Alpoge RH 黎曼猜想 广义黎曼猜想 莱文特 Claude",
+    "keywords": "Levent Alpöge RH 黎曼猜想 广义黎曼猜想 Claude",
     "links": [
       {
         "title": "RH declaration · community version",
@@ -540,7 +540,7 @@
     "lean": "4.33.1",
     "url": "https://github.com/tamnd/riemann-lean/tree/54f24d40f22dda515b978dfacfb3164991d30317/lean",
     "toolchain": "https://github.com/tamnd/riemann-lean/blob/54f24d40f22dda515b978dfacfb3164991d30317/lean/lean-toolchain",
-    "keywords": "黎曼猜想 广义黎曼猜想 Riemann hypothesis 莱文特",
+    "keywords": "黎曼猜想 广义黎曼猜想 Riemann hypothesis Levent Alpöge",
     "links": [
       {
         "title": "RH declaration · release mirror",
@@ -1273,6 +1273,932 @@
     "toolchain": "https://github.com/b-mehta/ABC-Exceptions/blob/d8ace7bbaa232b2b3df40f1cbd8ff4b45eed16d3/lean-toolchain",
     "keywords": "",
     "links": []
+  },
+  {
+    "project": "alpoge-dec14 / project-01",
+    "title": "Lang–Silverman, torsion and Shafarevich bounds · Levent Alpöge et al. (mirror)",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine",
+      "birational",
+      "number-fields"
+    ],
+    "category": "number-theory",
+    "owner": "Deicyde",
+    "repo": "https://github.com/Deicyde/alpoge-dec14",
+    "root": "Arithmetic/project-01",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "kind": "mirror",
+    "lean": "4.34.1",
+    "url": "https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01",
+    "toolchain": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Lang–Vojta finiteness",
+        "decl": "w692440.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "BombieriLangConjecture.LangVojtaFiniteness 朗 猜想 沃伊塔 有限性 Bombieri Lang Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/BombieriLangConjectureProvedB.lean#L45"
+      },
+      {
+        "title": "Lang–Silverman conjecture",
+        "decl": "w189314.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "LangSilvermanConjecture.Statement 朗 西尔弗曼 阿贝尔簇 典范高度 abelian varieties canonical height Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/LangSilvermanConjectureProved.lean#L136"
+      },
+      {
+        "title": "Shafarevich for hypersurfaces",
+        "decl": "w190838.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "ShafarevichVarieties.Hypersurfaces 沙法列维奇 猜想 超曲面 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/ShafarevichVarietiesProvedA.lean#L16"
+      },
+      {
+        "title": "Shafarevich for varieties",
+        "decl": "w836680.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "ShafarevichVarieties.Varieties 沙法列维奇 猜想 代数簇 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/ShafarevichVarietiesProvedB.lean#L60"
+      },
+      {
+        "title": "Sharp Szpiro over number fields",
+        "decl": "w791800.w765667",
+        "areas": [
+          "diophantine",
+          "number-fields"
+        ],
+        "keywords": "SzpiroConjectureSharp.OverField 斯皮罗 猜想 数域 椭圆曲线 elliptic curves Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/SzpiroConjectureSharpProvedF.lean#L33"
+      },
+      {
+        "title": "Torsion conjecture",
+        "decl": "w200431.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "TorsionConjecture.Statement 扭点 挠点 猜想 阿贝尔簇 abelian varieties Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/TorsionConjectureProved.lean#L44"
+      }
+    ]
+  },
+  {
+    "project": "alpoge-dec14 / project-02",
+    "title": "Effective Faltings, sharp Mordell and relative abc · Levent Alpöge et al. (mirror)",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine",
+      "number-fields",
+      "birational"
+    ],
+    "category": "number-theory",
+    "owner": "Deicyde",
+    "repo": "https://github.com/Deicyde/alpoge-dec14",
+    "root": "Arithmetic/project-02",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "kind": "mirror",
+    "lean": "4.34.1",
+    "url": "https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-02",
+    "toolchain": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-02/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Relative abc in all degrees",
+        "decl": "w079092.w765667",
+        "areas": [
+          "diophantine",
+          "number-fields"
+        ],
+        "keywords": "AbcInequalityRelative.AllDegrees abc猜想 相对 abc 不等式 全部次数 数域 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-02/src/Statements/AbcInequalityRelativeProvedB.lean#L20"
+      },
+      {
+        "title": "Bogomolov–Miyaoka–Yau",
+        "decl": "w954115.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "BogomolovMiyaokaYau.Statement BMY 不等式 曲面 宫冈 丘成桐 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-02/src/Statements/BogomolovMiyaokaYauProved.lean#L10"
+      },
+      {
+        "title": "Effective Faltings",
+        "decl": "w490576.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "EffectiveFaltings.Statement 有效法尔廷斯 有效性 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-02/src/Statements/EffectiveFaltingsProved.lean#L26"
+      },
+      {
+        "title": "Effective Shafarevich",
+        "decl": "w729630.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "EffectiveShafarevich.Statement 有效沙法列维奇 有效性 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-02/src/Statements/EffectiveShafarevichProved.lean#L4"
+      },
+      {
+        "title": "Sharp Mordell conjecture",
+        "decl": "w256726.w765667",
+        "areas": [
+          "diophantine"
+        ],
+        "keywords": "SharpMordellConjecture.Statement 莫德尔 猜想 锐界 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-02/src/Statements/SharpMordellConjectureProved.lean#L49"
+      }
+    ]
+  },
+  {
+    "project": "alpoge-dec14 / project-03",
+    "title": "Effective Mordell, recurrence sequences and sum–product bounds · Levent Alpöge et al. (mirror)",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine",
+      "irrationality",
+      "number-fields",
+      "additive",
+      "polynomial",
+      "arithmetic",
+      "sequences"
+    ],
+    "category": "number-theory",
+    "owner": "Deicyde",
+    "repo": "https://github.com/Deicyde/alpoge-dec14",
+    "root": "Arithmetic/project-03",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "kind": "mirror",
+    "lean": "4.34.1",
+    "url": "https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03",
+    "toolchain": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Effective Mordell",
+        "decl": "w739354.w765667",
+        "areas": [
+          "diophantine"
+        ],
+        "keywords": "EffectiveMordell.Statement 有效莫德尔 有理点 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveMordellProved.lean#L20",
+        "example": {
+          "title": "Derive the joint statement from effective Mordell",
+          "zh": "用有效莫德尔定理推出联合命题",
+          "area": "diophantine",
+          "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveMordellProved.lean#L23"
+        }
+      },
+      {
+        "title": "Effective Mordell joint statement",
+        "decl": "w739354.row",
+        "areas": [
+          "diophantine"
+        ],
+        "keywords": "EffectiveMordell.JointStatement 有效莫德尔 联合命题 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveMordellProved.lean#L23"
+      },
+      {
+        "title": "Sharp effective Mordell special case",
+        "decl": "w281325.w765667",
+        "areas": [
+          "diophantine"
+        ],
+        "keywords": "EffectiveMordellSharp.Special 有效莫德尔 锐界 特例 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveMordellSharpProvedA.lean#L20"
+      },
+      {
+        "title": "Effective Ridout",
+        "decl": "w893560.w765667",
+        "areas": [
+          "diophantine",
+          "irrationality"
+        ],
+        "keywords": "EffectiveRidout.Statement 有效里道特 丢番图逼近 Diophantine approximation Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveRidoutProved.lean#L16"
+      },
+      {
+        "title": "Erdős–Szemerédi sum–product bounds over number fields",
+        "decl": "w574923.w765667",
+        "areas": [
+          "number-fields",
+          "additive"
+        ],
+        "keywords": "ErdosSzemeredi.Statement Erdos Szemeredi sum product 埃尔德什 艾尔德什 数域 和积 和乘积 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/ErdosSzemerediProved.lean#L20"
+      },
+      {
+        "title": "Explicit Fueter–Pólya",
+        "decl": "w223513.w765667",
+        "areas": [
+          "diophantine",
+          "polynomial"
+        ],
+        "keywords": "FueterPolyaExplicit.Statement Fueter Polya 配对多项式 显式界 pairing polynomial Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/FueterPolyaExplicitProved.lean#L11"
+      },
+      {
+        "title": "Height conjecture",
+        "decl": "w390513.w765667",
+        "areas": [
+          "diophantine"
+        ],
+        "keywords": "HeightConjecture.Statement 高度猜想 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/HeightConjectureProved.lean#L5"
+      },
+      {
+        "title": "Positivity of recurrence sequences",
+        "decl": "w888854.w765667",
+        "areas": [
+          "arithmetic",
+          "sequences"
+        ],
+        "keywords": "SkolemPositivity.Statement 斯科伦 线性递推序列 正性 正值性 Skolem Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemPositivityProved.lean#L55"
+      },
+      {
+        "title": "Skolem problem",
+        "decl": "w106464.w765667",
+        "areas": [
+          "arithmetic",
+          "sequences"
+        ],
+        "keywords": "SkolemProblem.Statement 斯科伦 问题 线性递推序列 零点 linear recurrence Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemProblemProved.lean#L43"
+      },
+      {
+        "title": "Sharp uniform Mordell point count",
+        "decl": "w767795.w765667",
+        "areas": [
+          "diophantine"
+        ],
+        "keywords": "UniformMordellCountSharp.Count 一致莫德尔 有理点 计数 锐界 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/UniformMordellCountSharpProvedC.lean#L36"
+      }
+    ]
+  },
+  {
+    "project": "alpoge-dec14 / project-04",
+    "title": "Uniform Bombieri–Lang and strong Serre uniformity · Levent Alpöge et al. (mirror)",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine",
+      "birational",
+      "number-fields"
+    ],
+    "category": "number-theory",
+    "owner": "Deicyde",
+    "repo": "https://github.com/Deicyde/alpoge-dec14",
+    "root": "Arithmetic/project-04",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "kind": "mirror",
+    "lean": "4.34.1",
+    "url": "https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04",
+    "toolchain": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Bombieri–Lang heights from equations",
+        "decl": "w623813.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "BombieriLangHeights.FromEquations 邦别里 朗 猜想 高度 方程 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/BombieriLangHeightsProvedA.lean#L105"
+      },
+      {
+        "title": "Bombieri–Lang for hypersurfaces",
+        "decl": "w702949.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "BombieriLangHypersurface.Statement 邦别里 朗 猜想 超曲面 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/BombieriLangHypersurfaceProved.lean#L58"
+      },
+      {
+        "title": "Strong Serre uniformity",
+        "decl": "w764040.w765667",
+        "areas": [
+          "diophantine",
+          "number-fields"
+        ],
+        "keywords": "SerreUniformityQuestion.StrongUniformity 塞尔 一致性 伽罗瓦表示 椭圆曲线 Galois representations elliptic curves Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/SerreUniformityQuestionProvedWB.lean#L13"
+      },
+      {
+        "title": "Uniform Bombieri–Lang",
+        "decl": "w823025.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "UniformBombieriLang.Statement 邦别里 朗 猜想 一致性 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/UniformBombieriLangProved.lean#L21"
+      }
+    ]
+  },
+  {
+    "project": "alpoge-dec14 / project-05",
+    "title": "Bombieri–Lang, Faltings cosets and Szpiro over number fields · Levent Alpöge et al. (mirror)",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine",
+      "birational",
+      "polynomial",
+      "number-fields"
+    ],
+    "category": "number-theory",
+    "owner": "Deicyde",
+    "repo": "https://github.com/Deicyde/alpoge-dec14",
+    "root": "Arithmetic/project-05",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "kind": "mirror",
+    "lean": "4.34.1",
+    "url": "https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05",
+    "toolchain": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Bombieri–Lang bound",
+        "decl": "w453711.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "BombieriLangConjecture.BombieriLangBound 邦别里 朗 猜想 上界 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/BombieriLangConjectureProvedA.lean#L50"
+      },
+      {
+        "title": "Bombieri–Lang heights with forms",
+        "decl": "w193599.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "BombieriLangHeights.WithForms 邦别里 朗 猜想 高度 型 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/BombieriLangHeightsProvedC.lean#L34"
+      },
+      {
+        "title": "Ackermann bounds for cosets",
+        "decl": "w601852.w314313",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "EffectiveFaltingsCosets.AckermannBounds 有效法尔廷斯 阿克曼 界 陪集 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/EffectiveFaltingsCosetsProved.lean#L208",
+        "example": {
+          "title": "Combine an Ackermann bound with the other bounds for cosets",
+          "zh": "将阿克曼界与其他界合并，得到陪集上的有效法尔廷斯定理",
+          "area": "diophantine",
+          "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/EffectiveFaltingsCosetsProved.lean#L215"
+        }
+      },
+      {
+        "title": "Weight cutoff for cosets",
+        "decl": "w601852.w754360",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "EffectiveFaltingsCosets.CutOutInWeight 有效法尔廷斯 权重 陪集 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/EffectiveFaltingsCosetsProved.lean#L211"
+      },
+      {
+        "title": "Effective Faltings for cosets",
+        "decl": "w601852.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "EffectiveFaltingsCosets.Statement 有效法尔廷斯 陪集 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/EffectiveFaltingsCosetsProved.lean#L214"
+      },
+      {
+        "title": "Fueter–Pólya over ℚ",
+        "decl": "w484705.w765667",
+        "areas": [
+          "diophantine",
+          "polynomial"
+        ],
+        "keywords": "FueterPolyaConjecture.RationalCase Fueter Polya 配对多项式 有理数 pairing polynomial Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/FueterPolyaConjectureProvedB.lean#L198",
+        "example": {
+          "title": "Combine the rational case with the integer case of Fueter–Pólya",
+          "zh": "将有理数情形与整数情形合并，得到 Fueter–Pólya 的完整命题",
+          "area": "polynomial",
+          "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/FueterPolyaConjectureProvedB.lean#L202"
+        }
+      },
+      {
+        "title": "Szpiro over number fields and computable constant",
+        "decl": "w307933.w765667",
+        "areas": [
+          "diophantine",
+          "number-fields"
+        ],
+        "keywords": "SzpiroConjecture.OverField 斯皮罗 猜想 数域 可计算常数 椭圆曲线 elliptic curves Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/SzpiroConjectureProvedA.lean#L40"
+      }
+    ]
+  },
+  {
+    "project": "alpoge-dec14 / project-06",
+    "title": "Vojta, sharp effective Mordell and large Galois images · Levent Alpöge et al. (mirror)",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine",
+      "number-fields",
+      "birational"
+    ],
+    "category": "number-theory",
+    "owner": "Deicyde",
+    "repo": "https://github.com/Deicyde/alpoge-dec14",
+    "root": "Arithmetic/project-06",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "kind": "mirror",
+    "lean": "4.34.1",
+    "url": "https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-06",
+    "toolchain": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-06/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Sharp effective Mordell in all degrees",
+        "decl": "w638209.w765667",
+        "areas": [
+          "diophantine"
+        ],
+        "keywords": "EffectiveMordellSharp.AllDegrees 有效莫德尔 锐界 所有次数 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-06/src/Statements/EffectiveMordellSharpProvedB.lean#L21"
+      },
+      {
+        "title": "Serre large-image bound",
+        "decl": "w081103.w765667",
+        "areas": [
+          "diophantine",
+          "number-fields"
+        ],
+        "keywords": "SerreUniformityQuestion.LargeImageAbove 塞尔 一致性 大像 伽罗瓦表示 椭圆曲线 Galois representations elliptic curves Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-06/src/Statements/SerreUniformityQuestionProvedWA.lean#L22"
+      },
+      {
+        "title": "Vojta conjecture",
+        "decl": "w946862.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "VojtaConjecture.Statement 沃伊塔 猜想 伏伊塔 沃伊塔猜想 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-06/src/Statements/VojtaConjectureProved.lean#L4"
+      }
+    ]
+  },
+  {
+    "project": "alpoge-dec14 / project-07",
+    "title": "Fueter–Pólya, polynomial values and Serre uniformity over ℚ · Levent Alpöge et al. (mirror)",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine",
+      "polynomial",
+      "number-fields"
+    ],
+    "category": "number-theory",
+    "owner": "Deicyde",
+    "repo": "https://github.com/Deicyde/alpoge-dec14",
+    "root": "Arithmetic/project-07",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "kind": "mirror",
+    "lean": "4.34.1",
+    "url": "https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-07",
+    "toolchain": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-07/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Fueter–Pólya over the integers",
+        "decl": "w966573.w765667",
+        "areas": [
+          "diophantine",
+          "polynomial"
+        ],
+        "keywords": "FueterPolyaConjecture.IntegerStatement Fueter Polya 配对多项式 整数 pairing polynomial Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-07/src/Statements/FueterPolyaConjectureProvedA.lean#L19"
+      },
+      {
+        "title": "Few polynomial values",
+        "decl": "w364194.w765667",
+        "areas": [
+          "diophantine",
+          "polynomial"
+        ],
+        "keywords": "PolynomialValues.FewValues 多项式 取值 值集 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-07/src/Statements/PolynomialValuesProvedA.lean#L17"
+      },
+      {
+        "title": "Polynomial packing in sectors",
+        "decl": "w338165.w765667",
+        "areas": [
+          "diophantine",
+          "polynomial"
+        ],
+        "keywords": "PolynomialValues.Sectors 多项式 扇形 配对多项式 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-07/src/Statements/PolynomialValuesProvedB.lean#L16"
+      },
+      {
+        "title": "Serre uniformity threshold over ℚ",
+        "decl": "w041520.w765667",
+        "areas": [
+          "diophantine",
+          "number-fields"
+        ],
+        "keywords": "SerreUniformityQuestion.SerreUniformityRatAbove 塞尔 一致性 有理数 椭圆曲线 Galois representations elliptic curves Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-07/src/Statements/SerreUniformityQuestionProvedWD.lean#L13"
+      }
+    ]
+  },
+  {
+    "project": "alpoge-dec14 / project-08",
+    "title": "Uniform Mordell counts and Serre uniformity · Levent Alpöge et al. (mirror)",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine",
+      "number-fields"
+    ],
+    "category": "number-theory",
+    "owner": "Deicyde",
+    "repo": "https://github.com/Deicyde/alpoge-dec14",
+    "root": "Arithmetic/project-08",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "kind": "mirror",
+    "lean": "4.34.1",
+    "url": "https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-08",
+    "toolchain": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-08/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Serre uniformity",
+        "decl": "w245239.w765667",
+        "areas": [
+          "diophantine",
+          "number-fields"
+        ],
+        "keywords": "SerreUniformityQuestion.SerreUniformity 塞尔 一致性 伽罗瓦表示 椭圆曲线 Galois representations elliptic curves",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-08/src/Statements/SerreUniformityQuestionProvedWC.lean#L13"
+      },
+      {
+        "title": "Uniform Mordell count",
+        "decl": "w958279.w765667",
+        "areas": [
+          "diophantine"
+        ],
+        "keywords": "UniformMordellCount.Statement 一致莫德尔 有理点 计数 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-08/src/Statements/UniformMordellCountProved.lean#L19"
+      },
+      {
+        "title": "Sharp uniform Mordell model bound",
+        "decl": "w138221.w765667",
+        "areas": [
+          "diophantine"
+        ],
+        "keywords": "UniformMordellCountSharp.Model 一致莫德尔 模型 锐界 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-08/src/Statements/UniformMordellCountSharpProvedM.lean#L58"
+      }
+    ]
+  },
+  {
+    "project": "alpoge-dec14 / project-09",
+    "title": "Explicit Bombieri–Lang height bounds · Levent Alpöge et al. (mirror)",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine",
+      "birational"
+    ],
+    "category": "number-theory",
+    "owner": "Deicyde",
+    "repo": "https://github.com/Deicyde/alpoge-dec14",
+    "root": "Arithmetic/project-09",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "kind": "mirror",
+    "lean": "4.34.1",
+    "url": "https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-09",
+    "toolchain": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-09/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Explicit computation of Bombieri–Lang heights",
+        "decl": "w349047.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "BombieriLangHeights.ExplicitlyComputed 邦别里 朗 猜想 高度 显式计算",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-09/src/Statements/BombieriLangHeightsProvedD.lean#L37"
+      }
+    ]
+  },
+  {
+    "project": "alpoge-dec14 / project-10",
+    "title": "Szpiro inequalities over ℚ · Levent Alpöge et al. (mirror)",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine"
+    ],
+    "category": "number-theory",
+    "owner": "Deicyde",
+    "repo": "https://github.com/Deicyde/alpoge-dec14",
+    "root": "Arithmetic/project-10",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "kind": "mirror",
+    "lean": "4.34.1",
+    "url": "https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10",
+    "toolchain": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Szpiro over ℚ",
+        "decl": "w266767.w765667",
+        "areas": [
+          "diophantine"
+        ],
+        "keywords": "SzpiroConjecture.OverRationals 斯皮罗 猜想 有理数 椭圆曲线 elliptic curves",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10/src/Statements/SzpiroConjectureProvedB.lean#L77"
+      },
+      {
+        "title": "Sharp Szpiro over ℚ",
+        "decl": "w345333.w765667",
+        "areas": [
+          "diophantine"
+        ],
+        "keywords": "SzpiroConjectureSharp.OverRationals 斯皮罗 猜想 锐界 有理数 椭圆曲线 elliptic curves",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10/src/Statements/SzpiroConjectureSharpProvedQ.lean#L91"
+      }
+    ]
+  },
+  {
+    "project": "alpoge-dec14 / project-11",
+    "title": "abc over ℚ, class groups and effective Roth · Levent Alpöge et al. (mirror)",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine",
+      "number-fields",
+      "irrationality",
+      "birational"
+    ],
+    "category": "number-theory",
+    "owner": "Deicyde",
+    "repo": "https://github.com/Deicyde/alpoge-dec14",
+    "root": "Arithmetic/project-11",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "kind": "mirror",
+    "lean": "4.34.1",
+    "url": "https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11",
+    "toolchain": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "abc inequality over ℚ",
+        "decl": "w072955.w765667",
+        "areas": [
+          "diophantine"
+        ],
+        "keywords": "AbcInequalityRationals.Statement abc猜想 abc 不等式 有理数 整数 classical abc rational numbers Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/AbcInequalityRationalsProved.lean#L16"
+      },
+      {
+        "title": "Class groups and number fields",
+        "decl": "w193900.w765667",
+        "areas": [
+          "number-fields"
+        ],
+        "keywords": "ClassGroupsAndFields.Statement 类群 数域 代数数论 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/ClassGroupsAndFieldsProved.lean#L32"
+      },
+      {
+        "title": "Effective Roth theorem",
+        "decl": "w310549.w765667",
+        "areas": [
+          "diophantine",
+          "irrationality"
+        ],
+        "keywords": "EffectiveRoth.Statement 有效罗特 定理 丢番图逼近 Diophantine approximation Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/EffectiveRothProved.lean#L12"
+      },
+      {
+        "title": "Effective subspace theorem",
+        "decl": "w546447.w765667",
+        "areas": [
+          "diophantine",
+          "irrationality"
+        ],
+        "keywords": "EffectiveSubspace.Statement 有效子空间定理 丢番图逼近 Diophantine approximation Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/EffectiveSubspaceProved.lean#L20"
+      },
+      {
+        "title": "Mordell for plane curves",
+        "decl": "w363960.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "MordellPlaneCurves.Statement 莫德尔 平面曲线 有理点 Levent Alpöge 2026-12-14 12月14日",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/MordellPlaneCurvesProved.lean#L16"
+      }
+    ]
+  },
+  {
+    "project": "alpoge-dec14 / project-12",
+    "title": "Height bounds for four-term diagonal equations · Levent Alpöge et al. (mirror)",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine"
+    ],
+    "category": "number-theory",
+    "owner": "Deicyde",
+    "repo": "https://github.com/Deicyde/alpoge-dec14",
+    "root": "Arithmetic/project-12",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "kind": "mirror",
+    "lean": "4.34.1",
+    "url": "https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-12",
+    "toolchain": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-12/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Four-term equation off lines",
+        "decl": "w532850.w765667",
+        "areas": [
+          "diophantine"
+        ],
+        "keywords": "FourTermEquation.Bound 四项方程 高度界 对角方程",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-12/src/Statements/FourTermEquationProvedA.lean#L16"
+      }
+    ]
+  },
+  {
+    "project": "alpoge-dec14 / project-13",
+    "title": "Number-field abc and the relative abc inequality · Levent Alpöge et al. (mirror)",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine",
+      "number-fields"
+    ],
+    "category": "number-theory",
+    "owner": "Deicyde",
+    "repo": "https://github.com/Deicyde/alpoge-dec14",
+    "root": "Arithmetic/project-13",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "kind": "mirror",
+    "lean": "4.34.1",
+    "url": "https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13",
+    "toolchain": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "abc inequality over number fields",
+        "decl": "w490576.w765667",
+        "areas": [
+          "diophantine",
+          "number-fields"
+        ],
+        "keywords": "AbcInequalityFields.Statement abc猜想 abc 不等式 数域",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13/src/Statements/AbcInequalityFieldsProved.lean#L24"
+      },
+      {
+        "title": "Relative abc inequality",
+        "decl": "w001493.w765667",
+        "areas": [
+          "diophantine",
+          "number-fields"
+        ],
+        "keywords": "AbcInequalityRelative.RelativeForm abc猜想 相对 abc 不等式 数域",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13/src/Statements/AbcInequalityRelativeProvedA.lean#L17"
+      }
+    ]
+  },
+  {
+    "project": "alpoge-dec14 / project-zeros",
+    "title": "Extended Riemann hypothesis, Artin holomorphy and Dedekind zeta quotients · Levent Alpöge et al. (mirror)",
+    "topic": "Number theory",
+    "areas": [
+      "zeta",
+      "number-fields",
+      "complex"
+    ],
+    "category": "number-theory",
+    "owner": "Deicyde",
+    "repo": "https://github.com/Deicyde/alpoge-dec14",
+    "root": "Arithmetic/project-zeros",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "kind": "mirror",
+    "lean": "4.34.1",
+    "url": "https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros",
+    "toolchain": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Artin holomorphy",
+        "decl": "w897157",
+        "areas": [
+          "zeta",
+          "number-fields",
+          "complex"
+        ],
+        "keywords": "ArtinHolomorphy.Statement 阿廷 猜想 全纯性 L函数 Artin L-functions",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/ArtinHolomorphyProved.lean#L4"
+      },
+      {
+        "title": "Dedekind zeta quotient",
+        "decl": "w257247.w765667",
+        "areas": [
+          "zeta",
+          "number-fields",
+          "complex"
+        ],
+        "keywords": "DedekindConjecture.Quotient 戴德金 猜想 ζ函数 商",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/DedekindConjectureProvedC.lean#L8"
+      },
+      {
+        "title": "Dedekind zeta for a compositum",
+        "decl": "w638770.w765667",
+        "areas": [
+          "zeta",
+          "number-fields",
+          "complex"
+        ],
+        "keywords": "DedekindConjecture.Compositum 戴德金 猜想 ζ函数 合成域",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/DedekindConjectureProvedE.lean#L87"
+      },
+      {
+        "title": "Extended Riemann hypothesis for Dedekind zeta",
+        "decl": "w493061.w765667",
+        "areas": [
+          "zeta",
+          "number-fields",
+          "complex"
+        ],
+        "keywords": "ExtendedRiemannHypothesis.Statement ERH 黎曼猜想 扩展黎曼猜想 戴德金 ζ函数 数域",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/ExtendedRiemannHypothesisProvedB.lean#L10"
+      }
+    ]
+  },
+  {
+    "project": "alpoge-dec14 / project-zilber-pink",
+    "title": "Zilber–Pink and height bounds · Levent Alpöge et al. (mirror)",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine",
+      "birational"
+    ],
+    "category": "number-theory",
+    "owner": "Deicyde",
+    "repo": "https://github.com/Deicyde/alpoge-dec14",
+    "root": "Arithmetic/project-zilber-pink",
+    "rev": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+    "kind": "mirror",
+    "lean": "4.34.1",
+    "url": "https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zilber-pink",
+    "toolchain": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zilber-pink/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude 2026-12-14 12月14日",
+    "links": [
+      {
+        "title": "Zilber–Pink conjecture",
+        "decl": "w078528.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "ZilberPinkConjecture.Statement Zilber Pink 齐尔伯 平克 猜想 unlikely intersections 非典型相交",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zilber-pink/src/Statements/ZilberPinkConjectureProvedC.lean#L5"
+      },
+      {
+        "title": "Zilber–Pink heights",
+        "decl": "w225141.w765667",
+        "areas": [
+          "diophantine",
+          "birational"
+        ],
+        "keywords": "ZilberPinkHeights.Statement Zilber Pink 齐尔伯 平克 高度 非典型相交",
+        "url": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zilber-pink/src/Statements/ZilberPinkHeightsProvedC.lean#L4"
+      }
+    ]
   },
   {
     "project": "Heights",
@@ -4462,7 +5388,7 @@
     "lean": "4.32.2",
     "url": "https://github.com/kim-em/erdos-unit-distance/tree/d748fd08b40a72f61e982325f2f0599228ca08b3",
     "toolchain": "https://github.com/kim-em/erdos-unit-distance/blob/d748fd08b40a72f61e982325f2f0599228ca08b3/lean-toolchain",
-    "keywords": "莱文特 艾尔德什 单位距离 Levent Alpoge",
+    "keywords": "Levent Alpöge 艾尔德什 单位距离",
     "links": []
   },
   {

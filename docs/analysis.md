@@ -8,7 +8,7 @@
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/analysis.json](../data/analysis.json)
 
 - [Real analysis and calculus · 实分析与微积分](#real) (7)
-- [Complex analysis and series · 复分析与级数](#complex) (15)
+- [Complex analysis and series · 复分析与级数](#complex) (16)
 - [Fourier analysis and inequalities · 傅里叶分析与调和分析](#fourier) (8)
 - [Functional analysis and operators · 泛函分析与算子理论](#operators) (5)
 - [Measure and ergodic theory · 测度与遍历理论](#measure) (7)
@@ -41,6 +41,8 @@
 - [Several complex variables](https://github.com/bjbraams/lean-SCV/tree/8e67c93adb9342d922c06bf1fbe5301a98847c0e) · `bjbraams/lean-SCV` · [Lean 4.36.0-rc1](https://github.com/bjbraams/lean-SCV/blob/8e67c93adb9342d922c06bf1fbe5301a98847c0e/lean-toolchain)
 - [Value distribution theory](https://github.com/kebekus/ProjectVD/tree/e117b0bddb1ba01c321cf9afc5344892a588f7e6) · `kebekus/ProjectVD` · [Lean 4.37.0-rc2](https://github.com/kebekus/ProjectVD/blob/e117b0bddb1ba01c321cf9afc5344892a588f7e6/lean-toolchain)
 - [Critical and distinct zeros of the Riemann zeta function](https://github.com/AxiomMath/ZetaZerosV2/tree/1d7edeb4e67096f9da1b37cd4b763e8b73886655) · `AxiomMath/ZetaZerosV2` · [Lean 4.34.0-rc2](https://github.com/AxiomMath/ZetaZerosV2/blob/1d7edeb4e67096f9da1b37cd4b763e8b73886655/lean-toolchain)
+- [Extended Riemann hypothesis, Artin holomorphy and Dedekind zeta quotients · Levent Alpöge et al. (mirror)](https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros) · `Deicyde/alpoge-dec14` · [Lean 4.34.1](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/lean-toolchain)
+  - [Artin holomorphy](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/ArtinHolomorphyProved.lean#L4) · [Dedekind zeta quotient](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/DedekindConjectureProvedC.lean#L8) · [Dedekind zeta for a compositum](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/DedekindConjectureProvedE.lean#L87) · [Extended Riemann hypothesis for Dedekind zeta](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/ExtendedRiemannHypothesisProvedB.lean#L10)
 - [Jensen polynomials for Riemann and Dedekind zeta functions](https://github.com/AxiomMath/RiemannJensen/tree/99f4e82d63ea2decb9a671d7e49595b7f79dcee6) · `AxiomMath/RiemannJensen` · [Lean 4.36.0](https://github.com/AxiomMath/RiemannJensen/blob/99f4e82d63ea2decb9a671d7e49595b7f79dcee6/lean-toolchain)
 - [Local complex analytic geometry and the Nullstellensatz](https://github.com/BochaoKong/nullstellensatz/tree/029697242294aea7989bf5d391199696a43490df) · `BochaoKong/nullstellensatz` · [Lean 4.32.0](https://github.com/BochaoKong/nullstellensatz/blob/029697242294aea7989bf5d391199696a43490df/lean-toolchain)
 - [Prime number theorem and analytic number theory](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/471f10c8164d59ed782680c5cd5d884e632e43c9) · `AlexKontorovich/PrimeNumberTheoremAnd` · [Lean 4.36.0](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/471f10c8164d59ed782680c5cd5d884e632e43c9/lean-toolchain)

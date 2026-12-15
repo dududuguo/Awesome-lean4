@@ -27,6 +27,7 @@ Run these commands from the repository root with Python 3.9 or later. Catalog se
 ```sh
 python code/awesome.py 随机矩阵 --kind projects
 python code/awesome.py --kind examples 中心化
+python code/awesome.py Levent Alpöge abc --kind links
 python code/awesome.py plasma erdos 173
 python code/awesome.py --area concentration --kind links --limit 5
 python code/awesome.py 次高斯 --lean 4.29.1

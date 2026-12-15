@@ -7,7 +7,7 @@
 
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/combinatorics.json](../data/combinatorics.json)
 
-- [Additive combinatorics · 加法组合](#additive) (9)
+- [Additive combinatorics · 加法组合](#additive) (10)
 - [Graphs and networks · 图论与网络](#graph) (23)
 - [Coloring and Ramsey theory · 染色与拉姆齐理论](#coloring) (7)
 - [Extremal combinatorics · 极值组合与集合族](#extremal) (10)
@@ -16,7 +16,7 @@
 - [Discrete geometry · 离散几何](#discrete-geometry) (9)
 - [Boolean functions · 布尔函数分析](#boolean) (3)
 - [Combinatorial games and surreal numbers · 组合博弈与超实数](#games) (3)
-- [Discrete structures and sequences · 离散结构与序列](#sequences) (8)
+- [Discrete structures and sequences · 离散结构与序列](#sequences) (9)
 
 <a name="additive"></a>
 
@@ -32,6 +32,8 @@
   - [Polynomial Freiman–Ruzsa over 𝔽₂](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/PFR/Main.lean#L261) · [Entropic Ruzsa triangle inequality](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/PFR/ForMathlib/Entropy/RuzsaDist.lean#L443)
 - [Square-difference-free sets](https://github.com/JD-Jones-ASES/ns-lean/tree/035e9b0c147630e35631e4401433660f695d1fba) · `JD-Jones-ASES/ns-lean` · [Lean 4.33.0](https://github.com/JD-Jones-ASES/ns-lean/blob/035e9b0c147630e35631e4401433660f695d1fba/lean-toolchain)
 - [Chen’s theorem · Goldbach 1+2](https://github.com/subfish-zhou/goldbach-lean/tree/9d4c3a4010d42aedd9e7231bf94386019cfffccc) · `subfish-zhou/goldbach-lean` · [Lean 4.33.0-rc1](https://github.com/subfish-zhou/goldbach-lean/blob/9d4c3a4010d42aedd9e7231bf94386019cfffccc/lean-toolchain)
+- [Effective Mordell, recurrence sequences and sum–product bounds · Levent Alpöge et al. (mirror)](https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03) · `Deicyde/alpoge-dec14` · [Lean 4.34.1](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/lean-toolchain)
+  - [Erdős–Szemerédi sum–product bounds over number fields](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/ErdosSzemerediProved.lean#L20)
 - [Erdős 535 · equal pairwise gcds](https://github.com/plasma-ai/erdos-535/tree/f71f5b894d008b4ddafe13754b350b7fb3417692) · `plasma-ai/erdos-535` · [Lean 4.35.0](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/lean-toolchain)
   - [GCD bound](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/Solution.lean#L37)
 
@@ -196,6 +198,8 @@
 - [Upper bounds for superpermutations](https://github.com/jaypantone/superperm-upper-43-80/tree/c8fb7ffdd69be1375580710ae11b47a295b1f0f6) · `jaypantone/superperm-upper-43-80` · [Lean 4.31.0](https://github.com/jaypantone/superperm-upper-43-80/blob/c8fb7ffdd69be1375580710ae11b47a295b1f0f6/lean-toolchain)
 - [Array swaps and permutations](https://github.com/somombo/swaps-perm/tree/bd51359b6e432a09e3c04f17928455e7af2fe59d) · `somombo/swaps-perm` · [Lean 4.7.0](https://github.com/somombo/swaps-perm/blob/bd51359b6e432a09e3c04f17928455e7af2fe59d/lean-toolchain)
 - [Demazure products and permutations](https://github.com/npflueger/demazure/tree/85c60aa6d49f1f1d701ec714ad8a681706087695) · `npflueger/demazure` · [Lean 4.31.0-rc2](https://github.com/npflueger/demazure/blob/85c60aa6d49f1f1d701ec714ad8a681706087695/lean-toolchain)
+- [Effective Mordell, recurrence sequences and sum–product bounds · Levent Alpöge et al. (mirror)](https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03) · `Deicyde/alpoge-dec14` · [Lean 4.34.1](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/lean-toolchain)
+  - [Positivity of recurrence sequences](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemPositivityProved.lean#L55) · [Skolem problem](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemProblemProved.lean#L43)
 - [Narayana transforms and stack sorting](https://github.com/AxiomMath/LogNarayana/tree/1fe271f9c93ae4f14dff388e46bc66218cdd1ece) · `AxiomMath/LogNarayana` · [Lean 4.36.0](https://github.com/AxiomMath/LogNarayana/blob/1fe271f9c93ae4f14dff388e46bc66218cdd1ece/lean-toolchain)
 - [Record compositions of alternating permutations](https://github.com/AxiomMath/record-compositions/tree/b1067cc48c378499be944d693c1665e5e9abd18e) · `AxiomMath/record-compositions` · [Lean 4.31.0](https://github.com/AxiomMath/record-compositions/blob/b1067cc48c378499be944d693c1665e5e9abd18e/lean-toolchain)
 
