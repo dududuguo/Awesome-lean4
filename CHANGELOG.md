@@ -11,3 +11,4 @@
 - 中英文首页按用途列出全部 Lean MCP 服务，新增 [BeaconLight 数学检索](docs/mcp.md#search)。
 - 中英文首页移除学科名称上的链接，保留各研究方向的直达链接。
 - 收录 Levent Alpöge、匿名合作者与 Claude 的 [12 月 14 日 Lean 源码镜像](https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92)，覆盖 [15 个项目和 41 份命题](https://math.mit.edu/~drew/alpoge-anon-claude/)，新增 59 个声明链接和 3 个[调用示例](docs/examples.md)。可按 [abc 与 Vojta 猜想](docs/number-theory.md#diophantine)、[扩展黎曼猜想](docs/number-theory.md#zeta)等方向查找。
+- 更新 [OpenAI 数学仓库](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md)的快照，新增[比尔猜想](docs/number-theory.md#diophantine)及其推导[费马大定理](docs/number-theory.md#flt)的 4 个声明和 3 个[调用示例](docs/examples.md#number-theory)。

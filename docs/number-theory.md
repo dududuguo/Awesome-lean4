@@ -9,11 +9,11 @@
 
 - [Primes and sieves · 素数分布与筛法](#primes) (13)
 - [Zeta and L-functions · ζ 函数与 L 函数](#zeta) (16)
-- [Fermat’s last theorem · 费马大定理](#flt) (4)
+- [Fermat’s last theorem · 费马大定理](#flt) (5)
 - [Modular forms · 模形式](#modular-forms) (8)
 - [Partitions and q-series · 整数分拆与 q 级数](#partitions) (15)
 - [Number fields and class field theory · 代数数论与类域论](#number-fields) (26)
-- [Diophantine problems and arithmetic geometry · 丢番图问题与算术几何](#diophantine) (26)
+- [Diophantine problems and arithmetic geometry · 丢番图问题与算术几何](#diophantine) (27)
 - [Arithmetic functions and integer sequences · 算术函数与整数序列](#arithmetic) (17)
 - [Irrationality and transcendence · 无理性与超越数](#irrationality) (6)
 - [Exponential sums · 指数和](#exponential-sums) (2)
@@ -79,6 +79,8 @@
   - [Frey curve at bad primes](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/FLT/FreyCurve/Basic.lean#L157) · [Uniformizer decomposition](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/FLT/DedekindDomain/AdicValuation.lean#L498) ([Use / 用法](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/FLT/DedekindDomain/AdicValuation.lean#L525))
 - [Fermat’s last theorem · research artifact](https://github.com/anthropics/fermats-last-theorem/tree/6e837e75355538c7f80bab5b956861e86c4eacc2) · `anthropics/fermats-last-theorem` · [Lean 4.33.1](https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/lean-toolchain)
   - [Fermat’s last theorem](https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/Theorems/Thm_fermat_last_theorem.lean#L128)
+- [OpenAI mathematics · selected papers in Lean](https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI) · `openai/math` · [Lean 4.34.1](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/lean-toolchain)
+  - [Beal’s conjecture in gcd form](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/GCD.lean#L38) ([Use / 用法](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/FermatLastTheorem.lean#L36)) · [Fermat’s last theorem from Beal’s conjecture](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/FermatLastTheorem.lean#L32)
 
 [↑ Top](#overview)
 
@@ -211,6 +213,8 @@
   - [Frey curve at bad primes](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/FLT/FreyCurve/Basic.lean#L157)
 - [Fermat’s last theorem · research artifact](https://github.com/anthropics/fermats-last-theorem/tree/6e837e75355538c7f80bab5b956861e86c4eacc2) · `anthropics/fermats-last-theorem` · [Lean 4.33.1](https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/lean-toolchain)
   - [Fermat’s last theorem](https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/Theorems/Thm_fermat_last_theorem.lean#L128)
+- [OpenAI mathematics · selected papers in Lean](https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI) · `openai/math` · [Lean 4.34.1](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/lean-toolchain)
+  - [Beal’s conjecture from four exponent families](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Signatures.lean#L56) ([Use / 用法](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Main.lean#L40)) · [Beal’s conjecture via a common prime divisor](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Main.lean#L31) ([Use / 用法](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/GCD.lean#L40)) · [Beal’s conjecture in gcd form](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/GCD.lean#L38) ([Use / 用法](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/FermatLastTheorem.lean#L36)) · [Fermat’s last theorem from Beal’s conjecture](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/FermatLastTheorem.lean#L32)
 - [Ramanujan tau values assuming abc](https://github.com/AxiomMath/ramanujan-tau-misses-primes/tree/58669f754852dbd4b7afa061b0272bd93ecf35b4) · `AxiomMath/ramanujan-tau-misses-primes` · [Lean 4.34.0-rc2](https://github.com/AxiomMath/ramanujan-tau-misses-primes/blob/58669f754852dbd4b7afa061b0272bd93ecf35b4/lean-toolchain)
 
 [↑ Top](#overview)

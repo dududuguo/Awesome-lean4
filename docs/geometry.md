@@ -46,8 +46,8 @@
 - [Moving sofa problem](https://github.com/deancureton/MovingSofa/tree/4d5569131940815f47a9ccf3e90a4c5043c56127) · `deancureton/MovingSofa` · [Lean 4.35.0-rc1](https://github.com/deancureton/MovingSofa/blob/4d5569131940815f47a9ccf3e90a4c5043c56127/lean-toolchain)
 - [Noperthedron and the Rupert property](https://github.com/jcreedcmu/Noperthedron/tree/b5d6a8d1ca1e03d5cb9e4749da84a64c6db4f677) · `jcreedcmu/Noperthedron` · [Lean 4.36.0](https://github.com/jcreedcmu/Noperthedron/blob/b5d6a8d1ca1e03d5cb9e4749da84a64c6db4f677/lean-toolchain)
 - [Rupert’s problem for convex polyhedra](https://github.com/dwrensha/Rupert.lean/tree/53702ca24517e415876414dca65463ae85db3d9f) · `dwrensha/Rupert.lean` · [Lean 4.35.0](https://github.com/dwrensha/Rupert.lean/blob/53702ca24517e415876414dca65463ae85db3d9f/lean-toolchain)
-- [OpenAI mathematics · selected papers in Lean](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI) · `openai/math` · [Lean 4.34.1](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/lean-toolchain)
-  - [Symmetric Mahler inequality](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Analysis/Mahler/MainTheorem.lean#L12)
+- [OpenAI mathematics · selected papers in Lean](https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI) · `openai/math` · [Lean 4.34.1](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/lean-toolchain)
+  - [Symmetric Mahler inequality](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/Analysis/Mahler/MainTheorem.lean#L12)
 
 [↑ Top](#overview)
 

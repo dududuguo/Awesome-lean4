@@ -9812,17 +9812,19 @@
     "areas": [
       "papers",
       "convex",
-      "graph"
+      "graph",
+      "diophantine",
+      "flt"
     ],
     "category": "collections",
     "owner": "openai",
     "repo": "https://github.com/openai/math",
     "root": "lean",
-    "rev": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "rev": "d8a83e95f2784780115951f4e26343f0de305676",
     "kind": "project",
     "lean": "4.34.1",
-    "url": "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI",
-    "toolchain": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/lean-toolchain",
+    "url": "https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI",
+    "toolchain": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/lean-toolchain",
     "keywords": "OAI 数学论文",
     "links": [
       {
@@ -9833,7 +9835,7 @@
           "convex"
         ],
         "keywords": "凸几何 马勒不等式 convex geometry volume polar",
-        "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Analysis/Mahler/MainTheorem.lean#L12"
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/Analysis/Mahler/MainTheorem.lean#L12"
       },
       {
         "title": "Bounded treewidth and L¹ embeddings",
@@ -9843,7 +9845,7 @@
           "graph"
         ],
         "keywords": "graph metric 图论 树宽 嵌入",
-        "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Combinatorics/TreewidthL1/Main.lean#L135"
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/Combinatorics/TreewidthL1/Main.lean#L135"
       },
       {
         "title": "Removing empty bags in tree decompositions",
@@ -9853,13 +9855,73 @@
           "graph"
         ],
         "keywords": "graph 图论 树分解",
-        "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Combinatorics/TreewidthL1/Main.lean#L11",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/Combinatorics/TreewidthL1/Main.lean#L11",
         "example": {
           "title": "Remove empty bags from a tree decomposition",
           "zh": "从树分解中去除空袋",
           "area": "graph",
-          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Combinatorics/TreewidthL1/Main.lean#L153"
+          "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/Combinatorics/TreewidthL1/Main.lean#L153"
         }
+      },
+      {
+        "title": "Beal’s conjecture from four exponent families",
+        "decl": "OAI.NumberTheory.Beal.conjecture_of_signature_families",
+        "areas": [
+          "papers",
+          "diophantine"
+        ],
+        "keywords": "Beal conjecture 比尔猜想 指数分类 signature reduction",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Signatures.lean#L56",
+        "example": {
+          "title": "Combine four families of exponent exclusions to prove Beal’s conjecture",
+          "zh": "合并四类指数的排除结果，推出比尔猜想",
+          "area": "diophantine",
+          "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Main.lean#L40"
+        }
+      },
+      {
+        "title": "Beal’s conjecture via a common prime divisor",
+        "decl": "OAI.NumberTheory.Beal.conjecture",
+        "areas": [
+          "papers",
+          "diophantine"
+        ],
+        "keywords": "Beal conjecture 比尔猜想 公共素因子 公共质因子 完全幂",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Main.lean#L31",
+        "example": {
+          "title": "Convert a common prime divisor into a lower bound on the gcd",
+          "zh": "用公共素因子证明三个底数的最大公约数大于 1",
+          "area": "diophantine",
+          "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/GCD.lean#L40"
+        }
+      },
+      {
+        "title": "Beal’s conjecture in gcd form",
+        "decl": "BealConjecture.beal_conjecture",
+        "areas": [
+          "papers",
+          "diophantine",
+          "flt"
+        ],
+        "keywords": "Beal conjecture 比尔猜想 最大公约数 coprime 互素",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/GCD.lean#L38",
+        "example": {
+          "title": "Apply Beal’s conjecture with equal exponents to prove Fermat’s last theorem",
+          "zh": "令三个指数相等，用比尔猜想证明费马大定理",
+          "area": "flt",
+          "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/FermatLastTheorem.lean#L36"
+        }
+      },
+      {
+        "title": "Fermat’s last theorem from Beal’s conjecture",
+        "decl": "OAI.NumberTheory.Beal.fermatLastTheorem",
+        "areas": [
+          "papers",
+          "flt",
+          "diophantine"
+        ],
+        "keywords": "Beal FLT Fermat 费马大定理 费马最后定理 比尔猜想",
+        "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/FermatLastTheorem.lean#L32"
       }
     ]
   },

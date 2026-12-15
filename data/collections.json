@@ -61,10 +61,10 @@
     "lean": "4.35.0-rc3"
   },
   {
-    "areas": ["papers", "convex", "graph"],
+    "areas": ["papers", "convex", "graph", "diophantine", "flt"],
     "repo": "openai/math",
     "title": "OpenAI mathematics · selected papers in Lean",
-    "rev": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "rev": "d8a83e95f2784780115951f4e26343f0de305676",
     "lean": "4.34.1",
     "root": "lean",
     "keywords": "OAI 数学论文",
@@ -95,6 +95,52 @@
         },
         "keywords": "graph 图论 树分解",
         "areas": ["papers", "graph"]
+      },
+      {
+        "title": "Beal’s conjecture from four exponent families",
+        "decl": "OAI.NumberTheory.Beal.conjecture_of_signature_families",
+        "source": "lean/OAI/NumberTheory/Beal/Signatures.lean#L56",
+        "keywords": "Beal conjecture 比尔猜想 指数分类 signature reduction",
+        "areas": ["papers", "diophantine"],
+        "example": {
+          "title": "Combine four families of exponent exclusions to prove Beal’s conjecture",
+          "zh": "合并四类指数的排除结果，推出比尔猜想",
+          "area": "diophantine",
+          "source": "lean/OAI/NumberTheory/Beal/Main.lean#L40"
+        }
+      },
+      {
+        "title": "Beal’s conjecture via a common prime divisor",
+        "decl": "OAI.NumberTheory.Beal.conjecture",
+        "source": "lean/OAI/NumberTheory/Beal/Main.lean#L31",
+        "keywords": "Beal conjecture 比尔猜想 公共素因子 公共质因子 完全幂",
+        "areas": ["papers", "diophantine"],
+        "example": {
+          "title": "Convert a common prime divisor into a lower bound on the gcd",
+          "zh": "用公共素因子证明三个底数的最大公约数大于 1",
+          "area": "diophantine",
+          "source": "lean/OAI/NumberTheory/Beal/GCD.lean#L40"
+        }
+      },
+      {
+        "title": "Beal’s conjecture in gcd form",
+        "decl": "BealConjecture.beal_conjecture",
+        "source": "lean/OAI/NumberTheory/Beal/GCD.lean#L38",
+        "keywords": "Beal conjecture 比尔猜想 最大公约数 coprime 互素",
+        "areas": ["papers", "diophantine", "flt"],
+        "example": {
+          "title": "Apply Beal’s conjecture with equal exponents to prove Fermat’s last theorem",
+          "zh": "令三个指数相等，用比尔猜想证明费马大定理",
+          "area": "flt",
+          "source": "lean/OAI/NumberTheory/Beal/FermatLastTheorem.lean#L36"
+        }
+      },
+      {
+        "title": "Fermat’s last theorem from Beal’s conjecture",
+        "decl": "OAI.NumberTheory.Beal.fermatLastTheorem",
+        "source": "lean/OAI/NumberTheory/Beal/FermatLastTheorem.lean#L32",
+        "keywords": "Beal FLT Fermat 费马大定理 费马最后定理 比尔猜想",
+        "areas": ["papers", "flt", "diophantine"]
       }
     ],
     "entry": "lean/OAI"
