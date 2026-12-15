@@ -5,7 +5,7 @@
 
 A collection of mathematical libraries and proofs in Lean 4, organized by topic. Jump to a theorem’s source or [see how a lemma is used in another proof](docs/examples.md).
 
-[简体中文](readme_zh.md) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · [Changelog](CHANGELOG.md) · [Add your project](CONTRIBUTING.md)
+[简体中文](README_zh.md) · [Lean MCP servers](docs/mcp.md) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · [Changelog](CHANGELOG.md) · [Add your project](CONTRIBUTING.md)
 
 ## Subjects
 

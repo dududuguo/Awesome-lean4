@@ -6,6 +6,7 @@ import re
 import sys
 
 from catalog import AREAS, ROOT, TEAMS, TOPICS, normalize, projects, search
+from mcp_index import directory as mcp_directory, search_servers
 
 HEADER = "<!-- Generated from topics.json and data/*.json with python code/awesome.py --readme -->"
 
@@ -42,7 +43,7 @@ def entry_lines(group, area=None):
 def subject_page(key, buckets):
     info = TOPICS[key]
     lines = [HEADER, '<a name="overview"></a>', "", f"# {info['title']} · {info['zh']}", "",
-             "[All subjects](../README.md) · [中文目录](../readme_zh.md) · [By team](teams.md) · [使用说明 / Guide](usage.md)", "",
+             "[All subjects](../README.md) · [中文目录](../README_zh.md) · [By team](teams.md) · [使用说明 / Guide](usage.md)", "",
              f"[Submit a project / 提交项目](../CONTRIBUTING.md) · [data/{key}.json](../data/{key}.json)", ""]
     for slug, area in info["areas"].items():
         lines.append(f"- [{area['title']} · {area['zh']}](#{slug}) ({len(buckets[slug])})")
@@ -54,7 +55,7 @@ def subject_page(key, buckets):
 
 def team_page(rows):
     lines = [HEADER, "# Projects by team · 按团队查找", "",
-             "[All subjects](../README.md) · [中文目录](../readme_zh.md) · [使用说明 / Guide](usage.md)", "",
+             "[All subjects](../README.md) · [中文目录](../README_zh.md) · [使用说明 / Guide](usage.md)", "",
              "Teams are grouped by GitHub owner. A project can include work from other contributors.", "",
              " · ".join(f"[{name}](#{team_anchor(name)})" for name in TEAMS.values())]
     for owner, name in TEAMS.items():
@@ -85,7 +86,7 @@ def examples_page(rows):
                 subject = AREAS[ex["area"]]["topic"]
                 groups.setdefault(subject, []).append((p, link, ex))
     lines = [HEADER, "# Reuse examples · 按用途找引理", "",
-             "[All subjects](../README.md) · [中文目录](../readme_zh.md) · [搜索更多引理](usage.md#lemmas)", "",
+             "[All subjects](../README.md) · [中文目录](../README_zh.md) · [搜索更多引理](usage.md#lemmas)", "",
              "Select a Lean name to read its statement. **See use** opens a proof that calls it at the same commit.", "",
              "点声明名看需要满足的假设，点**看用法**看其他证明怎样传参或改写目标。", "",
              " · ".join(f"[{info['title']} / {info['zh']}](#{key})" for key, info in TOPICS.items() if key in groups)]
@@ -115,13 +116,13 @@ def homepage(lang):
     if lang == "zh":
         intro = ("这里按数学领域整理了 Lean 4 数学库和形式化项目。"
                  "你可以直接查看定理的源码，也可以[看别人如何在证明中使用引理](docs/examples.md)。")
-        nav = ("[English](README.md) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · "
+        nav = ("[English](README.md) · [Lean MCP 工具](docs/mcp.md) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · "
                "[更新日志](CHANGELOG.md) · [提交你的仓库](CONTRIBUTING.md)")
         subjects_heading, teams_heading = "数学领域", "团队"
     else:
         intro = ("A collection of mathematical libraries and proofs in Lean 4, organized by topic. "
                  "Jump to a theorem’s source or [see how a lemma is used in another proof](docs/examples.md).")
-        nav = ("[简体中文](readme_zh.md) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · "
+        nav = ("[简体中文](README_zh.md) · [Lean MCP servers](docs/mcp.md) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · "
                "[Changelog](CHANGELOG.md) · [Add your project](CONTRIBUTING.md)")
         subjects_heading, teams_heading = "Subjects", "Teams"
     return markdown([
@@ -145,8 +146,9 @@ def pages(rows):
         yield f"docs/{key}.md", subject_page(key, buckets)
     yield "docs/teams.md", team_page(rows)
     yield "docs/examples.md", examples_page(rows)
+    yield "docs/mcp.md", mcp_directory()
     yield "README.md", homepage("title")
-    yield "readme_zh.md", homepage("zh")
+    yield "README_zh.md", homepage("zh")
     yield "catalog.json", json.dumps(rows, ensure_ascii=False, indent=2) + "\n"
 
 
@@ -157,7 +159,7 @@ def main():
     parser.add_argument("--owner", help="GitHub owner or team name")
     parser.add_argument("--topic", choices=TOPICS, help="subject, including cross-listed projects")
     parser.add_argument("--area", help="research area ID or exact English or Chinese label")
-    parser.add_argument("--kind", choices=["projects", "links", "examples"])
+    parser.add_argument("--kind", choices=["projects", "links", "examples", "mcp"])
     parser.add_argument("--limit", type=int)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--list-topics", action="store_true", help="list subjects and area IDs")
@@ -171,8 +173,8 @@ def main():
     if args.list_topics:
         print(json.dumps(TOPICS, ensure_ascii=False, indent=2))
         return
-    rows = list(projects())
     if args.readme or args.check:
+        rows = list(projects())
         stale = []
         for name, content in pages(rows):
             path = ROOT / name
@@ -190,6 +192,14 @@ def main():
         parser.error("queries must contain letters or numbers")
     if args.limit is not None and args.limit < 1:
         parser.error("--limit must be positive")
+    if args.kind == "mcp" or (not args.kind and words and words[0].lower() == "mcp"):
+        if args.lean or args.topic or args.area:
+            parser.error("MCP servers use keywords and --owner, not Lean project filters")
+        if words and words[0].lower() == "mcp":
+            words = words[1:]
+        hits = search_servers(words, args.owner)
+        print(json.dumps(list(hits)[:args.limit], ensure_ascii=False, indent=2))
+        return
     area = None
     if args.area is not None:
         area = next((slug for slug, a in AREAS.items()
@@ -198,7 +208,7 @@ def main():
             parser.error("unknown --area, see --list-topics")
         if args.topic and args.topic != AREAS[area]["topic"]:
             parser.error("--area does not belong to --topic")
-    hits = search(rows, words, lean=args.lean, owner=args.owner, topic=args.topic,
+    hits = search(projects(), words, lean=args.lean, owner=args.owner, topic=args.topic,
                   area=area, kind=args.kind or "auto")
     print(json.dumps(list(hits)[:args.limit], ensure_ascii=False, indent=2))
 

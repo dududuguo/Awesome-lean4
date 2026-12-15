@@ -1,7 +1,7 @@
 <!-- Generated from topics.json and data/*.json with python code/awesome.py --readme -->
 # Projects by team · 按团队查找
 
-[All subjects](../README.md) · [中文目录](../readme_zh.md) · [使用说明 / Guide](usage.md)
+[All subjects](../README.md) · [中文目录](../README_zh.md) · [使用说明 / Guide](usage.md)
 
 Teams are grouped by GitHub owner. A project can include work from other contributors.
 

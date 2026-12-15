@@ -3,7 +3,7 @@
 
 # Optimization and applied mathematics · 优化与应用数学
 
-[All subjects](../README.md) · [中文目录](../readme_zh.md) · [By team](teams.md) · [使用说明 / Guide](usage.md)
+[All subjects](../README.md) · [中文目录](../README_zh.md) · [By team](teams.md) · [使用说明 / Guide](usage.md)
 
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/applied.json](../data/applied.json)
 
