@@ -3,7 +3,9 @@
 
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-A collection of mathematical libraries and proofs in Lean 4, organized by topic. Jump to a theorem’s source or [see how a lemma is used in another proof](docs/examples.md).
+**Find reusable Lean 4 theorems and lemmas by research area.** Each project links to a source snapshot and its Lean version. For selected results, jump to a declaration or [see how another proof uses it](docs/examples.md).
+
+**426** repositories · **85** research areas · **123** declaration links · **23** usage examples · **27** Lean MCP servers
 
 [简体中文](README_zh.md) · [Lean MCP servers](#lean-mcp-servers) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · [Changelog](CHANGELOG.md) · [Add your project](CONTRIBUTING.md)
 

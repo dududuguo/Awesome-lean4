@@ -65,6 +65,17 @@ class CatalogTest(unittest.TestCase):
         sample = dict(self.rows[0], lean="4.37.0-rc1")
         self.assertFalse(list(search([sample], [], lean="4.37.0")))
 
+    def test_homepage_counts_match_the_catalog(self):
+        repos = {row["repo"].casefold() for row in self.rows}
+        areas = {slug for row in self.rows for slug in row["areas"]}
+        counts = (len(repos), len(areas), len(self.find(kind="links")),
+                  len(self.find(kind="examples")), len(list(servers())))
+        for name, words in (("README.md", ("repositories", "research areas", "declaration links",
+                                            "usage examples", "Lean MCP servers")),
+                            ("README_zh.md", ("个仓库", "个研究方向", "个声明链接", "个调用示例", "个 Lean MCP 服务"))):
+            expected = " · ".join(f"**{count}** {word}" for count, word in zip(counts, words))
+            self.assertIn(expected, self.outputs[name].split("\n## ", 1)[0].splitlines())
+
     def test_readmes_link_to_each_other_and_the_guide(self):
         guide = (ROOT / "docs/usage.md").read_text(encoding="utf-8")
         self.assertNotIn("docs/usage.md", self.outputs)

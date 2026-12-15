@@ -3,7 +3,9 @@
 
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-这里按数学领域整理了 Lean 4 数学库和形式化项目。你可以直接查看定理的源码，也可以[看别人如何在证明中使用引理](docs/examples.md)。
+**按研究方向查找可复用的 Lean 4 定理和引理。** 每个项目都附有源码快照和 Lean 版本。部分条目还提供声明链接和[引理调用示例](docs/examples.md)。
+
+**426** 个仓库 · **85** 个研究方向 · **123** 个声明链接 · **23** 个调用示例 · **27** 个 Lean MCP 服务
 
 [English](README.md) · [Lean MCP 工具](#lean-mcp-工具) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · [更新日志](CHANGELOG.md) · [提交你的仓库](CONTRIBUTING.md)
 

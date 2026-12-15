@@ -46,9 +46,8 @@ def search_servers(words, owner=None):
             yield row
 
 
-def overview(lang):
+def overview(lang, rows):
     """Show every server on both homepages, grouped by the task it supports."""
-    rows = list(servers())
     if lang == "zh":
         yield "## Lean MCP 工具"
         yield ""
@@ -69,8 +68,7 @@ def overview(lang):
         yield f"| **[{label}](docs/mcp.md#{key})** | {links} |"
 
 
-def directory():
-    rows = list(servers())
+def directory(rows):
     lines = [
         "<!-- Generated from data/tools/mcp.json with python code/awesome.py --readme -->",
         "# Lean MCP servers", "",

@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Check catalog
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.9"
+      - name: Preview JSON-only contributions
+        if: github.event_name == 'pull_request'
+        run: |
+          # The first parent of the PR merge commit is the base branch.
+          if git diff --quiet HEAD^ HEAD -- . ':(exclude,glob)data/**/*.json'; then
+            python -B code/awesome.py --readme
+            if ! git diff --quiet; then
+              echo 'Before merging, run `python code/awesome.py --readme` and commit the generated files.' >> "$GITHUB_STEP_SUMMARY"
+            fi
+          fi
+      - name: Check generated pages match the JSON data
+        run: python -B code/awesome.py --check
+      - name: Run tests
+        run: python -B -m unittest discover -s code -v

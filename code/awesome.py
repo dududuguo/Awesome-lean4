@@ -6,7 +6,7 @@ import re
 import sys
 
 from catalog import AREAS, ROOT, TEAMS, TOPICS, normalize, projects, search
-from mcp_index import directory as mcp_directory, overview as mcp_overview, search_servers
+from mcp_index import directory as mcp_directory, overview as mcp_overview, search_servers, servers
 
 HEADER = "<!-- Generated from topics.json and data/*.json with python code/awesome.py --readme -->"
 
@@ -111,17 +111,32 @@ def topic_table(lang):
         yield f"| **{info[lang]}** | {links} |"
 
 
-def homepage(lang):
+def catalog_stats(rows, mcp_rows):
+    return {
+        "repos": len({p["repo"].casefold() for p in rows}),
+        "areas": len(AREAS),
+        "links": sum(len(p["links"]) for p in rows),
+        "examples": sum(1 for p in rows for link in p["links"] if link.get("example")),
+        "mcp": len(mcp_rows),
+    }
+
+
+def homepage(lang, stats, mcp_rows):
     teams = " · ".join(f"[{name}](docs/teams.md#{team_anchor(name)})" for name in TEAMS.values())
     if lang == "zh":
-        intro = ("这里按数学领域整理了 Lean 4 数学库和形式化项目。"
-                 "你可以直接查看定理的源码，也可以[看别人如何在证明中使用引理](docs/examples.md)。")
+        intro = ("**按研究方向查找可复用的 Lean 4 定理和引理。** "
+                 "每个项目都附有源码快照和 Lean 版本。部分条目还提供声明链接和[引理调用示例](docs/examples.md)。")
+        counts = ("**{repos}** 个仓库 · **{areas}** 个研究方向 · **{links}** 个声明链接 · "
+                  "**{examples}** 个调用示例 · **{mcp}** 个 Lean MCP 服务")
         nav = ("[English](README.md) · [Lean MCP 工具](#lean-mcp-工具) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · "
                "[更新日志](CHANGELOG.md) · [提交你的仓库](CONTRIBUTING.md)")
         subjects_heading, teams_heading = "数学领域", "团队"
     else:
-        intro = ("A collection of mathematical libraries and proofs in Lean 4, organized by topic. "
-                 "Jump to a theorem’s source or [see how a lemma is used in another proof](docs/examples.md).")
+        intro = ("**Find reusable Lean 4 theorems and lemmas by research area.** "
+                 "Each project links to a source snapshot and its Lean version. "
+                 "For selected results, jump to a declaration or [see how another proof uses it](docs/examples.md).")
+        counts = ("**{repos}** repositories · **{areas}** research areas · **{links}** declaration links · "
+                  "**{examples}** usage examples · **{mcp}** Lean MCP servers")
         nav = ("[简体中文](README_zh.md) · [Lean MCP servers](#lean-mcp-servers) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · "
                "[Changelog](CHANGELOG.md) · [Add your project](CONTRIBUTING.md)")
         subjects_heading, teams_heading = "Subjects", "Teams"
@@ -129,9 +144,9 @@ def homepage(lang):
         HEADER, "# Awesome Lean 4", "",
         "[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) "
         "[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)",
-        "", intro, "", nav, "",
+        "", intro, "", counts.format(**stats), "", nav, "",
         f"## {subjects_heading}", "", *topic_table(lang), "",
-        *mcp_overview(lang), "", f"## {teams_heading}", "", teams,
+        *mcp_overview(lang, mcp_rows), "", f"## {teams_heading}", "", teams,
     ])
 
 
@@ -147,9 +162,11 @@ def pages(rows):
         yield f"docs/{key}.md", subject_page(key, buckets)
     yield "docs/teams.md", team_page(rows)
     yield "docs/examples.md", examples_page(rows)
-    yield "docs/mcp.md", mcp_directory()
-    yield "README.md", homepage("title")
-    yield "README_zh.md", homepage("zh")
+    mcp_rows = list(servers())
+    stats = catalog_stats(rows, mcp_rows)
+    yield "docs/mcp.md", mcp_directory(mcp_rows)
+    yield "README.md", homepage("title", stats, mcp_rows)
+    yield "README_zh.md", homepage("zh", stats, mcp_rows)
     yield "catalog.json", json.dumps(rows, ensure_ascii=False, indent=2) + "\n"
 
 
