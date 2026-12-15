@@ -1,0 +1,256 @@
+[
+  {
+    "areas": ["foundations", "statistics"],
+    "repo": "cameronfreer/exchangeability",
+    "title": "Exchangeability and de Finetti’s theorem",
+    "rev": "e0532e59ceff23edab44dda9ab0655debbc9cc22",
+    "lean": "4.30.0",
+    "keywords": "德芬内蒂 可交换性"
+  },
+  {
+    "areas": ["foundations", "statistics"],
+    "repo": "Corrram/copula",
+    "title": "Copulas, dependence and rank correlation",
+    "rev": "fe53ea2f3e6af41da8541e7d0aa2edc38ed0dcc8",
+    "lean": "4.34.0"
+  },
+  {
+    "areas": ["foundations", "measure"],
+    "repo": "RemyDegenne/kolmogorov_extension4",
+    "title": "Kolmogorov extension theorem",
+    "rev": "159dbd754decb32fd4b0f87420b03d5d965bc647",
+    "lean": "4.35.0",
+    "keywords": "柯尔莫哥洛夫扩张定理"
+  },
+  {
+    "areas": ["foundations", "measure"],
+    "repo": "YellPika/quasi-borel-spaces",
+    "title": "Quasi-Borel spaces",
+    "rev": "f8c77bcb9db5975c1aa74d49c364ec289c91d79b",
+    "lean": "4.28.0-rc1"
+  },
+  {
+    "areas": ["concentration", "random-matrices", "processes"],
+    "repo": "dududuguo/HighDimProb",
+    "title": "High-dimensional probability, concentration and random matrices",
+    "rev": "c0cb8d9e0ff2c3408c92681eb8bf0232e4673bae",
+    "lean": "4.29.1",
+    "name": "HighDimProb",
+    "keywords": "high dimensional probability 高维概率 概率论",
+    "links": [
+      {
+        "title": "Hoeffding’s inequality",
+        "decl": "HighDimProb.hoeffding_sum_bounded",
+        "source": "HighDimProb/Concentration/Hoeffding.lean#L654",
+        "example": {
+          "title": "Bound deviations of a sum of independent bounded variables",
+          "zh": "用 Hoeffding 不等式控制独立有界随机变量之和的偏差",
+          "area": "concentration",
+          "source": "HighDimProbJudge/Concentration/HoeffdingUse.lean#L24"
+        },
+        "keywords": "Hoeffding inequality independent bounded sums tail bound 霍夫丁不等式 豪夫丁不等式 独立有界和 尾界",
+        "areas": ["concentration"]
+      },
+      {
+        "title": "Independence after centering",
+        "decl": "HighDimProb.iIndepFun_centered_of_iIndepFun",
+        "source": "HighDimProb/Concentration/Hoeffding.lean#L41",
+        "example": {
+          "title": "Preserve independence when centering random variables",
+          "zh": "随机变量中心化后保持独立性",
+          "area": "concentration",
+          "source": "HighDimProb/Concentration/Hoeffding.lean#L696"
+        },
+        "keywords": "centering preserves independence independent random variables 中心化保持独立性 独立随机变量",
+        "areas": ["concentration", "processes"]
+      },
+      {
+        "title": "Bounded to sub-Gaussian MGF",
+        "decl": "HighDimProb.centeredSubGaussianMGF_of_ae_mem_Icc_of_centered",
+        "source": "HighDimProb/Concentration/Hoeffding.lean#L316",
+        "example": {
+          "title": "Turn almost-sure bounds and zero mean into a sub-Gaussian MGF bound",
+          "zh": "由几乎处处有界和零均值推出次高斯矩母函数界",
+          "area": "concentration",
+          "source": "HighDimProb/Concentration/Hoeffding.lean#L380"
+        },
+        "keywords": "Hoeffding lemma subgaussian moment generating function 有界 零均值 次高斯 亚高斯 矩母函数 矩生成函数",
+        "areas": ["concentration"]
+      },
+      {
+        "title": "Bernstein’s inequality",
+        "decl": "HighDimProb.bernstein_sum_subExponential",
+        "source": "HighDimProb/Concentration/Bernstein.lean#L858",
+        "example": {
+          "title": "Apply Bernstein’s inequality to a sum of sub-exponential variables",
+          "zh": "对次指数随机变量之和使用 Bernstein 不等式",
+          "area": "concentration",
+          "source": "HighDimProbJudge/Concentration/BernsteinUse.lean#L26"
+        },
+        "keywords": "Bernstein inequality subexponential sub-exponential tails 伯恩斯坦不等式 次指数 亚指数 尾界",
+        "areas": ["concentration"]
+      }
+    ]
+  },
+  {
+    "areas": ["random-matrices"],
+    "repo": "AxiomMath/BandMatrixQUE",
+    "title": "Band matrices and quantum unique ergodicity",
+    "rev": "ad59520033d1ed202d582b256232d5ead86fa735",
+    "lean": "4.35.0-rc3"
+  },
+  {
+    "areas": ["random-matrices", "limits"],
+    "repo": "FredRaj3/SemicircleLaw",
+    "title": "Wigner semicircle law",
+    "rev": "7c9eb0dac7de5ff00add687a82a250e39bc89eea",
+    "lean": "4.28.0",
+    "keywords": "随机矩阵 半圆律 Wigner"
+  },
+  {
+    "areas": ["processes", "rl"],
+    "repo": "cavargar/SHSLib",
+    "title": "Stochastic hybrid systems",
+    "rev": "427287d7ba47031331cc5842e5aaf3db1b5a2417",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["processes"],
+    "repo": "cgarryZA/LevyStochCalc",
+    "title": "Lévy stochastic calculus",
+    "rev": "9a9d949727b62f9c5cbe8d4c858f93ad634fd3c7",
+    "lean": "4.32.0"
+  },
+  {
+    "areas": ["processes", "qft"],
+    "repo": "mrdouglasny/gaussian-field",
+    "title": "Gaussian fields",
+    "rev": "1283a2721377a36e80672799fcc1f69a494c8ea0",
+    "lean": "4.33.0-rc1"
+  },
+  {
+    "areas": ["processes", "measure"],
+    "repo": "RemyDegenne/brownian-motion",
+    "title": "Brownian motion",
+    "rev": "8fd8dc52830cdd07cf9cc8eadd533e284425fa6f",
+    "lean": "4.36.0-rc2",
+    "keywords": "布朗运动 Wiener process"
+  },
+  {
+    "areas": ["processes"],
+    "repo": "YaelDillies/gibbs-measure",
+    "title": "Gibbs measures",
+    "rev": "8543dfaa222304a9e7f33601a587ccb46da225bc",
+    "lean": "4.37.0-rc1"
+  },
+  {
+    "areas": ["markov"],
+    "repo": "AxiomMath/CycleCutoff",
+    "title": "Adjacent transposition shuffle on a cycle",
+    "rev": "4e849131d4de455192aaae9ef510b90a1e81fb2b",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["markov", "groups"],
+    "repo": "AxiomMath/EvenExponentDihedralMonotonicity",
+    "title": "Even-exponent dihedral monotonicity",
+    "rev": "0e8be7a5defa372f2d223007b281f676a87302b8",
+    "lean": "4.33.0"
+  },
+  {
+    "areas": ["markov"],
+    "repo": "AxiomMath/LyonsWhite",
+    "title": "Lyons–White conjecture",
+    "rev": "56f3f0fddc05a94556d580f0f4a9be78f75b7e7e",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["markov", "processes"],
+    "repo": "mrdouglasny/markov-semigroups",
+    "title": "Markov semigroups and functional inequalities",
+    "rev": "0b5dd80ad918f7e8ab23bb2fac5eb9c7d373a795",
+    "lean": "4.30.0"
+  },
+  {
+    "areas": ["markov", "statistics"],
+    "repo": "or4nge19/MCMC",
+    "title": "Markov chain Monte Carlo",
+    "rev": "5a93c41b1842d8a48adb78575370f893b6cf3894",
+    "lean": "4.29.0",
+    "keywords": "马尔可夫链 蒙特卡洛"
+  },
+  {
+    "areas": ["limits", "statistics"],
+    "repo": "kkytola/ExtremeValueProject",
+    "title": "Extreme value theory",
+    "rev": "f7c9a8ce260d5cd526bb7f868010dee5afa7f746",
+    "lean": "4.32.0-rc1"
+  },
+  {
+    "areas": ["limits", "statistics"],
+    "repo": "Polarnova/ProbabilityApproximation",
+    "title": "Berry–Esseen and Bentkus bounds",
+    "rev": "a2fc5bda874d9b69186c0ba165bf79f3b9897662",
+    "lean": "4.32.0"
+  },
+  {
+    "areas": ["limits"],
+    "repo": "RemyDegenne/CLT",
+    "title": "Central limit theorem",
+    "rev": "760df08d054dc406fb2d88d4c8d186034f9ba852",
+    "lean": "4.29.0-rc3",
+    "keywords": "中心极限定理 CLT"
+  },
+  {
+    "areas": ["statistics", "learning-theory"],
+    "repo": "AxiomMath/LatentError",
+    "title": "Estimation error in latent factor models",
+    "rev": "7996b27ac9fc7d18a9899c947ce056c98e778101",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["statistics", "random-matrices", "learning-theory"],
+    "repo": "AxiomMath/PrincipalComponentError",
+    "title": "Principal component error in high-dimensional factor models",
+    "rev": "ac419e26b93ef95e3ef9826f29344540be25f6a5",
+    "lean": "4.35.0-rc2"
+  },
+  {
+    "areas": ["statistics"],
+    "repo": "stat-lib/statlib",
+    "title": "Statistics library",
+    "rev": "8c95743db43600d829d675bf3f8675be65e1ef10",
+    "lean": "4.37.0-rc1"
+  },
+  {
+    "areas": ["information", "statistics"],
+    "repo": "leanprover/SampCert",
+    "title": "Differential privacy",
+    "rev": "a2c53bb5ff790e729e252958060699b7eff898b9",
+    "lean": "4.34.1",
+    "keywords": "差分隐私"
+  },
+  {
+    "areas": ["information", "statistics"],
+    "repo": "RemyDegenne/testing-lower-bounds",
+    "title": "Testing lower bounds and information theory",
+    "rev": "6c303c98977be5a81e5a659823d83038d48a9a04",
+    "lean": "4.35.0",
+    "keywords": "假设检验 信息论"
+  },
+  {
+    "areas": ["information"],
+    "repo": "SamuelSchlesinger/shannon-1948-formalization",
+    "title": "Shannon entropy and information theory",
+    "rev": "6886b919961342376d2d427704eaa6b8a104241e",
+    "lean": "4.28.0",
+    "keywords": "香农熵 信息论"
+  },
+  {
+    "areas": ["random-algebra"],
+    "repo": "AxiomMath/BrowningSawin",
+    "title": "Random hypersurfaces with sign coefficients",
+    "rev": "4cb2adf9f573b55446a7f9c27a400b2e3fe574ac",
+    "lean": "4.36.0"
+  }
+]

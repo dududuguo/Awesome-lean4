@@ -1,0 +1,475 @@
+[
+  {
+    "areas": ["additive", "erdos", "arithmetic"],
+    "repo": "davidturturean/erdos-870",
+    "title": "Erdős 870 · additive bases without minimal subbases",
+    "rev": "a732dee4fbbef41e8a300aef264a3bc1bf505862",
+    "lean": "4.30.0-rc2",
+    "keywords": "加法基"
+  },
+  {
+    "areas": ["additive", "arithmetic"],
+    "repo": "JD-Jones-ASES/fs-formal",
+    "title": "Furstenberg–Sárközy lower bounds",
+    "rev": "4e796565301b1425c53e807a6edf408535b2e922",
+    "lean": "4.33.0"
+  },
+  {
+    "areas": ["additive", "arithmetic"],
+    "repo": "JD-Jones-ASES/ns-lean",
+    "title": "Square-difference-free sets",
+    "rev": "035e9b0c147630e35631e4401433660f695d1fba",
+    "lean": "4.33.0"
+  },
+  {
+    "areas": ["additive"],
+    "repo": "leanprover-community/add-combi",
+    "title": "Additive combinatorics",
+    "rev": "e9e0a67d2cbe745761df8c95eea029a735c2b509",
+    "lean": "4.37.0-rc1"
+  },
+  {
+    "areas": ["additive", "information"],
+    "repo": "teorth/pfr",
+    "title": "Polynomial Freiman–Ruzsa and entropy",
+    "rev": "33488bffbe72da5f8939701e89d1ccc0d6954ce6",
+    "lean": "4.37.0-rc1",
+    "name": "PFR",
+    "keywords": "additive combinatorics 加法组合 组合数学",
+    "links": [
+      {
+        "title": "Polynomial Freiman–Ruzsa over 𝔽₂",
+        "decl": "PFR_conjecture",
+        "source": "PFR/Main.lean#L261",
+        "keywords": "Freiman Ruzsa small doubling finite field 多项式弗雷曼鲁萨猜想 有限域 小倍增",
+        "areas": ["additive"]
+      },
+      {
+        "title": "Entropic Ruzsa triangle inequality",
+        "decl": "rdist_triangle",
+        "source": "PFR/ForMathlib/Entropy/RuzsaDist.lean#L443",
+        "keywords": "Ruzsa distance entropy 熵 距离 三角不等式",
+        "areas": ["additive", "information"]
+      }
+    ]
+  },
+  {
+    "areas": ["additive", "fourier"],
+    "repo": "YaelDillies/apap",
+    "title": "Arithmetic progressions and almost periodicity",
+    "rev": "7ef26d9ffddbd9a8ee7a297e23712a7792e6ce93",
+    "lean": "4.37.0-rc1",
+    "name": "APAP",
+    "keywords": "additive combinatorics arithmetic progressions almost periodicity Roth Kelley Meka 加法组合 组合数学 等差数列 概周期性",
+    "links": [
+      {
+        "title": "Chang’s lemma",
+        "decl": "chang",
+        "source": "APAP/Prereqs/Chang.lean#L177",
+        "keywords": "Chang lemma large spectrum Fourier 傅里叶 大谱 张氏引理 Chang引理"
+      },
+      {
+        "title": "Large spectrum energy bound",
+        "decl": "spec_hoelder",
+        "source": "APAP/Prereqs/Chang.lean#L169",
+        "example": {
+          "title": "Use an energy estimate in the proof of Chang’s lemma",
+          "zh": "用能量估计证明 Chang 引理",
+          "area": "additive",
+          "source": "APAP/Prereqs/Chang.lean#L193"
+        },
+        "keywords": "Holder Hölder inequality Fourier additive energy 大谱 能量 霍尔德不等式"
+      }
+    ]
+  },
+  {
+    "areas": ["additive", "complexity"],
+    "repo": "YaelDillies/chandra-furst-lipton",
+    "title": "Corner-free sets and communication complexity",
+    "rev": "3cead8ce96ea6bb448d24fd35e782bca8400cb0e",
+    "lean": "4.32.0"
+  },
+  {
+    "areas": ["graph", "extremal"],
+    "repo": "celioboulay/expander-graphs",
+    "title": "Expander graphs",
+    "rev": "f977fcdab5ff18e20f796577c61a53add70f68f8",
+    "lean": "4.31.0-rc1"
+  },
+  {
+    "areas": ["graph", "games"],
+    "repo": "DhyeyMavani2003/chip-firing-with-lean",
+    "title": "Chip firing and Riemann–Roch for graphs",
+    "rev": "5b422d855c02af60591121ba7c11b5e8242542b8",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["graph"],
+    "repo": "karirogg/strong-roberson-conjecture-for-split-off-minors",
+    "title": "Oddomorphisms and split-off minors",
+    "rev": "f93926d1c29164f03713bfee580bca8898d14014",
+    "lean": "4.32.1"
+  },
+  {
+    "areas": ["graph"],
+    "repo": "monsterkrampe/Possibly-Infinite-Trees",
+    "title": "Infinite trees of finite degree",
+    "rev": "61b52965f2f162a0f12d76bc279b32ba0c5de226",
+    "lean": "4.32.0"
+  },
+  {
+    "areas": ["graph"],
+    "repo": "PeterKementzey/graph-library-for-lean4",
+    "title": "Graph theory library",
+    "rev": "913d75d381c9e0f27fb8f98117b52e15573fd1d6",
+    "lean": "4.12.0"
+  },
+  {
+    "areas": ["graph"],
+    "repo": "themathqueen/monlib4",
+    "title": "Noncommutative graph theory",
+    "rev": "e419fa0ccd7571cae77486fdef5a395de989df22",
+    "lean": "4.21.0-rc3"
+  },
+  {
+    "areas": ["graph", "extremal"],
+    "repo": "YaelDillies/cam-combi",
+    "title": "Cambridge combinatorics and graph theory",
+    "rev": "844be46b115ffc0b8a72bec5e0423cf5397ee67a",
+    "lean": "4.37.0-rc1"
+  },
+  {
+    "areas": ["graph", "groups"],
+    "repo": "znssong/Frucht",
+    "title": "Frucht’s theorem",
+    "rev": "458c314dcd53131a72d4e1c048cf7853fa0bbfef",
+    "lean": "4.29.0-rc4"
+  },
+  {
+    "areas": ["coloring"],
+    "repo": "anlucia/ChromaticPolynomial",
+    "title": "Chromatic polynomial",
+    "rev": "6fe1fcdab3684ad78cbdf08d1124b4f0fdac7a8b",
+    "lean": "4.11.0-rc1"
+  },
+  {
+    "areas": ["coloring", "graph"],
+    "repo": "chenle02/total-coloring-lean",
+    "title": "Total coloring and rainbow subgraphs",
+    "rev": "271735fed9fc3baef1c049012f8ab4f2b9261913",
+    "lean": "4.32.0"
+  },
+  {
+    "areas": ["coloring", "extremal"],
+    "repo": "math-inc/FrontierMathOpen-Hypergraphs",
+    "title": "FrontierMath · Ramsey hypergraphs",
+    "rev": "0f5a301e61492e0751a9ed8a04dc946f706941a5",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["coloring", "erdos", "graph"],
+    "repo": "plasma-ai/erdos-111",
+    "title": "Erdős 111 · finite subgraphs and chromatic number",
+    "rev": "a65c9f85709061da48af73dd3d4d1ed93c79d2aa",
+    "lean": "4.35.0-rc3",
+    "links": [
+      {
+        "title": "Chromatic number",
+        "decl": "Erdos111.erdos_111",
+        "source": "Solution.lean#L36",
+        "keywords": "Erdos 111 埃尔德什"
+      }
+    ]
+  },
+  {
+    "areas": ["coloring", "erdos", "graph"],
+    "repo": "plasma-ai/erdos-809",
+    "title": "Erdős 809 · rainbow odd cycles",
+    "rev": "bc0cc9f49a8e251f7468f0304c051832e635e791",
+    "lean": "4.35.0-rc3",
+    "links": [
+      {
+        "title": "Rainbow cycles",
+        "decl": "Erdos809.main_result",
+        "source": "Solution.lean#L16",
+        "keywords": "Erdos 809 埃尔德什"
+      }
+    ]
+  },
+  {
+    "areas": ["extremal", "papers"],
+    "repo": "google-deepmind/formal-papers-2024",
+    "title": "Minimum degree Erdős–Ko–Rado theorem · arXiv 2407.14091",
+    "rev": "ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3",
+    "lean": "4.36.0",
+    "root": "arxiv/2407.14091",
+    "links": [
+      {
+        "title": "Minimum degree of intersecting families",
+        "decl": "Papers.arxiv_2407_14091.minDegreeAt_le_choose_of_sized_intersecting",
+        "source": "arxiv/2407.14091/Papers/arxiv_2407_14091/MainTheorem.lean#L782",
+        "example": {
+          "title": "Specialize a minimum-degree bound for intersecting families to Fin n",
+          "zh": "把相交集族的最小度上界用于 Fin n",
+          "area": "extremal",
+          "source": "arxiv/2407.14091/Papers/arxiv_2407_14091/MainTheorem.lean#L836"
+        },
+        "keywords": "EKR 极值集合论 最小度"
+      },
+      {
+        "title": "Alternating binomial identity",
+        "decl": "Papers.arxiv_2407_14091.alt_binomial_identity",
+        "source": "arxiv/2407.14091/Papers/arxiv_2407_14091/SpectralInequalities.lean#L381",
+        "example": {
+          "title": "Simplify an alternating binomial sum in a spectral calculation",
+          "zh": "在谱计算中化简交错二项式和",
+          "area": "extremal",
+          "source": "arxiv/2407.14091/Papers/arxiv_2407_14091/SpectralInequalities.lean#L477"
+        },
+        "keywords": "二项式恒等式"
+      }
+    ]
+  },
+  {
+    "areas": ["extremal"],
+    "repo": "JD-Jones-ASES/sperner-t7-lean",
+    "title": "Tournament Sperner capacity",
+    "rev": "0e846b6144d2c5954a983d2d97e90e02169d9809",
+    "lean": "4.35.0-rc2"
+  },
+  {
+    "areas": ["extremal", "graph"],
+    "repo": "mitchell-horner/ErdosStoneSimonovitsKovariSosTuran",
+    "title": "Erdős–Stone–Simonovits and Kővári–Sós–Turán",
+    "rev": "bcb332ec322fe31870d6a2d6cb9cbd1c1a366ab5",
+    "lean": "4.16.0-rc2"
+  },
+  {
+    "areas": ["extremal", "erdos", "graph"],
+    "repo": "plasma-ai/erdos-1017",
+    "title": "Erdős 1017 · clique partitions",
+    "rev": "cf0e7c8e9f8da1a295e0e98ed819802abb80ad48",
+    "lean": "4.35.0-rc4",
+    "links": [
+      {
+        "title": "Uniform asymptotic",
+        "decl": "Erdos1017.uniform_asymptotic",
+        "source": "Solution.lean#L18",
+        "keywords": "Erdos 1017 埃尔德什"
+      }
+    ]
+  },
+  {
+    "areas": ["extremal", "erdos", "graph"],
+    "repo": "tadamcz/erdos548",
+    "title": "Erdős 548 · Erdős–Sós conjecture",
+    "rev": "c02708a6956d7b953c2e889c8bc24a0c97796313",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["extremal"],
+    "repo": "YaelDillies/forbidden-matrix",
+    "title": "Forbidden matrices",
+    "rev": "12b158ad9e769bbef95aa44df0b5535cc6c6d797",
+    "lean": "4.33.0-rc1"
+  },
+  {
+    "areas": ["enumeration", "partitions"],
+    "repo": "AxiomMath/andrews_dhar_problem",
+    "title": "Andrews–Dhar bijection",
+    "rev": "83da63f4cfb460406c4d24c106bc9e476e7aff87",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["enumeration", "partitions"],
+    "repo": "AxiomMath/BerkovichUncu",
+    "title": "Berkovich–Uncu partition bijection",
+    "rev": "4edf19b8d83fbed7a54dd0e1adc39af7ffb3cf47",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["enumeration"],
+    "repo": "AxiomMath/Biswal",
+    "title": "Chebyshev quotients and Dyck paths",
+    "rev": "62c945fb6c06ac2f915bbfd7521e6c807e47e92a",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["enumeration"],
+    "repo": "AxiomMath/EnumerativeCombinatorics",
+    "title": "Stanley’s Enumerative Combinatorics",
+    "rev": "21382f1a5df31de0b713e59fd2bd0f8318cd6bfa",
+    "lean": "4.33.0"
+  },
+  {
+    "areas": ["enumeration", "sequences"],
+    "repo": "AxiomMath/LogNarayana",
+    "title": "Narayana transforms and stack sorting",
+    "rev": "1fe271f9c93ae4f14dff388e46bc66218cdd1ece",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["enumeration", "partitions"],
+    "repo": "AxiomMath/PartitionPolynomial",
+    "title": "Reciprocals of partition polynomials",
+    "rev": "b2a9e8d75cc76e5c432f15f668c18826a9abab80",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["enumeration", "partitions"],
+    "repo": "AxiomMath/QBinomialTrace",
+    "title": "Fractional Gaussian binomial coefficients",
+    "rev": "78101ae7e977d8c415c05bf7c3aafd548120ca8f",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["enumeration"],
+    "repo": "AxiomMath/quadratic-dinv",
+    "title": "Rational dinv via quadratic forms",
+    "rev": "0cf4aefe1accd06a1a862fad2b7bcd7af914728d",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["enumeration", "sequences"],
+    "repo": "AxiomMath/record-compositions",
+    "title": "Record compositions of alternating permutations",
+    "rev": "b1067cc48c378499be944d693c1665e5e9abd18e",
+    "lean": "4.31.0"
+  },
+  {
+    "areas": ["enumeration"],
+    "repo": "Julian/generatingfunctionology.lean",
+    "title": "Generating functions",
+    "rev": "6d1998e1de117018ba9ad475c801e55b4751272b",
+    "lean": "4.14.0-rc2"
+  },
+  {
+    "areas": ["enumeration", "graph"],
+    "repo": "kylekaba/knuth-fasc8a-ex210",
+    "title": "Knight’s tours and generating functions · Knuth, exercise 210",
+    "rev": "54412412e193ab398b202ed97ed815c3f3a9775b",
+    "lean": "4.31.0",
+    "keywords": "Fascicle 8A Hamiltonian cycle 骑士周游"
+  },
+  {
+    "areas": ["enumeration", "groups"],
+    "repo": "Luka-O/polya-enumeration-theorem",
+    "title": "Pólya enumeration",
+    "rev": "027611ac628679716ac1fbd6135dd8d59e63be40",
+    "lean": "4.14.0-rc2"
+  },
+  {
+    "areas": ["enumeration", "sequences"],
+    "repo": "npflueger/demazure",
+    "title": "Demazure products and permutations",
+    "rev": "85c60aa6d49f1f1d701ec714ad8a681706087695",
+    "lean": "4.31.0-rc2"
+  },
+  {
+    "areas": ["enumeration"],
+    "repo": "provables/special-numbers",
+    "title": "Special numbers from Concrete Mathematics",
+    "rev": "b898f6f675b0eae7d52eb410d0c02f214b996713",
+    "lean": "4.15.0"
+  },
+  {
+    "areas": ["enumeration", "partitions"],
+    "repo": "wwylele/PentagonalNumberTheorem",
+    "title": "Pentagonal number theorem",
+    "rev": "07ed8a020453aa406d73801182c7ce85c7c9d4cc",
+    "lean": "4.26.0-rc2"
+  },
+  {
+    "areas": ["matroids", "graph"],
+    "repo": "apnelson1/Matroid",
+    "title": "Matroids",
+    "rev": "3bbec1bcc3d41aa51253b05b3df5173f77240edc",
+    "lean": "4.37.0-rc2"
+  },
+  {
+    "areas": ["matroids", "extremal"],
+    "repo": "b-mehta/AharoniKorman",
+    "title": "Aharoni–Korman conjecture on chains and antichains",
+    "rev": "ea16ed47faa49d6d815c8fb397b02e71b231781b",
+    "lean": "4.16.0-rc2"
+  },
+  {
+    "areas": ["matroids", "graph"],
+    "repo": "Ivan-Sergeyev/seymour",
+    "title": "Seymour’s decomposition of regular matroids",
+    "rev": "2769b10cb73fda17bafc0f13890dc057a2f4ff2a",
+    "lean": "4.18.0"
+  },
+  {
+    "areas": ["discrete-geometry"],
+    "repo": "JD-Jones-ASES/x-ray-lean",
+    "title": "Binary X-rays and counting bounds",
+    "rev": "c0a7d9f6119ed1126a292081689fdf8927ac12ea",
+    "lean": "4.33.0"
+  },
+  {
+    "areas": ["discrete-geometry", "erdos", "incidence"],
+    "repo": "kim-em/erdos-unit-distance",
+    "title": "Erdős unit distances · Alpöge’s work on the uniform-constant conjecture",
+    "rev": "d748fd08b40a72f61e982325f2f0599228ca08b3",
+    "lean": "4.32.2",
+    "keywords": "莱文特 艾尔德什 单位距离 Levent Alpoge"
+  },
+  {
+    "areas": ["boolean", "fourier"],
+    "repo": "roos-j/lean-booleanfun",
+    "title": "Analysis of Boolean functions",
+    "rev": "3a75a656104e18dec6169c3f06f340ed9da43370",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["boolean", "complexity"],
+    "repo": "SamuelSchlesinger/sensitivity-conjecture",
+    "title": "Sensitivity conjecture",
+    "rev": "9d2cff46ed11b43973a38d6150cf74dc8ab9a751",
+    "lean": "4.28.0",
+    "keywords": "敏感性猜想"
+  },
+  {
+    "areas": ["games"],
+    "repo": "gaearon/conway-refinement",
+    "title": "Conway’s refinement conjecture for omnific integers",
+    "rev": "860ddaf65f944ef5ec1ee8d4fb20a3d05457b217",
+    "lean": "4.31.0"
+  },
+  {
+    "areas": ["games"],
+    "repo": "vihdzp/combinatorial-games",
+    "title": "Combinatorial games",
+    "rev": "8bb7cc8dbb21e7a060a3de0af3a7cc1df59d18d9",
+    "lean": "4.37.0-rc2"
+  },
+  {
+    "areas": ["sequences"],
+    "repo": "AxiomMath/kaprekar4",
+    "title": "Kaprekar dynamics in odd bases",
+    "rev": "f12933244588070ec6f1132b081a88e84201d8dd",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["sequences", "enumeration"],
+    "repo": "jaypantone/superperm-upper-43-80",
+    "title": "Upper bounds for superpermutations",
+    "rev": "c8fb7ffdd69be1375580710ae11b47a295b1f0f6",
+    "lean": "4.31.0"
+  },
+  {
+    "areas": ["sequences"],
+    "repo": "JD-Jones-ASES/l2-lean",
+    "title": "Two-fold Langford sequences",
+    "rev": "c4cbeafac7e44ebcbbee9a8839f70278bb19b6ab",
+    "lean": "4.35.0-rc2"
+  },
+  {
+    "areas": ["sequences"],
+    "repo": "project-numina/combinatorics",
+    "title": "Combinatorics extensions to Mathlib",
+    "rev": "9305ba6809f7a83de851216bf151c3777d6b14e3",
+    "lean": "4.19.0-rc3"
+  }
+]

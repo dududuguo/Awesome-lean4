@@ -1,0 +1,290 @@
+[
+  {
+    "areas": ["euclidean"],
+    "repo": "ah1112/synthetic_euclid_4",
+    "title": "Synthetic Euclidean geometry",
+    "rev": "4e20409da008849747314d734855ba4f745cd30a",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["euclidean"],
+    "repo": "JD-Jones-ASES/PlanarMidpoint",
+    "title": "Geodesic midpoint rigidity",
+    "rev": "148b39618710caf576189cbdb75551cec1735201",
+    "lean": "4.35.0-rc3"
+  },
+  {
+    "areas": ["euclidean", "benchmarks"],
+    "repo": "project-numina/LeanEuclid",
+    "title": "Euclidean geometry benchmark · Numina copy",
+    "rev": "95fb0053b671806d236c783aa1da7432eeacf1b2",
+    "lean": "4.8.0-rc2",
+    "kind": "benchmark"
+  },
+  {
+    "areas": ["euclidean"],
+    "repo": "project-numina/LeanGeo",
+    "title": "Euclidean geometry",
+    "rev": "9212b89ef0cb08adb049b32f6332a1f2b9e551ab",
+    "lean": "4.15.0"
+  },
+  {
+    "areas": ["packings", "discrete-geometry"],
+    "repo": "AxiomMath/lattice-triangle",
+    "title": "Lattice triangles",
+    "rev": "102f7c7e511c65080ae26639c04af2d4c2571b4c",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["packings", "discrete-geometry"],
+    "repo": "AxiomMath/paucity",
+    "title": "Counting lattice triangles",
+    "rev": "445e6b5aad65472fb7a0658798075ea8caa87b9a",
+    "lean": "4.33.0-rc1"
+  },
+  {
+    "areas": ["packings"],
+    "repo": "math-inc/Sphere-Packing-Lean",
+    "title": "Sphere packing in dimensions 8 and 24 · Math Inc. version",
+    "rev": "1e98fb493088948ca7bbf47d7faed49cc5b39fc4",
+    "lean": "4.28.0",
+    "keywords": "球堆积 E8 Leech E₈ 维亚佐夫斯卡"
+  },
+  {
+    "areas": ["packings", "discrete-geometry"],
+    "repo": "rkirov/jordan_pick",
+    "title": "Pick’s theorem",
+    "rev": "2f997357a47a732b5e5afb7e42857c6225649845",
+    "lean": "4.32.2"
+  },
+  {
+    "areas": ["packings", "discrete-geometry"],
+    "repo": "thefundamentaltheor3m/Sphere-Packing-Lean",
+    "title": "Eight-dimensional sphere packing · E₈ lattice",
+    "rev": "9cc76ab7daf2fb673bdd8b27802f570042aaa890",
+    "lean": "4.37.0-rc1",
+    "name": "Sphere Packing",
+    "keywords": "E8 lattice sphere packing 球堆积 球填充 八维 格 几何",
+    "links": [
+      {
+        "title": "E₈ packing density",
+        "decl": "E8Packing_density",
+        "source": "SpherePacking/Basic/E8.lean#L673",
+        "keywords": "E8 density 八维球堆积密度 E8堆积密度"
+      },
+      {
+        "title": "E₈ fundamental domain volume",
+        "decl": "E8Basis_volume",
+        "source": "SpherePacking/Basic/E8.lean#L648",
+        "example": {
+          "title": "Transfer the volume of an E₈ fundamental domain to another basis",
+          "zh": "换基后计算 E₈ 格基本域的体积",
+          "area": "packings",
+          "source": "SpherePacking/Basic/E8.lean#L670"
+        },
+        "keywords": "E8 covolume unimodular 基本域体积 余体积"
+      }
+    ]
+  },
+  {
+    "areas": ["convex"],
+    "repo": "deancureton/MovingSofa",
+    "title": "Moving sofa problem",
+    "rev": "4d5569131940815f47a9ccf3e90a4c5043c56127",
+    "lean": "4.35.0-rc1",
+    "keywords": "搬沙发问题"
+  },
+  {
+    "areas": ["convex"],
+    "repo": "dwrensha/Rupert.lean",
+    "title": "Rupert’s problem for convex polyhedra",
+    "rev": "53702ca24517e415876414dca65463ae85db3d9f",
+    "lean": "4.35.0"
+  },
+  {
+    "areas": ["convex"],
+    "repo": "jcreedcmu/Noperthedron",
+    "title": "Noperthedron and the Rupert property",
+    "rev": "b5d6a8d1ca1e03d5cb9e4749da84a64c6db4f677",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["convex", "discrete-geometry"],
+    "repo": "Jun2M/Main-theorem-of-polytopes",
+    "title": "Main theorem of polytopes",
+    "rev": "1cf5a280987b5f53b4ddf185979ba02ac9f9e76a",
+    "lean": "4.7.0-rc2"
+  },
+  {
+    "areas": ["incidence"],
+    "repo": "math-inc/KakeyaFiniteFields",
+    "title": "Kakeya sets over finite fields",
+    "rev": "3f514e300d49578bee607917e7214988bd8d71b4",
+    "lean": "4.26.0-rc2",
+    "keywords": "挂谷猜想 有限域"
+  },
+  {
+    "areas": ["incidence", "erdos", "coloring"],
+    "repo": "plasma-ai/erdos-173",
+    "title": "Erdős 173 · monochromatic triangles in plane two-colorings",
+    "rev": "aecd9f4346a62acacbef0f430cadd86055866207",
+    "lean": "4.35.0",
+    "keywords": "Ramsey 埃尔德什 单色三角形 二染色",
+    "links": [
+      {
+        "title": "Monochromatic copies",
+        "decl": "Erdos173.erdos_173",
+        "source": "Solution.lean#L26",
+        "keywords": "Erdos 173 埃尔德什"
+      },
+      {
+        "title": "Right triangle case",
+        "decl": "Erdos173.erdos_173.variants.right_triangle",
+        "source": "Solution.lean#L35",
+        "keywords": "直角三角形"
+      }
+    ]
+  },
+  {
+    "areas": ["incidence", "erdos", "coloring"],
+    "repo": "plasma-ai/erdos-188",
+    "title": "Erdős 188 · planar coloring bounds 8 ≤ K* ≤ 42",
+    "rev": "0d6baed8b22fe454d9d2291ac096647baf476669",
+    "lean": "4.35.0-rc4",
+    "links": [
+      {
+        "title": "Upper bound 42",
+        "decl": "Erdos188.upper_bound",
+        "source": "Solution.lean#L19",
+        "keywords": "上界"
+      },
+      {
+        "title": "Lower bound 8",
+        "decl": "Erdos188.lower_bound",
+        "source": "Solution.lean#L14",
+        "keywords": "Erdos 188 埃尔德什"
+      }
+    ]
+  },
+  {
+    "areas": ["incidence", "fourier"],
+    "repo": "project-numina/kakeya-3d",
+    "title": "Kakeya in three dimensions",
+    "rev": "a26427e3c2fcaf9f98694fbd0d4dd49e41dcf5e3",
+    "lean": "4.32.0-rc1",
+    "keywords": "挂谷猜想 三维 Numina Kakeya",
+    "links": [
+      {
+        "title": "Sticky Frostman reduction",
+        "decl": "stickyFrostmanHypothesis_of_pureWZ2",
+        "source": "Unconditional/StickyFrostman.lean#L21",
+        "keywords": "Kakeya 挂谷"
+      }
+    ]
+  },
+  {
+    "areas": ["topology"],
+    "repo": "AlexKontorovich/CoveringSpacesProject",
+    "title": "Covering spaces",
+    "rev": "0a4f80df363ca93c7028bf186203e733f2dcf1ca",
+    "lean": "4.29.0-rc8"
+  },
+  {
+    "areas": ["topology"],
+    "repo": "AxiomMath/StableAdams",
+    "title": "Stable Adams conjecture at a prime",
+    "rev": "7c47f828a35db6ba4bb49c7835e50ae1480ba35c",
+    "lean": "4.37.0-rc1"
+  },
+  {
+    "areas": ["topology"],
+    "repo": "Bergschaf/lean-banach-tarski",
+    "title": "Banach–Tarski paradox",
+    "rev": "1c6bf6edb1dff258a7967a51986f7139bf89a51b",
+    "lean": "4.25.0-rc2"
+  },
+  {
+    "areas": ["topology", "categories"],
+    "repo": "Dominique-Lawson/Directed-Topology-Lean-4",
+    "title": "Directed topology",
+    "rev": "009529606c66d37ef93b4b81b8587f71ce4d2c56",
+    "lean": "4.6.0-rc1"
+  },
+  {
+    "areas": ["topology", "discrete-geometry"],
+    "repo": "jsm28/AperiodicMonotilesLean",
+    "title": "Aperiodic monotiles",
+    "rev": "19f004bf8fbcbfc2df810875010038f86594104e",
+    "lean": "4.37.0-rc1"
+  },
+  {
+    "areas": ["manifolds"],
+    "repo": "fpvandoorn/sard",
+    "title": "Sard’s theorem",
+    "rev": "77da83ff581fc9bf8af67e18ba8949cf555cc41c",
+    "lean": "4.12.0"
+  },
+  {
+    "areas": ["manifolds", "topology"],
+    "repo": "leanprover-community/sphere-eversion",
+    "title": "Sphere eversion and the h-principle",
+    "rev": "33ab3d626854a0f0f04ed5772e3102d652e96475",
+    "lean": "4.35.0",
+    "name": "Sphere Eversion",
+    "keywords": "differential topology 微分拓扑 几何",
+    "links": [
+      {
+        "title": "Sphere eversion",
+        "decl": "sphere_eversion_of_loc",
+        "source": "SphereEversion/Local/SphereEversion.lean#L416",
+        "example": {
+          "title": "Apply sphere eversion in a three-dimensional inner product space",
+          "zh": "在三维内积空间中使用球面外翻定理",
+          "area": "manifolds",
+          "source": "SphereEversion/Local/SphereEversion.lean#L441"
+        },
+        "keywords": "immersions homotopy Smale sphere inside out 球面外翻 球面翻转 浸入 同伦"
+      },
+      {
+        "title": "Local h-principle step",
+        "decl": "RelLoc.FormalSol.improve",
+        "source": "SphereEversion/Local/HPrinciple.lean#L453",
+        "example": {
+          "title": "Construct a local homotopy by improving a formal solution",
+          "zh": "改进形式解以构造局部同伦",
+          "area": "manifolds",
+          "source": "SphereEversion/Local/HPrinciple.lean#L558"
+        },
+        "keywords": "formal solution holonomic jet 局部h原理 形式解 喷射丛"
+      }
+    ]
+  },
+  {
+    "areas": ["manifolds", "topology"],
+    "repo": "mccorvie/classification-of-surfaces",
+    "title": "Classification of compact surfaces",
+    "rev": "e3c7230fe78d7b056a415d9ecae6f77887046b32",
+    "lean": "4.32.0"
+  },
+  {
+    "areas": ["manifolds", "categories"],
+    "repo": "peabrainiac/lean-catdg",
+    "title": "Categorical differential geometry",
+    "rev": "1ee4a2614b033dd1b4aded95759eb31eb9b0fbf4",
+    "lean": "4.29.0"
+  },
+  {
+    "areas": ["manifolds", "topology"],
+    "repo": "sweeneyde/1mfld",
+    "title": "Classification of one-dimensional manifolds",
+    "rev": "83e961ba28dd8182e7bae844756aba614eb1512e",
+    "lean": "4.33.0"
+  },
+  {
+    "areas": ["manifolds"],
+    "repo": "urkud/SardMoreira",
+    "title": "Moreira’s version of Sard’s theorem",
+    "rev": "14bc8a1eeaedb14f9ae95e125c95a5eb4f47f8c5",
+    "lean": "4.27.0-rc1"
+  }
+]

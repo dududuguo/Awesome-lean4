@@ -1,0 +1,364 @@
+[
+  {
+    "areas": ["groups"],
+    "repo": "AxiomMath/CFSG",
+    "title": "Classification of finite simple groups",
+    "rev": "b74053fde8c09f763d5537cedc5270ef8a8676b0",
+    "lean": "4.36.0",
+    "keywords": "CFSG 有限单群分类"
+  },
+  {
+    "areas": ["groups"],
+    "repo": "AxiomMath/CFSGCorollary",
+    "title": "Two generators for finite simple groups",
+    "rev": "22c642fc61d6a010107d71559357365cfc4459cf",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["groups", "lie"],
+    "repo": "AxiomMath/ZeroFree",
+    "title": "Zero-free columns in character tables",
+    "rev": "d719172338c6209df17d13aef481ff1181892afc",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["groups", "graph"],
+    "repo": "chrisflav/bruhat-tits",
+    "title": "Bruhat–Tits trees",
+    "rev": "1d61dd553feb2d1ed35c249298304b818765779c",
+    "lean": "4.19.0"
+  },
+  {
+    "areas": ["groups", "lie"],
+    "repo": "mlyean/lean-coxeter",
+    "title": "Coxeter groups",
+    "rev": "ae339424b90893fa98dda03eda0bec90b3ce11a0",
+    "lean": "4.34.1",
+    "keywords": "考克斯特群"
+  },
+  {
+    "areas": ["groups", "erdos"],
+    "repo": "plasma-ai/erdos-1162",
+    "title": "Erdős 1162 · counting subgroups of symmetric groups",
+    "rev": "3b317e2b53f2756ac7e71c7362c9539701a3433a",
+    "lean": "4.35.0",
+    "links": [
+      {
+        "title": "Gaussian law",
+        "decl": "Erdos1162.subgroup_order_gaussian",
+        "source": "Solution.lean#L27",
+        "keywords": "Erdos 1162 埃尔德什"
+      }
+    ]
+  },
+  {
+    "areas": ["groups", "erdos"],
+    "repo": "plasma-ai/erdos-1163",
+    "title": "Erdős 1163 · distribution of subgroup orders",
+    "rev": "cc43b3d42b4a810fa753dc41c6f83b803ee8758b",
+    "lean": "4.35.0",
+    "links": [
+      {
+        "title": "Prime factors",
+        "decl": "Erdos1163.uniform_subgroup_prime_factors",
+        "source": "Solution.lean#L30",
+        "keywords": "Erdos 1163 埃尔德什"
+      }
+    ]
+  },
+  {
+    "areas": ["groups"],
+    "repo": "Qiuzhen-CFSG/CFSG",
+    "title": "Finite simple group classification · in progress",
+    "rev": "0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7",
+    "lean": "4.33.0",
+    "keywords": "CFSG 有限单群分类"
+  },
+  {
+    "areas": ["groups"],
+    "repo": "SauersML/group-approximation",
+    "title": "Group approximation",
+    "rev": "5419db01a0fe34cba3995e77a3e9350edfa7ec3e",
+    "lean": "4.32.0"
+  },
+  {
+    "areas": ["groups"],
+    "repo": "wupr/order-p-q",
+    "title": "Groups of order pq",
+    "rev": "9a814a2a37e21b7ba7562dc8e10a51f1b131224d",
+    "lean": "4.15.0"
+  },
+  {
+    "areas": ["groups"],
+    "repo": "yawara/odd-order",
+    "title": "Feit–Thompson odd order theorem and finite groups",
+    "rev": "7a412eae81e9510a684fd8c180cf1fbd47b8d00d",
+    "lean": "4.34.1",
+    "keywords": "奇数阶定理"
+  },
+  {
+    "areas": ["rings"],
+    "repo": "artie2000/real_closed_field",
+    "title": "Real closed fields",
+    "rev": "42ddc48f459c4953e48754f5a510227dd2b43731",
+    "lean": "4.36.0-rc2"
+  },
+  {
+    "areas": ["rings", "number-fields"],
+    "repo": "CBirkbeck/uniform-sheafy-tate-domains-lean",
+    "title": "Uniform sheafy Tate rings",
+    "rev": "2f45865e87d20dd460cc5a14d04850bf03be4570",
+    "lean": "4.33.0"
+  },
+  {
+    "areas": ["rings"],
+    "repo": "fgdorais/algebra4",
+    "title": "Algebra library",
+    "rev": "0e8c02c857f30cd10a8d13f1f588c340ddcc3110",
+    "lean": "4.29.0-rc3"
+  },
+  {
+    "areas": ["rings"],
+    "repo": "JobPetrovcic/ArtinWedderburn",
+    "title": "Artin–Wedderburn theorem",
+    "rev": "d8b958698512756156baf3117a93a643a2642752",
+    "lean": "4.14.0-rc2"
+  },
+  {
+    "areas": ["rings"],
+    "repo": "riccardobrasca/kaplanski4",
+    "title": "Kaplansky’s unique factorization criterion",
+    "rev": "0989e6dc65081ab46709aac8a204a65f58ff52ee",
+    "lean": "4.26.0-rc1"
+  },
+  {
+    "areas": ["rings"],
+    "repo": "teorth/equational_theories",
+    "title": "Equational theories of magmas",
+    "rev": "6f6814bdea928079dafad061ee84ca65c7746791",
+    "lean": "4.29.1",
+    "keywords": "等式理论 陶哲轩"
+  },
+  {
+    "areas": ["rings"],
+    "repo": "Whysoserioushah/BrauerGroup",
+    "title": "Brauer groups",
+    "rev": "4a76382448b76d7ef3a4cab9bf4d83e08d79feaa",
+    "lean": "4.35.0-rc1"
+  },
+  {
+    "areas": ["rings"],
+    "repo": "YijunYuan/SphericalCompleteness",
+    "title": "Spherical completeness",
+    "rev": "ae4812d413c7151b505d592eeffd9925fc25d889",
+    "lean": "4.33.0",
+    "keywords": "超度量空间 ultrametric"
+  },
+  {
+    "areas": ["polynomial"],
+    "repo": "AxiomMath/fel-polynomial",
+    "title": "Syzygies of numerical semigroups",
+    "rev": "0d2b549fc6c999c22628b37d4c5fca05ab5baa8d",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["polynomial"],
+    "repo": "leanprover/hex",
+    "title": "Computational algebra",
+    "rev": "d3dc6a9eb4c4bb03bbed7c2a716425d7261e83a3",
+    "lean": "4.37.0-rc2",
+    "keywords": "计算代数"
+  },
+  {
+    "areas": ["polynomial", "linear"],
+    "repo": "leanprover/hex-lll",
+    "title": "LLL lattice reduction",
+    "rev": "ca30af2c6d5d846327a66268b8258b780dde5a91",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["polynomial", "rings"],
+    "repo": "Verified-zkEVM/CompPoly",
+    "title": "Computable polynomials",
+    "rev": "ab99722d732540d50314d07589c202266ed0b845",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["polynomial", "rings"],
+    "repo": "WuProver/groebner_proj",
+    "title": "Gröbner bases",
+    "rev": "5ae0d42ebd6d9abd129c19c1e3720418eb590246",
+    "lean": "4.34.1"
+  },
+  {
+    "areas": ["polynomial"],
+    "repo": "WuProver/MonomialOrderedPolynomial",
+    "title": "Monomial orders and polynomial arithmetic",
+    "rev": "395c5f73357e6f8a377c97108ae8eb2123c4bfe1",
+    "lean": "4.29.0-rc8"
+  },
+  {
+    "areas": ["polynomial"],
+    "repo": "zblore/fc-dixmier-jacobian",
+    "title": "Dixmier to Jacobian implication",
+    "rev": "14d09da17dc21fa0a5532b3153ef50a3b87fe4a8",
+    "lean": "4.35.0-rc3"
+  },
+  {
+    "areas": ["polynomial"],
+    "repo": "zblore/fc-jacobian-poisson",
+    "title": "From the Jacobian conjecture to the Poisson conjecture",
+    "rev": "e395ab52d16b1c26b354daecf0c62b361f01c7a8",
+    "lean": "4.35.0-rc3"
+  },
+  {
+    "areas": ["linear"],
+    "repo": "eric-wieser/lean-matrix-cookbook",
+    "title": "Matrix identities and inequalities",
+    "rev": "99ecc4bdd02f6529468043af870b03121060eee0",
+    "lean": "4.35.0"
+  },
+  {
+    "areas": ["linear"],
+    "repo": "leanprover/TensorLib",
+    "title": "Tensor operations",
+    "rev": "37a8d1e31186b6bac621a3ccea91b733a3d82e8d",
+    "lean": "4.35.0"
+  },
+  {
+    "areas": ["lie"],
+    "repo": "kkytola/VirasoroProject",
+    "title": "Virasoro algebra and Witt algebra cohomology",
+    "rev": "555a9096c259b1608016b10d1d7b5e3bbc8d2477",
+    "lean": "4.27.0-rc1"
+  },
+  {
+    "areas": ["lie"],
+    "repo": "LieLean/LowDimSolvClassification",
+    "title": "Solvable Lie algebras in dimensions up to three",
+    "rev": "3c0efe0b3f84f3960c469a84c76fb71162a5d4d5",
+    "lean": "4.19.0"
+  },
+  {
+    "areas": ["lie", "categories"],
+    "repo": "project-numina/mtc",
+    "title": "Property F and weak integrality of modular tensor categories",
+    "rev": "6f02d2142abf718232756a3f079c8c59e44e768e",
+    "lean": "4.35.0"
+  },
+  {
+    "areas": ["cluster", "enumeration"],
+    "repo": "Antoine-dSG/frieze_patterns",
+    "title": "Coxeter frieze patterns",
+    "rev": "4e921473387f925942f0b95f3853c59b33670282",
+    "lean": "4.10.0-rc2"
+  },
+  {
+    "areas": ["cluster"],
+    "repo": "AxiomMath/ClusterAlgebras",
+    "title": "Cluster algebras",
+    "rev": "c597eceb9b394614005208ea9c62fd4cfff7b589",
+    "lean": "4.35.0"
+  },
+  {
+    "areas": ["schemes"],
+    "repo": "a-dangelo/Lean-AG",
+    "title": "Algebraic geometry",
+    "rev": "35d2ef18d5c2b3800312c1b3e2c67d176a19e6fd",
+    "lean": "4.24.0"
+  },
+  {
+    "areas": ["schemes"],
+    "repo": "AxiomMath/Stacks",
+    "title": "Stacks Project in Lean",
+    "rev": "0fda22615cc667db43a1f335ab21abba659c976e",
+    "lean": "4.37.0-rc1"
+  },
+  {
+    "areas": ["schemes"],
+    "repo": "AxiomMath/Weil",
+    "title": "Weil conjectures",
+    "rev": "27cdb2049be62ee2911429b47f54774078450e32",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["schemes", "complex"],
+    "repo": "BochaoKong/nullstellensatz",
+    "title": "Local complex analytic geometry and the Nullstellensatz",
+    "rev": "029697242294aea7989bf5d391199696a43490df",
+    "lean": "4.32.0"
+  },
+  {
+    "areas": ["schemes"],
+    "repo": "chrisflav/proetale",
+    "title": "Proétale cohomology",
+    "rev": "c815a07678fc5937809e6d4c8af78a107b064056",
+    "lean": "4.30.0"
+  },
+  {
+    "areas": ["schemes", "diophantine"],
+    "repo": "kckennylau/EllipticCurve",
+    "title": "Elliptic curves over schemes",
+    "rev": "2b319cc0cc5d7d057c239955a1d127e2da9b5754",
+    "lean": "4.25.0-rc2"
+  },
+  {
+    "areas": ["birational"],
+    "repo": "AxiomMath/MMP",
+    "title": "Minimal model program through dimension four",
+    "rev": "53e5ba1a99cff54a19cae10b910942ef991710e2",
+    "lean": "4.36.0",
+    "keywords": "MMP 极小模型纲领",
+    "links": [
+      {
+        "title": "Fourfold program termination",
+        "decl": "MMP.Fourfold.Program.n_ne_top_of_isAlgClosed",
+        "source": "MMP/AlgebraicGeometry/MMP/Fourfold/AlgClosed/Termination.lean#L63",
+        "keywords": "双有理几何 终止性"
+      }
+    ]
+  },
+  {
+    "areas": ["birational"],
+    "repo": "AxiomMath/parity-differential",
+    "title": "Parity of differentials in genus zero and one",
+    "rev": "2b7f353175cfded199801b845041b663ff67bad1",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["birational", "schemes"],
+    "repo": "resolutionorg/hironaka",
+    "title": "Resolution of singularities in characteristic zero",
+    "rev": "044d89c9455859446fc5e986667319f910e15f4b",
+    "lean": "4.35.0",
+    "keywords": "奇点消解"
+  },
+  {
+    "areas": ["birational"],
+    "repo": "YaelDillies/toric",
+    "title": "Toric varieties",
+    "rev": "328ab4965e0af3caebc2eac2f89ae81149b157a3",
+    "lean": "4.37.0-rc1"
+  },
+  {
+    "areas": ["stability", "birational"],
+    "repo": "AxiomMath/BondalThomsen",
+    "title": "Bondal–Thomsen collections",
+    "rev": "9a2bdcdcf6b25710459f7f476c9c62de3039b7bb",
+    "lean": "4.35.0-rc2"
+  },
+  {
+    "areas": ["stability", "categories"],
+    "repo": "mattrobball/BridgelandStability",
+    "title": "Bridgeland stability",
+    "rev": "b858822408838e40cf5077aea233dc1dc660c461",
+    "lean": "4.33.0"
+  },
+  {
+    "areas": ["stability", "schemes"],
+    "repo": "YijunYuan/HarderNarasimhan",
+    "title": "Harder–Narasimhan theory",
+    "rev": "20220e90b72c81d0c9008a96bf6735526cb2eaff",
+    "lean": "4.31.0"
+  }
+]

@@ -1,0 +1,292 @@
+[
+  {
+    "areas": ["sets"],
+    "repo": "EgoFakeFantasy/PCFAlephOmega4",
+    "title": "PCF bounds on cardinal exponentiation",
+    "rev": "9ecf082bec79e00b62d44548aa4cf2fa2c096adf",
+    "lean": "4.30.0"
+  },
+  {
+    "areas": ["sets"],
+    "repo": "lanxinge/YesMetaZFC",
+    "title": "Set theory and ZFC",
+    "rev": "7b7a99ed15fc877936e71d97396066f94c7c4fea",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["sets"],
+    "repo": "leanprover-community/con-nf",
+    "title": "Consistency of Quine’s New Foundations",
+    "rev": "73f4033c7db83bce99c327606ad1ed9e947cd7f9",
+    "lean": "4.37.0-rc1"
+  },
+  {
+    "areas": ["sets"],
+    "repo": "sven-manthe/A-formalization-of-Borel-determinacy-in-Lean",
+    "title": "Borel determinacy",
+    "rev": "42bc874b2357ca7e7573b31854a0d09761e11e41",
+    "lean": "4.28.0-rc1"
+  },
+  {
+    "areas": ["sets"],
+    "repo": "VTrelat/ZFLean",
+    "title": "Zermelo–Fraenkel set theory",
+    "rev": "6a59d39721c79a99417404cea6a4be26bc021968",
+    "lean": "4.33.0",
+    "keywords": "集合论"
+  },
+  {
+    "areas": ["sets"],
+    "repo": "YnirPaz/PCF-Theory",
+    "title": "Possible cofinalities",
+    "rev": "a9e00b838852da97ae5d1c6f94af14ea78a14317",
+    "lean": "4.18.0-rc1"
+  },
+  {
+    "areas": ["formal-logic"],
+    "repo": "a2435191/lean-logic-formalization",
+    "title": "Model theory and logic notes",
+    "rev": "52447ae389f594afa3ba82b9250c68ce300996bd",
+    "lean": "4.20.0-rc5"
+  },
+  {
+    "areas": ["formal-logic"],
+    "repo": "awodey/joyal",
+    "title": "Joyal representation theorem for Heyting algebras",
+    "rev": "204ed6b16da16c9d58dddb9ff187cd410df8a8c8",
+    "lean": "4.8.0-rc2"
+  },
+  {
+    "areas": ["formal-logic"],
+    "repo": "fgdorais/logic4",
+    "title": "Logic library",
+    "rev": "2e7020e15dd92d4925ec2db48ecc7f998b37d7f4",
+    "lean": "4.29.0-rc3"
+  },
+  {
+    "areas": ["formal-logic"],
+    "repo": "FormalizedFormalLogic/Foundation",
+    "title": "Foundations of mathematical logic",
+    "rev": "14119ba5988abb0b18853362c94f7cde76673b50",
+    "lean": "4.36.0",
+    "keywords": "数理逻辑"
+  },
+  {
+    "areas": ["formal-logic"],
+    "repo": "Mathias-Stout/Many-sorted-model-theory",
+    "title": "Many-sorted model theory",
+    "rev": "72fe6a5f08d4e6a58b207132f82cc3de93e57131",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["formal-logic", "semantics"],
+    "repo": "monsterkrampe/Existential-Rules-in-Lean",
+    "title": "Existential rules",
+    "rev": "da214448e82186aa6f6a853c9e9f59c08be54c59",
+    "lean": "4.34.0"
+  },
+  {
+    "areas": ["incompleteness", "formal-logic"],
+    "repo": "FormalizedFormalLogic/Arithmetization",
+    "title": "Arithmetization",
+    "rev": "749110b480d3f6fd554636ea111edaabbe6ce0d8",
+    "lean": "4.17.0-rc1"
+  },
+  {
+    "areas": ["incompleteness", "formal-logic"],
+    "repo": "FormalizedFormalLogic/Incompleteness",
+    "title": "Incompleteness theorems",
+    "rev": "52232b787a6e3a048ccb447383a842a84b711bb8",
+    "lean": "4.16.0-rc2"
+  },
+  {
+    "areas": ["incompleteness"],
+    "repo": "ruplet/formalization-of-bounded-arithmetic",
+    "title": "Bounded arithmetic",
+    "rev": "0477b134d8756fcf312c3b88c1f449e8eec2fea1",
+    "lean": "4.22.0"
+  },
+  {
+    "areas": ["modal"],
+    "repo": "abenenson/godel-loeb",
+    "title": "Gödel–Löb provability logic",
+    "rev": "69c42a4c0efd5dfaed1d0a334144e70d1d577553",
+    "lean": "4.29.1"
+  },
+  {
+    "areas": ["modal"],
+    "repo": "FormalizedFormalLogic/ProvabilityLogic",
+    "title": "Provability logic",
+    "rev": "ab1baa77917703183b93917acf6305469e53f73c",
+    "lean": "4.34.0"
+  },
+  {
+    "areas": ["modal"],
+    "repo": "jamesj64/lean-modal-logic",
+    "title": "Modal logic",
+    "rev": "90da3f6edbcb29e071f5149fe01258264eeaf2df",
+    "lean": "4.7.0-rc2"
+  },
+  {
+    "areas": ["modal"],
+    "repo": "m4lvin/lean4-pdl",
+    "title": "Propositional dynamic logic and interpolation",
+    "rev": "77fa7c0f9f888decf0b9177645c167d9b87e9701",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["modal"],
+    "repo": "mgignoux/lean4-gl-coalgebras",
+    "title": "Craig interpolation in Gödel–Löb logic",
+    "rev": "1faed382f0c4d2b6656801a595b9dd2a4b0c2ea6",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["types", "semantics"],
+    "repo": "amarmaduke/lean-stlc",
+    "title": "Simply typed lambda calculus",
+    "rev": "28e48dbf68b43cb4d32e9f060a5626b8ea1ffc29",
+    "lean": "4.26.0"
+  },
+  {
+    "areas": ["types", "semantics"],
+    "repo": "amarmaduke/lean-subst",
+    "title": "Substitution and binding",
+    "rev": "6c58747db14e9e33ebc4ff6fb46a31d7612e5b7c",
+    "lean": "4.35.0"
+  },
+  {
+    "areas": ["types"],
+    "repo": "andrejbauer/partial-combinatory-algebras",
+    "title": "Partial combinatory algebras",
+    "rev": "8a97af138268bfe1a3bd0e2e21333bd70d14c4ee",
+    "lean": "4.15.0-rc1"
+  },
+  {
+    "areas": ["types"],
+    "repo": "awesome-lambda-calculus/smallest-one-point-basis",
+    "title": "One-point bases in lambda calculus",
+    "rev": "12cd18ed9850227e8d9e004cae87a1e38925cd83",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["types", "semantics"],
+    "repo": "catskillsresearch/scott_models",
+    "title": "Scott models",
+    "rev": "14292b855c6e7286716c429838a5581356a723b6",
+    "lean": "4.33.0"
+  },
+  {
+    "areas": ["types"],
+    "repo": "lexzaiello/DCC",
+    "title": "Dependently typed combinator calculus",
+    "rev": "5f26a668b478157af00039c1b4248c6576ad1e46",
+    "lean": "4.30.0-rc2"
+  },
+  {
+    "areas": ["types", "higher"],
+    "repo": "rzrn/ground_zero",
+    "title": "Homotopy type theory",
+    "rev": "2cbca29485c2e6f420c120365e00fe3b70db3acf",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["types", "higher", "categories"],
+    "repo": "sinhp/HoTTLean",
+    "title": "Homotopy type theory in Lean",
+    "rev": "8a89f6d102155053debdf70b0df184033cd9e184",
+    "lean": "4.25.0-rc2"
+  },
+  {
+    "areas": ["types", "semantics"],
+    "repo": "zilberstein/domain-theory",
+    "title": "Domain theory",
+    "rev": "aa19c4458402ece39ff9b2d100ce392498a34baf",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["categories"],
+    "repo": "compiler64/category-theory-notes",
+    "title": "Category theory notes",
+    "rev": "9ef29ace6a625706210ea9c59819780a2371b5e6",
+    "lean": "4.29.0-rc1"
+  },
+  {
+    "areas": ["categories", "topology"],
+    "repo": "dagurtomas/LeanCondensed",
+    "title": "Condensed mathematics",
+    "rev": "339ecc99fdc4bdb68ef248c16da0148dce61a639",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["categories"],
+    "repo": "ivankobe/FactorizationSystems",
+    "title": "Factorization systems",
+    "rev": "c673cd6a0fdf9dc111477a00a9528f7301813210",
+    "lean": "4.14.0-rc2"
+  },
+  {
+    "areas": ["categories"],
+    "repo": "rkirov/category-theory-in-context-lean",
+    "title": "Category Theory in Context",
+    "rev": "cae97fae75665bb93d36ff763c9243346806d12a",
+    "lean": "4.24.0-rc1"
+  },
+  {
+    "areas": ["categories"],
+    "repo": "sinhp/LeanFibredCategories",
+    "title": "Fibred categories",
+    "rev": "a58604a389544523aa171daf890386fb8317568b",
+    "lean": "4.4.0-rc1"
+  },
+  {
+    "areas": ["categories", "types"],
+    "repo": "Verified-zkEVM/PolyFun",
+    "title": "Polynomial functors and interaction trees",
+    "rev": "f6eebb367f2a35a3940c5f6b09e802e49e2e3e04",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["higher", "categories"],
+    "repo": "emilyriehl/infinity-cosmos",
+    "title": "Infinity-cosmos theory",
+    "rev": "d5b7e3ca91c8fe51cacbdf580d7e39ead4945ec6",
+    "lean": "4.34.0-rc1"
+  },
+  {
+    "areas": ["higher", "categories"],
+    "repo": "marco-david/ainfinity-lean",
+    "title": "A-infinity categories",
+    "rev": "709754e62ea4cd4f207d22f19987064892858848",
+    "lean": "4.35.0",
+    "keywords": "A∞ 范畴"
+  },
+  {
+    "areas": ["higher", "categories"],
+    "repo": "mariovagomarzal/higher_category_theory",
+    "title": "Higher category theory",
+    "rev": "0b24e2d7cfdec04e27a8b445abc8b8147282fe86",
+    "lean": "4.33.1"
+  },
+  {
+    "areas": ["semantics", "complexity"],
+    "repo": "deancureton/TuringJump",
+    "title": "Turing jumps and definability",
+    "rev": "a36f5b3e04f88cc7febc1432ed698d73374dd4c8",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["semantics"],
+    "repo": "edwin1729/bppl-logic",
+    "title": "Probabilistic separation logic",
+    "rev": "b3b3c8745adf6417de14830182d54fc6dbf957e4",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["semantics", "types"],
+    "repo": "leanprover-community/iris-lean",
+    "title": "Iris separation logic",
+    "rev": "5cbc794e9c0e1ad557bdc2016f07f39c25777728",
+    "lean": "4.29.0"
+  }
+]

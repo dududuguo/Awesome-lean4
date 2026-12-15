@@ -1,0 +1,182 @@
+[
+  {
+    "areas": ["optimization"],
+    "repo": "dxogrp/morew",
+    "title": "Optimization rewriting",
+    "rev": "c88f317fff934c6189351a58c1e058ac611a7008",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["optimization"],
+    "repo": "madvorak/duality",
+    "title": "Linear optimization duality",
+    "rev": "99e264cc44894ad5920465e1289924c2ab435160",
+    "lean": "4.18.0"
+  },
+  {
+    "areas": ["optimization"],
+    "repo": "optsuite/optlib",
+    "title": "Optimization library",
+    "rev": "5da27c5f95aa6a8a45b8c14b968ade4c13ff18c3",
+    "lean": "4.13.0",
+    "keywords": "凸优化"
+  },
+  {
+    "areas": ["optimization"],
+    "repo": "verified-optimization/CvxLean",
+    "title": "Convex optimization",
+    "rev": "c62c2f292c6420f31a12e738ebebdfed50f6f840",
+    "lean": "4.8.0-rc1",
+    "keywords": "凸优化"
+  },
+  {
+    "areas": ["sos", "optimization"],
+    "repo": "JD-Jones-ASES/persistent-sos",
+    "title": "Quartic sums of squares",
+    "rev": "54dc5a01cc16e850e3350ba0aa1bd8a8e5b67c5d",
+    "lean": "4.35.0-rc3",
+    "keywords": "平方和"
+  },
+  {
+    "areas": ["sos", "optimization"],
+    "repo": "leanprover/sos",
+    "title": "Sums of squares and real arithmetic",
+    "rev": "fb7ae417609093f04cf0608dc92e9343550c2ae4",
+    "lean": "4.33.1"
+  },
+  {
+    "areas": ["sos"],
+    "repo": "matematiflo/SumsOfSquares",
+    "title": "Sums of squares",
+    "rev": "87d6c0a8ea1dbdb5a288504880d7bd3867d670bd",
+    "lean": "4.10.0-rc2"
+  },
+  {
+    "areas": ["numerics"],
+    "repo": "alerad/leancert",
+    "title": "Interval arithmetic and certified bounds",
+    "rev": "fe6aa4903b16e9b27209deac8a64302abd62e030",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["numerics"],
+    "repo": "Beneficial-AI-Foundation/FloatSpec",
+    "title": "Floating-point arithmetic",
+    "rev": "158263e983ec3925e02b10f5b312498bf414e0f1",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["numerics"],
+    "repo": "girving/interval",
+    "title": "Floating-point interval arithmetic",
+    "rev": "2562d37bb6a763245cc1db1862ad7a6b00af8638",
+    "lean": "4.35.0"
+  },
+  {
+    "areas": ["numerics"],
+    "repo": "josephmckinsey/Flean",
+    "title": "Floating-point numbers",
+    "rev": "b5e0bde66ee5b08edeb32b53d8aef80031df13ae",
+    "lean": "4.27.0-rc1"
+  },
+  {
+    "areas": ["numerics"],
+    "repo": "lean-dojo/FloatLib",
+    "title": "Numerical representations",
+    "rev": "b8cb1416a39d903b42bdef15e0e85a195c1129d9",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["numerics", "engineering"],
+    "repo": "lecopivo/SciLean",
+    "title": "Scientific computing",
+    "rev": "95f8119a2884e9c41f82136523bd5568ea7075c5",
+    "lean": "4.28.0-rc1"
+  },
+  {
+    "areas": ["numerics"],
+    "repo": "Oscario0/LeanBisection",
+    "title": "Bisection method",
+    "rev": "aedbc90f9cb709c9b4da706f1bedf36cb9fada12",
+    "lean": "4.30.0-rc1"
+  },
+  {
+    "areas": ["numerics"],
+    "repo": "Timeroot/ComputableReal",
+    "title": "Computable real numbers",
+    "rev": "61221e0d67648119919bc51b27e693766f48c791",
+    "lean": "4.17.0-rc1"
+  },
+  {
+    "areas": ["economics", "processes"],
+    "repo": "formal-applied-math/formal-mathfin",
+    "title": "Financial mathematics",
+    "rev": "7932a03ef3c9e28446becdf7880b128a779e1891",
+    "lean": "4.36.0",
+    "keywords": "金融数学"
+  },
+  {
+    "areas": ["economics", "game-theory"],
+    "repo": "jingyuanli-hk/vNM-Theorem-pub",
+    "title": "Von Neumann–Morgenstern theorem",
+    "rev": "a0c8155f947fab0ecc8893c155c5d297f8b1916c",
+    "lean": "4.34.1"
+  },
+  {
+    "areas": ["economics"],
+    "repo": "matheconlib/matheconlib",
+    "title": "Mathematical economics",
+    "rev": "70f8df4ef8ab9c07010a126df501bd98e11137c7",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["economics", "game-theory"],
+    "repo": "nikhgarg/AppliedModelingLib",
+    "title": "Economics and computation",
+    "rev": "194edcc95df74806a39b961d10dedddc6e730cce",
+    "lean": "4.30.0-rc2"
+  },
+  {
+    "areas": ["game-theory", "economics"],
+    "repo": "AxiomMath/AgreeToDisagree",
+    "title": "Aumann’s agreement theorem",
+    "rev": "22f70edcfa9b6def011d14ee47d6e2937dc5829f",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["game-theory", "economics"],
+    "repo": "elazarg/GameTheory",
+    "title": "Game theory",
+    "rev": "3dd93bf05286e5c6996fdf3e991d96a386156d4d",
+    "lean": "4.33.1",
+    "keywords": "博弈论"
+  },
+  {
+    "areas": ["game-theory", "algorithms"],
+    "repo": "hwatheod/galeshapley-lean",
+    "title": "Gale–Shapley and stable matching",
+    "rev": "70086ec78f3de1f753948a2f5e673e47cab526c3",
+    "lean": "4.32.0-rc1"
+  },
+  {
+    "areas": ["game-theory", "economics"],
+    "repo": "math-xmum/Brouwer",
+    "title": "Brouwer fixed points and Nash equilibrium",
+    "rev": "0733484a2d5abc562d22dadd403e8a9006730448",
+    "lean": "4.35.0"
+  },
+  {
+    "areas": ["game-theory", "economics"],
+    "repo": "mdbrnowski/apportionmentlib",
+    "title": "Apportionment",
+    "rev": "34e0fb30422829494ba7d634e5ed983db94e54a2",
+    "lean": "4.33.0"
+  },
+  {
+    "areas": ["engineering"],
+    "repo": "englib-community/Englib",
+    "title": "Engineering models and certificates",
+    "rev": "1e0c6ccf9f2d69d9d0acbfa7ee836be1ecf3882a",
+    "lean": "4.36.0"
+  }
+]

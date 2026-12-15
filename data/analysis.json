@@ -1,0 +1,327 @@
+[
+  {
+    "areas": ["real"],
+    "repo": "AxiomMath/TanArctan",
+    "title": "Integer values of tangent expressions",
+    "rev": "344aa3213959233427fdf0e71f96a39837f60e49",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["real"],
+    "repo": "bjbraams/lean-CKMA",
+    "title": "Mathematical analysis",
+    "rev": "a3d5c532c2c9fd026214083eb9b24938cc639f24",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["real"],
+    "repo": "fpvandoorn/BonnAnalysis",
+    "title": "Bonn analysis seminar",
+    "rev": "af8a23e0fae8fb206a7f3e48dc6728397106e246",
+    "lean": "4.10.0-rc1"
+  },
+  {
+    "areas": ["real"],
+    "repo": "JokerXin2025/Calculus_21",
+    "title": "Classical calculus",
+    "rev": "a4ca5ad2f96329b684c7692f03af9c3117f399f6",
+    "lean": "4.32.0"
+  },
+  {
+    "areas": ["real"],
+    "repo": "stormj-UH/spivak-lean",
+    "title": "Spivak’s Calculus",
+    "rev": "c24e9fcb7e96873ea9d4769c453be1b3ca48d211",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["real"],
+    "repo": "teorth/analysis",
+    "title": "Tao’s Analysis I",
+    "rev": "554b68e71ada4b4af7d48e860179a67400fc4ec7",
+    "lean": "4.36.0",
+    "keywords": "实分析 陶哲轩"
+  },
+  {
+    "areas": ["real"],
+    "repo": "vltanh/lean4-analysis-tao",
+    "title": "Tao’s Analysis I · alternative development",
+    "rev": "bac39612b3745469e620212947a573eb91154166",
+    "lean": "4.29.0",
+    "keywords": "陶哲轩 实分析"
+  },
+  {
+    "areas": ["complex"],
+    "repo": "bjbraams/lean-SCV",
+    "title": "Several complex variables",
+    "rev": "8e67c93adb9342d922c06bf1fbe5301a98847c0e",
+    "lean": "4.36.0-rc1"
+  },
+  {
+    "areas": ["complex", "numerics"],
+    "repo": "girving/bottcher",
+    "title": "Böttcher series for the Mandelbrot set",
+    "rev": "63b965cfb3f5036521b65431f60e914fad179dac",
+    "lean": "4.26.0-rc2"
+  },
+  {
+    "areas": ["complex"],
+    "repo": "girving/series",
+    "title": "Power series arithmetic",
+    "rev": "fcd6bc23e398c2a8bec9d1da5e17bcf610f89f9a",
+    "lean": "4.35.0"
+  },
+  {
+    "areas": ["complex"],
+    "repo": "kebekus/ProjectVD",
+    "title": "Value distribution theory",
+    "rev": "e117b0bddb1ba01c321cf9afc5344892a588f7e6",
+    "lean": "4.37.0-rc2"
+  },
+  {
+    "areas": ["complex"],
+    "repo": "teorth/sendov",
+    "title": "Sendov’s conjecture",
+    "rev": "1ddea92d89f951a0a7cbbffa6c267cf7e6640b1d",
+    "lean": "4.34.0-rc1"
+  },
+  {
+    "areas": ["complex"],
+    "repo": "vbeffara/RMT4",
+    "title": "Riemann mapping theorem",
+    "rev": "69a9efe77e912647d651aa7368856955b24dca2f",
+    "lean": "4.26.0"
+  },
+  {
+    "areas": ["fourier", "pde"],
+    "repo": "chenle02/neumann-cosine-lean",
+    "title": "Neumann cosine series and Laplacian",
+    "rev": "384daeca3fbf74fa51c077fe1dba2337495b97a6",
+    "lean": "4.35.0"
+  },
+  {
+    "areas": ["fourier"],
+    "repo": "fpvandoorn/carleson",
+    "title": "Carleson’s theorem and Fourier series",
+    "rev": "3778cdb71233370b1f651dbb138ce27e058be476",
+    "lean": "4.36.0-rc1",
+    "name": "Carleson",
+    "keywords": "harmonic analysis Fourier series 调和分析 傅里叶级数",
+    "links": [
+      {
+        "title": "Carleson for continuous periodic functions",
+        "decl": "classical_carleson",
+        "source": "Carleson/Classical/ClassicalCarleson.lean#L131",
+        "keywords": "Carleson theorem almost everywhere pointwise convergence 卡尔松定理 连续周期函数 几乎处处收敛"
+      },
+      {
+        "title": "Dirichlet kernel convolution",
+        "decl": "partialFourierSum_eq_conv_dirichletKernel",
+        "source": "Carleson/Classical/DirichletKernel.lean#L175",
+        "example": {
+          "title": "Rewrite a partial Fourier sum as a convolution with the Dirichlet kernel",
+          "zh": "把傅里叶部分和改写为与狄利克雷核的卷积",
+          "area": "fourier",
+          "source": "Carleson/Classical/DirichletKernel.lean#L214"
+        },
+        "keywords": "partial Fourier sum Dirichlet kernel 狄利克雷核 偏和 卷积"
+      }
+    ]
+  },
+  {
+    "areas": ["fourier", "optimization"],
+    "repo": "project-numina/BrascampLieb",
+    "title": "Localized and regularized Brascamp–Lieb bounds",
+    "rev": "413f2bfd31100187eb6c2d632c9cbf12e3115494",
+    "lean": "4.28.0",
+    "keywords": "布拉斯坎普 李布",
+    "links": [
+      {
+        "title": "Effective upper bound",
+        "decl": "BrascampLieb.upperBound",
+        "source": "BrascampLieb/Code/MainTheorems.lean#L142",
+        "keywords": "Brascamp Lieb inequality 不等式"
+      },
+      {
+        "title": "Single-term estimate",
+        "decl": "BrascampLieb.upperBound_single_term",
+        "source": "BrascampLieb/Code/MainTheorems.lean#L9",
+        "example": {
+          "title": "Bound a supremum using a single-term Brascamp–Lieb estimate",
+          "zh": "用逐项估计控制 Brascamp–Lieb 常数的上确界",
+          "area": "fourier",
+          "source": "BrascampLieb/Code/MainTheorems.lean#L157"
+        },
+        "keywords": "Brascamp Lieb 单项估计"
+      }
+    ]
+  },
+  {
+    "areas": ["fourier"],
+    "repo": "YaelDillies/mean-fourier",
+    "title": "Mean Fourier analysis",
+    "rev": "a36b7cb8215f9d8e75213d0b07a92c1917514dea",
+    "lean": "4.35.0-rc1"
+  },
+  {
+    "areas": ["operators"],
+    "repo": "anthropics/formal-math",
+    "title": "Invariant subspaces for operators on Hilbert space",
+    "rev": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+    "lean": "4.34.1",
+    "root": "isp-hilbert-spaces",
+    "keywords": "ISP 不变子空间 希尔伯特空间",
+    "name": "formal-math / isp-hilbert-spaces"
+  },
+  {
+    "areas": ["operators", "pde"],
+    "repo": "mrdouglasny/hille-yosida",
+    "title": "Hille–Yosida theorem and semigroups",
+    "rev": "680e9499ee866763e737c8d888c1248684ced667",
+    "lean": "4.29.0"
+  },
+  {
+    "areas": ["operators", "linear"],
+    "repo": "mrdouglasny/spectral-positivity",
+    "title": "Perron–Frobenius and positive operators",
+    "rev": "9af3c3a7d9146c92a0ecae5ad269848bd4c25fca",
+    "lean": "4.30.0"
+  },
+  {
+    "areas": ["operators", "linear"],
+    "repo": "oliver-butterley/SpectralThm",
+    "title": "Spectral theorem",
+    "rev": "648dbb54a43bc14774d7e51b496ef38df00b7b5c",
+    "lean": "4.37.0-rc1"
+  },
+  {
+    "areas": ["measure"],
+    "repo": "Bergschaf/Localic-Caratheodory-Extensions",
+    "title": "Localic Carathéodory extensions",
+    "rev": "5c53cc6abcacd2b24a73d6d1df2a648fead5cefa",
+    "lean": "4.28.0-rc1"
+  },
+  {
+    "areas": ["measure", "foundations"],
+    "repo": "lua-vr/pointwise-birkhoff",
+    "title": "Birkhoff pointwise ergodic theorem",
+    "rev": "fc06094ca0506d8d74eba8b45b34882ce5930bf4",
+    "lean": "4.20.0-rc5"
+  },
+  {
+    "areas": ["measure"],
+    "repo": "marcmorningstar/lean4-ergodic-theory",
+    "title": "Oseledets and ergodic theory",
+    "rev": "b29b91c8919b1326311e54f6812424f9c0e4474f",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["measure", "foundations"],
+    "repo": "mrdouglasny/bochner",
+    "title": "Bochner and Minlos theorems",
+    "rev": "58405ecd328cf8383a1c0b53d37605fe61a0b3f6",
+    "lean": "4.33.0-rc1"
+  },
+  {
+    "areas": ["interpolation", "erdos"],
+    "repo": "plasma-ai/erdos-1131",
+    "title": "Erdős 1131 · Lagrange basis integral bounds",
+    "rev": "e660f09a8b62de8dc487ff6cce47ed8307e5be7d",
+    "lean": "4.35.0-rc4",
+    "links": [
+      {
+        "title": "Explicit lower bound",
+        "decl": "Erdos1131.lagrangeIntegral_explicit_lower_bound",
+        "source": "Solution.lean#L44",
+        "keywords": "Erdos 1131 埃尔德什"
+      }
+    ]
+  },
+  {
+    "areas": ["interpolation", "erdos"],
+    "repo": "plasma-ai/erdos-1132",
+    "title": "Erdős 1132 · nested interpolation nodes",
+    "rev": "5ab6fdac69a709deee04cbd3b562ef35f73e847e",
+    "lean": "4.35.0",
+    "links": [
+      {
+        "title": "Unbounded excess",
+        "decl": "Erdos1132.nested_unbounded_excess",
+        "source": "Solution.lean#L20",
+        "keywords": "Erdos 1132 埃尔德什"
+      }
+    ]
+  },
+  {
+    "areas": ["pde"],
+    "repo": "abenenson/rellich-kondrachov",
+    "title": "Rellich–Kondrachov compact embedding",
+    "rev": "6d40b4ec1ef436cc3fc7e956b388fa444a06709c",
+    "lean": "4.29.1"
+  },
+  {
+    "areas": ["pde"],
+    "repo": "lean-dojo/PDEAtlas",
+    "title": "Partial differential equations",
+    "rev": "5667695a5658fd715b2b0066e961f33fe056b258",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["pde"],
+    "repo": "scottnarmstrong/DeGiorgi",
+    "title": "De Giorgi–Nash–Moser theory",
+    "rev": "4c1b3077d3782b24065184df4ba59501b2e56fc7",
+    "lean": "4.29.0-rc6",
+    "keywords": "椭圆方程 正则性"
+  },
+  {
+    "areas": ["pde"],
+    "repo": "weiran-sun/pde",
+    "title": "Partial differential equations",
+    "rev": "0ab5d79a0d7ad10deeb48b033c0025311214dc5c",
+    "lean": "4.30.0"
+  },
+  {
+    "areas": ["fluids", "pde"],
+    "repo": "openai/NavierStokesAndEuler",
+    "title": "Forced Navier–Stokes and Euler equations",
+    "rev": "f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
+    "lean": "4.34.0-rc2",
+    "keywords": "PDE 流体 纳维 斯托克斯 欧拉方程",
+    "links": [
+      {
+        "title": "Forced Navier–Stokes on ℝ³",
+        "decl": "NavierStokes.Comparator.navier_stokes_breakdown_R3",
+        "source": "NavierStokes/ComparatorSolution.lean#L16",
+        "keywords": "Navier Stokes breakdown 全空间 有外力"
+      },
+      {
+        "title": "Forced periodic Navier–Stokes",
+        "decl": "NavierStokes.Comparator.navier_stokes_breakdown_periodic",
+        "source": "NavierStokes/ComparatorSolution.lean#L23",
+        "keywords": "periodic torus 周期 有外力"
+      },
+      {
+        "title": "Euler singularity with compactly supported data",
+        "decl": "Euler.exists_compact_smooth_euler_singularity",
+        "source": "Euler/Solution.lean#L43",
+        "keywords": "Euler equation 紧支撑 欧拉方程"
+      }
+    ]
+  },
+  {
+    "areas": ["fluids", "pde"],
+    "repo": "scottnarmstrong/EscauriazaSereginSverak",
+    "title": "Escauriaza–Seregin–Šverák theorem",
+    "rev": "ae1a0e46086b9b16179dea76b41da10b01845151",
+    "lean": "4.35.0-rc2"
+  },
+  {
+    "areas": ["fluids", "pde"],
+    "repo": "uda-lab/leray-hopf",
+    "title": "Leray–Hopf weak solutions to Navier–Stokes",
+    "rev": "e704400f2fb2f26b2ee7f4372c3e1ecbbc82f3dc",
+    "lean": "4.31.0-rc2",
+    "keywords": "流体 纳维 斯托克斯"
+  }
+]

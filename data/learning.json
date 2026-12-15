@@ -1,0 +1,78 @@
+[
+  {
+    "areas": ["learning-theory", "concentration"],
+    "repo": "auto-res/lean-rademacher",
+    "title": "Rademacher complexity and generalization bounds",
+    "rev": "db9f18714b0b9934553c37db1b41250462dc7faa",
+    "lean": "4.32.0",
+    "keywords": "拉德马赫复杂度 泛化界"
+  },
+  {
+    "areas": ["learning-theory"],
+    "repo": "itsalissonsilva/lean-ml",
+    "title": "Machine learning",
+    "rev": "1c14e7448283733ee4f32d73bda42addd47cd6d0",
+    "lean": "4.30.0-rc1"
+  },
+  {
+    "areas": ["learning-theory", "statistics", "foundations"],
+    "repo": "Lean-MoDS/StatsMLlib",
+    "title": "Probability, statistics and learning theory",
+    "rev": "edcd3104f1eaf6b2eba9d2fc7ecb0f09aa7f606f",
+    "lean": "4.35.0",
+    "keywords": "机器学习"
+  },
+  {
+    "areas": ["learning-theory"],
+    "repo": "LeanMachineLearning/LML",
+    "title": "Machine learning foundations",
+    "rev": "f957870b361ae2625f8c50f002f3dd24d2e5bf4e",
+    "lean": "4.37.0-rc1",
+    "keywords": "机器学习"
+  },
+  {
+    "areas": ["learning-theory", "concentration", "statistics"],
+    "repo": "Robby955/FormalSLT",
+    "title": "Statistical learning and empirical Bernstein inequalities",
+    "rev": "6299afae8cbb86e97f5a2e852834907fe86afdb7",
+    "lean": "4.32.2",
+    "keywords": "统计学习理论 经验 Bernstein"
+  },
+  {
+    "areas": ["networks"],
+    "repo": "mkaratarakis/HopfieldNet",
+    "title": "Hopfield networks",
+    "rev": "0bbb8999d1703776516f37f412334e01e07a30a0",
+    "lean": "4.27.0-rc1"
+  },
+  {
+    "areas": ["networks"],
+    "repo": "or4nge19/NeuralNetworks",
+    "title": "Neural networks",
+    "rev": "15b2e42d4e06eb94baa989f19682b7934f017481",
+    "lean": "4.24.0-rc1",
+    "keywords": "神经网络"
+  },
+  {
+    "areas": ["networks", "fourier"],
+    "repo": "shosonoda/lean-ridgelet",
+    "title": "Ridgelets and neural network representations",
+    "rev": "e9af79a1042c19891a9991addb92b75947886343",
+    "lean": "4.32.0"
+  },
+  {
+    "areas": ["rl", "markov"],
+    "repo": "formalproofs/MDPLib",
+    "title": "Markov decision processes",
+    "rev": "161f4dbd14caa22bec2e30a421a94acddcb996d5",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["rl", "markov"],
+    "repo": "ShangtongZhang/rl-theory-in-lean",
+    "title": "Reinforcement learning theory",
+    "rev": "fec0b5d1a03e90479945286532f89e4f22cfcd1e",
+    "lean": "4.22.0-rc3",
+    "keywords": "强化学习"
+  }
+]

@@ -1,0 +1,453 @@
+{
+  "number-theory": {
+    "title": "Number theory",
+    "zh": "数论",
+    "areas": {
+      "primes": {
+        "title": "Primes and sieves",
+        "zh": "素数分布与筛法",
+        "aliases": "prime 素数 质数 sieve"
+      },
+      "zeta": {
+        "title": "Zeta and L-functions",
+        "zh": "ζ 函数与 L 函数",
+        "aliases": "Riemann zeta 黎曼ζ函数 黎曼泽塔函数 L函数"
+      },
+      "flt": {
+        "title": "Fermat’s last theorem",
+        "zh": "费马大定理",
+        "aliases": "Fermat FLT 费马最后定理"
+      },
+      "modular-forms": {
+        "title": "Modular forms",
+        "zh": "模形式",
+        "aliases": "modular form"
+      },
+      "partitions": {
+        "title": "Partitions and q-series",
+        "zh": "整数分拆与 q 级数",
+        "aliases": "q series 整数分拆"
+      },
+      "number-fields": {
+        "title": "Number fields and class field theory",
+        "zh": "代数数论与类域论",
+        "aliases": "algebraic number theory 数域"
+      },
+      "diophantine": {
+        "title": "Diophantine problems and arithmetic geometry",
+        "zh": "丢番图问题与算术几何"
+      },
+      "arithmetic": {
+        "title": "Arithmetic functions and integer sequences",
+        "zh": "算术函数与整数序列"
+      },
+      "irrationality": {
+        "title": "Irrationality and transcendence",
+        "zh": "无理性与超越数",
+        "aliases": "irrational 超越性"
+      },
+      "exponential-sums": {
+        "title": "Exponential sums",
+        "zh": "指数和"
+      }
+    }
+  },
+  "algebra": {
+    "title": "Algebra and algebraic geometry",
+    "zh": "代数与代数几何",
+    "areas": {
+      "groups": {
+        "title": "Group theory",
+        "zh": "群论",
+        "aliases": "group theory"
+      },
+      "rings": {
+        "title": "Rings and fields",
+        "zh": "环与域"
+      },
+      "polynomial": {
+        "title": "Polynomials and computational algebra",
+        "zh": "多项式与计算代数"
+      },
+      "linear": {
+        "title": "Linear algebra and tensors",
+        "zh": "线性代数与张量",
+        "aliases": "matrix algebra 矩阵论"
+      },
+      "lie": {
+        "title": "Lie theory and representations",
+        "zh": "李代数与表示论"
+      },
+      "cluster": {
+        "title": "Cluster algebras",
+        "zh": "簇代数"
+      },
+      "schemes": {
+        "title": "Schemes and cohomology",
+        "zh": "概形与上同调",
+        "aliases": "algebraic geometry"
+      },
+      "birational": {
+        "title": "Varieties and birational geometry",
+        "zh": "代数簇与双有理几何"
+      },
+      "stability": {
+        "title": "Derived categories and stability",
+        "zh": "导出范畴与稳定性"
+      }
+    }
+  },
+  "analysis": {
+    "title": "Analysis and PDEs",
+    "zh": "分析与偏微分方程",
+    "areas": {
+      "real": {
+        "title": "Real analysis and calculus",
+        "zh": "实分析与微积分"
+      },
+      "complex": {
+        "title": "Complex analysis and series",
+        "zh": "复分析与级数"
+      },
+      "fourier": {
+        "title": "Fourier analysis and inequalities",
+        "zh": "傅里叶分析与调和分析",
+        "aliases": "harmonic analysis 傅立叶分析"
+      },
+      "operators": {
+        "title": "Functional analysis and operators",
+        "zh": "泛函分析与算子理论",
+        "aliases": "operator theory 算子论"
+      },
+      "measure": {
+        "title": "Measure and ergodic theory",
+        "zh": "测度与遍历理论"
+      },
+      "interpolation": {
+        "title": "Interpolation and approximation",
+        "zh": "插值与逼近"
+      },
+      "pde": {
+        "title": "PDEs and regularity",
+        "zh": "偏微分方程与正则性",
+        "aliases": "partial differential equations PDE"
+      },
+      "fluids": {
+        "title": "Navier–Stokes and Euler",
+        "zh": "流体力学与纳维–斯托克斯方程",
+        "aliases": "Navier Stokes Euler 流体方程 欧拉方程"
+      }
+    }
+  },
+  "combinatorics": {
+    "title": "Combinatorics and graphs",
+    "zh": "组合与图论",
+    "areas": {
+      "additive": {
+        "title": "Additive combinatorics",
+        "zh": "加法组合"
+      },
+      "graph": {
+        "title": "Graphs and networks",
+        "zh": "图论与网络",
+        "aliases": "graph theory"
+      },
+      "coloring": {
+        "title": "Coloring and Ramsey theory",
+        "zh": "染色与拉姆齐理论",
+        "aliases": "Ramsey theory 拉姆齐 图着色 图染色"
+      },
+      "extremal": {
+        "title": "Extremal combinatorics",
+        "zh": "极值组合与集合族",
+        "aliases": "extremal graph theory 极值图论"
+      },
+      "enumeration": {
+        "title": "Enumeration and generating functions",
+        "zh": "计数组合与生成函数",
+        "aliases": "enumerative combinatorics 枚举组合"
+      },
+      "matroids": {
+        "title": "Matroids and ordered sets",
+        "zh": "拟阵与偏序集"
+      },
+      "discrete-geometry": {
+        "title": "Discrete geometry",
+        "zh": "离散几何"
+      },
+      "boolean": {
+        "title": "Boolean functions",
+        "zh": "布尔函数分析"
+      },
+      "games": {
+        "title": "Combinatorial games and surreal numbers",
+        "zh": "组合博弈与超实数"
+      },
+      "sequences": {
+        "title": "Discrete structures and sequences",
+        "zh": "离散结构与序列"
+      }
+    }
+  },
+  "geometry": {
+    "title": "Geometry and topology",
+    "zh": "几何与拓扑",
+    "areas": {
+      "euclidean": {
+        "title": "Euclidean geometry",
+        "zh": "欧氏几何"
+      },
+      "packings": {
+        "title": "Sphere packing and lattices",
+        "zh": "球堆积与格",
+        "aliases": "sphere packing lattice 球填充"
+      },
+      "convex": {
+        "title": "Convex bodies and polyhedra",
+        "zh": "凸几何与多面体"
+      },
+      "incidence": {
+        "title": "Kakeya and geometric Ramsey theory",
+        "zh": "挂谷与几何拉姆齐理论",
+        "aliases": "geometric combinatorics 组合几何"
+      },
+      "topology": {
+        "title": "Topology and homotopy",
+        "zh": "拓扑与同伦论"
+      },
+      "manifolds": {
+        "title": "Manifolds and differential topology",
+        "zh": "流形与微分拓扑"
+      }
+    }
+  },
+  "probability": {
+    "title": "Probability and statistics",
+    "zh": "概率与统计",
+    "areas": {
+      "foundations": {
+        "title": "Probability foundations",
+        "zh": "概率论基础"
+      },
+      "concentration": {
+        "title": "Concentration inequalities",
+        "zh": "集中不等式",
+        "aliases": "concentration inequality tail bounds 集中界 浓缩不等式 尾界"
+      },
+      "random-matrices": {
+        "title": "Random matrices",
+        "zh": "随机矩阵",
+        "aliases": "random matrix theory RMT 随机矩阵理论"
+      },
+      "processes": {
+        "title": "Stochastic processes and calculus",
+        "zh": "随机过程与随机分析",
+        "aliases": "stochastic process 随机微积分"
+      },
+      "markov": {
+        "title": "Random walks and Markov chains",
+        "zh": "随机游走与马尔可夫链",
+        "aliases": "Markov chain 马氏链"
+      },
+      "limits": {
+        "title": "Limit theorems and extremes",
+        "zh": "极限定理与极值理论"
+      },
+      "statistics": {
+        "title": "Statistics and inference",
+        "zh": "统计推断与高维统计"
+      },
+      "information": {
+        "title": "Information theory and privacy",
+        "zh": "信息论与隐私",
+        "aliases": "information theory 信息论"
+      },
+      "random-algebra": {
+        "title": "Random algebraic structures",
+        "zh": "随机代数结构"
+      }
+    }
+  },
+  "learning": {
+    "title": "Machine learning",
+    "zh": "机器学习",
+    "areas": {
+      "learning-theory": {
+        "title": "Statistical learning and generalization",
+        "zh": "统计学习与泛化界",
+        "aliases": "statistical learning theory SLT generalization bounds 统计学习理论 泛化误差"
+      },
+      "networks": {
+        "title": "Neural networks",
+        "zh": "神经网络",
+        "aliases": "neural network"
+      },
+      "rl": {
+        "title": "Reinforcement learning and control",
+        "zh": "强化学习与控制",
+        "aliases": "MDP RL 强化学习"
+      }
+    }
+  },
+  "applied": {
+    "title": "Optimization and applied mathematics",
+    "zh": "优化与应用数学",
+    "areas": {
+      "optimization": {
+        "title": "Convex and linear optimization",
+        "zh": "凸优化与线性规划",
+        "aliases": "optimization optimisation 优化理论"
+      },
+      "sos": {
+        "title": "Sums of squares",
+        "zh": "平方和方法",
+        "aliases": "sum of squares"
+      },
+      "numerics": {
+        "title": "Numerical analysis and scientific computing",
+        "zh": "数值分析与科学计算"
+      },
+      "economics": {
+        "title": "Economics and finance",
+        "zh": "经济学与金融数学",
+        "aliases": "mathematical finance 数理经济学"
+      },
+      "game-theory": {
+        "title": "Game theory and social choice",
+        "zh": "博弈论与社会选择"
+      },
+      "engineering": {
+        "title": "Engineering models",
+        "zh": "工程建模"
+      }
+    }
+  },
+  "logic": {
+    "title": "Logic and foundations",
+    "zh": "逻辑与数学基础",
+    "areas": {
+      "sets": {
+        "title": "Set theory and cardinal arithmetic",
+        "zh": "集合论与基数算术"
+      },
+      "formal-logic": {
+        "title": "Mathematical logic and models",
+        "zh": "数理逻辑与模型论"
+      },
+      "incompleteness": {
+        "title": "Incompleteness and arithmetic",
+        "zh": "不完备性与算术"
+      },
+      "modal": {
+        "title": "Modal and provability logic",
+        "zh": "模态逻辑与可证性"
+      },
+      "types": {
+        "title": "Type theory and lambda calculus",
+        "zh": "类型论与 λ 演算",
+        "aliases": "type theory lambda calculus 类型理论"
+      },
+      "categories": {
+        "title": "Category theory",
+        "zh": "范畴论",
+        "aliases": "category theory"
+      },
+      "higher": {
+        "title": "Higher categories and homotopy",
+        "zh": "高阶范畴与同伦"
+      },
+      "semantics": {
+        "title": "Computability and program logic",
+        "zh": "可计算性与程序逻辑"
+      }
+    }
+  },
+  "computation": {
+    "title": "Theoretical computer science",
+    "zh": "理论计算机科学",
+    "areas": {
+      "algorithms": {
+        "title": "Algorithms and data structures",
+        "zh": "算法与数据结构"
+      },
+      "complexity": {
+        "title": "Complexity and lower bounds",
+        "zh": "计算复杂性与下界",
+        "aliases": "computational complexity 复杂性理论"
+      },
+      "automata": {
+        "title": "Automata and formal languages",
+        "zh": "自动机与形式语言"
+      },
+      "crypto": {
+        "title": "Cryptography",
+        "zh": "密码学",
+        "aliases": "cryptography 加密"
+      },
+      "proof-systems": {
+        "title": "Proof systems and certificates",
+        "zh": "证明系统与证书"
+      },
+      "distributed": {
+        "title": "Distributed and concurrent systems",
+        "zh": "分布式与并发系统"
+      }
+    }
+  },
+  "physics": {
+    "title": "Mathematical physics",
+    "zh": "数学物理",
+    "areas": {
+      "quantum": {
+        "title": "Quantum mechanics and foundations",
+        "zh": "量子力学与基础"
+      },
+      "quantum-information": {
+        "title": "Quantum information and many-body systems",
+        "zh": "量子信息与多体系统"
+      },
+      "quantum-computing": {
+        "title": "Quantum algorithms and computing",
+        "zh": "量子计算与算法"
+      },
+      "qft": {
+        "title": "Field theory and gauge theory",
+        "zh": "场论与规范理论",
+        "aliases": "QFT field theory 量子场论"
+      },
+      "mechanics": {
+        "title": "Mechanics and physical models",
+        "zh": "经典力学与物理建模"
+      }
+    }
+  },
+  "collections": {
+    "title": "Libraries and problem sets",
+    "zh": "综合数学库与题集",
+    "areas": {
+      "libraries": {
+        "title": "General libraries",
+        "zh": "综合数学库",
+        "aliases": "math library 数学库"
+      },
+      "papers": {
+        "title": "Research papers and collections",
+        "zh": "论文与研究成果集"
+      },
+      "erdos": {
+        "title": "Erdős problems",
+        "zh": "埃尔德什问题",
+        "aliases": "Erdos 埃尔德什 厄多斯 埃尔德斯 艾尔德什"
+      },
+      "competitions": {
+        "title": "IMO and Putnam",
+        "zh": "数学竞赛与奥赛",
+        "aliases": "competition olympiad 竞赛数学 数学奥林匹克"
+      },
+      "benchmarks": {
+        "title": "Conjectures and benchmarks",
+        "zh": "猜想与基准题集"
+      }
+    }
+  }
+}

@@ -1,0 +1,310 @@
+[
+  {
+    "areas": ["algorithms", "information"],
+    "repo": "AnirudhG07/LeanHuffmanCoding",
+    "title": "Huffman coding and optimality",
+    "rev": "82acb4cfbe7deffbba3c110b188286a527429b63",
+    "lean": "4.31.0"
+  },
+  {
+    "areas": ["algorithms", "graph"],
+    "repo": "anthropics/formal-math",
+    "title": "3SUM, all-pairs shortest paths and min-plus products",
+    "rev": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+    "lean": "4.33.1",
+    "root": "3sum-apsp",
+    "keywords": "APSP 最短路",
+    "name": "formal-math / 3sum-apsp"
+  },
+  {
+    "areas": ["algorithms"],
+    "repo": "astrainfinita/Algorithm",
+    "title": "Algorithms",
+    "rev": "69286ae288088cbabf10d867a10fea6d698dbbe8",
+    "lean": "4.35.0-rc2"
+  },
+  {
+    "areas": ["algorithms"],
+    "repo": "cslib-community/AlgoLib",
+    "title": "Algorithm design",
+    "rev": "4021feb8dbb84df8c9b765a1a341abcd4e1d225c",
+    "lean": "4.35.0"
+  },
+  {
+    "areas": ["algorithms", "boolean"],
+    "repo": "eshelyaron/lean4-bdd",
+    "title": "Binary decision diagrams",
+    "rev": "e270e1568614a43ebdb1aeb41ab1fc82edaef353",
+    "lean": "4.32.0"
+  },
+  {
+    "areas": ["algorithms"],
+    "repo": "leanprover/cslib",
+    "title": "Computer science library",
+    "rev": "131fe0f921d4eefd1ba65be460cd4036ded60763",
+    "lean": "4.37.0-rc2",
+    "keywords": "计算机科学"
+  },
+  {
+    "areas": ["algorithms", "linear"],
+    "repo": "selanavot/omega_le_nine_quarters_all_rings",
+    "title": "Matrix multiplication over rings",
+    "rev": "00976b9efed79b4c01ea42565b0832f491ccae75",
+    "lean": "4.35.0-rc3"
+  },
+  {
+    "areas": ["algorithms"],
+    "repo": "Shilun-Allan-Li/tcslib",
+    "title": "Theoretical computer science library",
+    "rev": "3746b7b521f711c893875860b4b80ac9448190e9",
+    "lean": "4.25.0"
+  },
+  {
+    "areas": ["algorithms"],
+    "repo": "Shreyas4991/Algolean",
+    "title": "Query complexity and algorithms",
+    "rev": "fcd3a776830235894c3eacc6536a9ebb89eef842",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["algorithms"],
+    "repo": "somombo/formalized-quicksort",
+    "title": "Quicksort",
+    "rev": "f4257e6e666fe37d951e06b6e04da720e5691143",
+    "lean": "4.30.0"
+  },
+  {
+    "areas": ["algorithms", "sequences"],
+    "repo": "somombo/swaps-perm",
+    "title": "Array swaps and permutations",
+    "rev": "bd51359b6e432a09e3c04f17928455e7af2fe59d",
+    "lean": "4.7.0"
+  },
+  {
+    "areas": ["algorithms"],
+    "repo": "UAI-VUT-Brno/Runtime-analysis-of-evolutionary-computation-algorithms",
+    "title": "Runtime analysis of evolutionary algorithms",
+    "rev": "cfceeea35372791bc3e77ddc681abcb07f22ece1",
+    "lean": "4.32.1"
+  },
+  {
+    "areas": ["algorithms", "automata"],
+    "repo": "ucsd-formal/constrained-decoding-formalization",
+    "title": "Grammar-constrained decoding",
+    "rev": "989fd77dc39b7d2e97bee8719a797efa3afac9fc",
+    "lean": "4.29.0-rc6"
+  },
+  {
+    "areas": ["complexity", "information"],
+    "repo": "AlexeyMilovanov/kolmogorov-complexity-lean",
+    "title": "Kolmogorov complexity and algorithmic information",
+    "rev": "fceb9439545a6af74f6a178cae26bb8e0a9a36b9",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["complexity", "formal-logic"],
+    "repo": "anthropics/formal-math",
+    "title": "Counting k-CNF assignments and the exponential time hypothesis",
+    "rev": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+    "lean": "4.33.1",
+    "root": "eth",
+    "keywords": "ETH 指数时间假设",
+    "name": "formal-math / eth"
+  },
+  {
+    "areas": ["complexity", "polynomial"],
+    "repo": "anthropics/formal-math",
+    "title": "Arithmetic circuit lower bounds for VP and VNP",
+    "rev": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+    "lean": "4.33.1",
+    "root": "vp-vnp",
+    "keywords": "permanent 代数复杂性",
+    "name": "formal-math / vp-vnp"
+  },
+  {
+    "areas": ["complexity"],
+    "repo": "DominikPeters/HardnessReductionsLean",
+    "title": "NP-hardness reductions",
+    "rev": "786ea48cdea8513c00d935d4058bdde039af2dff",
+    "lean": "4.32.0"
+  },
+  {
+    "areas": ["complexity"],
+    "repo": "edemaine/lean-canny",
+    "title": "Existential theory of the reals in PSPACE",
+    "rev": "de4546002e0f30b1ff865afe47337df33e778a0c",
+    "lean": "4.36.0-rc2"
+  },
+  {
+    "areas": ["complexity", "foundations"],
+    "repo": "google-deepmind/debate",
+    "title": "Stochastic debate",
+    "rev": "de3a6e500ae1a65dfeea2f91ef519ebad9704be0",
+    "lean": "4.8.0"
+  },
+  {
+    "areas": ["complexity", "quantum-information"],
+    "repo": "LionSR/MIPStarRE",
+    "title": "MIP* and recursively enumerable languages",
+    "rev": "6203928569d45956b9c3e1f808e8e1a9f0116f70",
+    "lean": "4.35.0-rc2"
+  },
+  {
+    "areas": ["complexity", "optimization"],
+    "repo": "madvorak/vcsp",
+    "title": "Valued constraint satisfaction",
+    "rev": "a07c4357fd820fc4a7eab1525b73f0a6029237cb",
+    "lean": "4.18.0"
+  },
+  {
+    "areas": ["complexity", "information"],
+    "repo": "morganfshirley/CommComp",
+    "title": "Communication complexity",
+    "rev": "16cd688070e0af6b4bcce8d78ec85df94b3fbc7d",
+    "lean": "4.12.0-rc1"
+  },
+  {
+    "areas": ["complexity"],
+    "repo": "PierreSenellart/descriptive-complexity",
+    "title": "Descriptive complexity and NP-completeness",
+    "rev": "f1e389762cf26c27e831e99b750521545fbe05dc",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["automata"],
+    "repo": "ctchou/AutomataTheory",
+    "title": "Automata theory",
+    "rev": "f196548710ce1ba8e7d4aa73b1cf846248ecfcb8",
+    "lean": "4.24.0-rc1"
+  },
+  {
+    "areas": ["automata"],
+    "repo": "fgdorais/lean4-automata",
+    "title": "Automata",
+    "rev": "498abd233d7ac51d104d5c3e01eafbb59587bece",
+    "lean": "4.23.0-rc1"
+  },
+  {
+    "areas": ["automata", "semantics"],
+    "repo": "google-deepmind/cryptids",
+    "title": "Cryptids · Turing machine encodings of conjectures and Busy Beaver",
+    "rev": "b4d84c3c5a9561a5b5eaac611262014a367e8446",
+    "lean": "4.35.0-rc4",
+    "keywords": "可计算性 停机 Turing Busy Beaver 图灵机"
+  },
+  {
+    "areas": ["automata"],
+    "repo": "madvorak/chomsky",
+    "title": "Chomsky grammars",
+    "rev": "ea57b8bc0378c886b7f42ec2e7efc7d10a7b65fc",
+    "lean": "4.18.0"
+  },
+  {
+    "areas": ["crypto", "polynomial"],
+    "repo": "anthropics/formal-math",
+    "title": "Lattice problems and lattice-based cryptography",
+    "rev": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+    "lean": "4.34.1",
+    "root": "lattices",
+    "keywords": "格密码",
+    "name": "formal-math / lattices"
+  },
+  {
+    "areas": ["crypto"],
+    "repo": "atrieu/lean-cryptolib",
+    "title": "Cryptographic primitives",
+    "rev": "311841100eaced2a7b79bf0991fe85327f9cc54b",
+    "lean": "4.17.0-rc1"
+  },
+  {
+    "areas": ["crypto"],
+    "repo": "gdncc/Cryptography",
+    "title": "Cryptography",
+    "rev": "883139dc0cd152a0f6f219b23aae35cbf6d67223",
+    "lean": "4.27.0"
+  },
+  {
+    "areas": ["crypto"],
+    "repo": "katzenpost/cryptlib",
+    "title": "Cryptographic protocol models",
+    "rev": "7d4a88442f0a3ffc0ad7e0460cce7cb296b2c89e",
+    "lean": "4.33.1"
+  },
+  {
+    "areas": ["crypto"],
+    "repo": "Verified-zkEVM/VCVio",
+    "title": "Cryptographic oracle computations",
+    "rev": "d724b86e71b8f7bde03714759e1504be18809cf6",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["crypto"],
+    "repo": "zkcrypto/cryptolib",
+    "title": "Cryptography library",
+    "rev": "64de71c9f7027333ab7aa2d09add60f53f73a8de",
+    "lean": "4.19.0-rc2"
+  },
+  {
+    "areas": ["proof-systems", "crypto"],
+    "repo": "BoltonBailey/formal-snarks-project",
+    "title": "Linear PCP SNARKs",
+    "rev": "4661ae3bc28443eceb5929cc91f7afa587e2c2d4",
+    "lean": "4.33.0"
+  },
+  {
+    "areas": ["proof-systems", "formal-logic"],
+    "repo": "knowsys/CertifyingDatalog",
+    "title": "Datalog entailment",
+    "rev": "04182ba2be1732d808befb006206bd79a81c04d8",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["proof-systems", "crypto", "linear"],
+    "repo": "math-inc/ZkLinalg",
+    "title": "FRI protocol and linear algebra",
+    "rev": "ba8d295cd7f142957768e9364a6fb3536c97c69c",
+    "lean": "4.24.0"
+  },
+  {
+    "areas": ["proof-systems", "crypto"],
+    "repo": "Verified-zkEVM/ArkLib",
+    "title": "Arguments of knowledge",
+    "rev": "02f8d0f7f120d713d0416680aaeb508354f0b177",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["distributed", "graph"],
+    "repo": "m4lvin/Gossip-in-Lean",
+    "title": "Gossip protocols",
+    "rev": "39aa2107bcd717b22e32ede1f8ad510cca720fa7",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["distributed", "graph"],
+    "repo": "Shreyas4991/DGAlgorithms",
+    "title": "Distributed graph algorithms",
+    "rev": "9c046106ad0447b2df70133c345f5c0cf10d6e83",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["distributed", "graph"],
+    "repo": "suomela/2-coloring-1-round",
+    "title": "One-round cycle coloring",
+    "rev": "aa04b54db9a48d7a5084e263c147607af7744498",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["distributed", "semantics"],
+    "repo": "vikraman/event-structures",
+    "title": "Event structures and reversibility",
+    "rev": "4174ba874668f2b86fd1fa7879b8ba771794f72d",
+    "lean": "4.28.1"
+  },
+  {
+    "areas": ["distributed", "semantics"],
+    "repo": "zilberstein/pomsets-with-formulae",
+    "title": "Concurrent programs and partially ordered multisets",
+    "rev": "2cbc9a17ab634218282ea1655da0018ad3d3e0ae",
+    "lean": "4.32.2"
+  }
+]

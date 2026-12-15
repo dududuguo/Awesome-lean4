@@ -1,0 +1,213 @@
+[
+  {
+    "areas": ["quantum"],
+    "repo": "Alektronnik/Quantum4Lean",
+    "title": "Quantum mechanics",
+    "rev": "0a4ec3a76464fd36dea0150e571daa356350d0bf",
+    "lean": "4.31.0"
+  },
+  {
+    "areas": ["quantum"],
+    "repo": "zblore/boxworld-composites-lean",
+    "title": "Reversible maps in boxworld",
+    "rev": "bb7dfa6d4ef58101b4325d9ad2077cac6f4d9078",
+    "lean": "4.35.0-rc3"
+  },
+  {
+    "areas": ["quantum"],
+    "repo": "zblore/csd-lean4",
+    "title": "Finite-dimensional quantum reconstruction",
+    "rev": "f0c78dd5f23269083805927c7a80e28e4531dbb8",
+    "lean": "4.34.0"
+  },
+  {
+    "areas": ["quantum"],
+    "repo": "zblore/kochen-specker-lean",
+    "title": "Kochen–Specker theorem",
+    "rev": "a9f552a11188809b15ba14ef2db5a2a8ecd3c83b",
+    "lean": "4.35.0-rc3"
+  },
+  {
+    "areas": ["quantum-information", "operators"],
+    "repo": "AxiomMath/AreaLaw2D",
+    "title": "Two-dimensional area law under a global spectral gap",
+    "rev": "7768136b2e90d736e5de25a6d857b2ea4fdea7b2",
+    "lean": "4.33.0",
+    "keywords": "量子多体 面积律"
+  },
+  {
+    "areas": ["quantum-information", "linear"],
+    "repo": "LionSR/TNLean",
+    "title": "Tensor networks and matrix product states",
+    "rev": "7e6de295be4ba18b89d8118b8fdb298b52eb9c3b",
+    "lean": "4.37.0-rc2"
+  },
+  {
+    "areas": ["quantum-information", "groups"],
+    "repo": "marozols/clifford-project",
+    "title": "Single-qudit Clifford group",
+    "rev": "b2d42aefdeef5bcc5f120598fea548fc9cf63e3c",
+    "lean": "4.31.0"
+  },
+  {
+    "areas": ["quantum-information", "quantum-computing"],
+    "repo": "QECLean/QECLean",
+    "title": "Quantum error correction",
+    "rev": "564bf7e82822d45e53a7b612715851c761840bc9",
+    "lean": "4.36.0-rc2",
+    "keywords": "量子纠错"
+  },
+  {
+    "areas": ["quantum-information", "information"],
+    "repo": "Timeroot/Lean-QuantumInfo",
+    "title": "Quantum information theory",
+    "rev": "94d3fdd8458f2b63c6893d66b1dc62ee12263044",
+    "lean": "4.33.0",
+    "keywords": "量子信息"
+  },
+  {
+    "areas": ["quantum-information"],
+    "repo": "zblore/fc-ame-12-5",
+    "title": "Absolutely maximally entangled states",
+    "rev": "e8c1e58c7e4dd324868b6ed6a4ce59b103e2797f",
+    "lean": "4.35.0-rc3"
+  },
+  {
+    "areas": ["quantum-computing", "semantics"],
+    "repo": "alexjgreig/QHL-Lean",
+    "title": "Quantum Hoare logic",
+    "rev": "0e4375878eabb279accceecbb782af4625158020",
+    "lean": "4.16.0-rc2"
+  },
+  {
+    "areas": ["quantum-computing", "quantum-information"],
+    "repo": "Hayata-Yamasaki-Group/lean-quantum",
+    "title": "Quantum information and computation",
+    "rev": "a1256b75b8df99c8b2112a771f5a470d5e06648e",
+    "lean": "4.29.0-rc6",
+    "keywords": "量子信息 量子计算"
+  },
+  {
+    "areas": ["quantum-computing"],
+    "repo": "inQWIRE/LeanQuantum",
+    "title": "Quantum computing",
+    "rev": "44fc4eb1f4ba512e659deacd3468fda0a764d162",
+    "lean": "4.30.0-rc2"
+  },
+  {
+    "areas": ["quantum-computing"],
+    "repo": "Maokami/vqc_in_lean",
+    "title": "Quantum computing · port of VQC",
+    "rev": "00b7e012c2c867535f2f4561e5d931a336b5fc5d",
+    "lean": "4.15.0-rc1"
+  },
+  {
+    "areas": ["quantum-computing"],
+    "repo": "QudeLeap/Lean-QuantumAlg",
+    "title": "Quantum algorithms",
+    "rev": "a4d21db569af9a8a5c7a5bfd4cf46adecb75247a",
+    "lean": "4.33.1"
+  },
+  {
+    "areas": ["quantum-computing"],
+    "repo": "VerifiedQC/ForShor",
+    "title": "Shor’s algorithm",
+    "rev": "8c4209c791819011098302b755cc4aa5856e9301",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["qft"],
+    "repo": "anaxia-research/4Y-M",
+    "title": "Lattice Yang–Mills and conditional continuum arguments",
+    "rev": "8e01510ac22cedcd5cc841e9b208da76e222ce13",
+    "lean": "4.33.0"
+  },
+  {
+    "areas": ["qft"],
+    "repo": "mrdouglasny/lgt",
+    "title": "Lattice gauge theory",
+    "rev": "b8793ccf6a51e00e9e2b1685ba191b8626e37137",
+    "lean": "4.30.0"
+  },
+  {
+    "areas": ["qft", "processes"],
+    "repo": "mrdouglasny/OSforGFF",
+    "title": "Gaussian free fields and Osterwalder–Schrader axioms",
+    "rev": "fef84a82937dfd2bb7f672108a72da329d3ef0fd",
+    "lean": "4.33.0-rc1"
+  },
+  {
+    "areas": ["qft"],
+    "repo": "mrdouglasny/pphi2",
+    "title": "Two-dimensional scalar quantum field theory",
+    "rev": "03fc44ccab3f7dc2f086b47f03cbd2241b6f7fcd",
+    "lean": "4.30.0"
+  },
+  {
+    "areas": ["qft"],
+    "repo": "mrdouglasny/seiberg-witten",
+    "title": "Seiberg–Witten theory",
+    "rev": "57293619a0d508fb8d46a40aadcf8954b53bdd3e",
+    "lean": "4.30.0"
+  },
+  {
+    "areas": ["mechanics"],
+    "repo": "ATOMSLab/LeanDimensionalAnalysis",
+    "title": "Dimensional analysis",
+    "rev": "de263eed945693058ef2b8a1fa56c2ec5642ea7a",
+    "lean": "4.23.0-rc2"
+  },
+  {
+    "areas": ["mechanics"],
+    "repo": "ATOMSLab/LeanLJ",
+    "title": "Lennard-Jones potential",
+    "rev": "7ef4fe84a4f29a502663a55daa2358e893df83b3",
+    "lean": "4.16.0-rc2"
+  },
+  {
+    "areas": ["mechanics"],
+    "repo": "ecyrbe/lean-units",
+    "title": "Physical units",
+    "rev": "5322fc77dd4e3ec8d31af2c757a47abbeb94d500",
+    "lean": "4.24.0"
+  },
+  {
+    "areas": ["mechanics", "qft"],
+    "repo": "leanprover-community/physlib",
+    "title": "Physlib · classical mechanics and quantum field theory",
+    "rev": "ccfa248207dc457053544ed2bcfbf1768f449f7b",
+    "lean": "4.36.0",
+    "name": "Physlib",
+    "keywords": "physics 数学物理 物理学",
+    "links": [
+      {
+        "title": "Wick’s theorem",
+        "decl": "FieldSpecification.wicks_theorem",
+        "source": "Physlib/QFT/PerturbationTheory/WickAlgebra/WicksTheorem.lean#L79",
+        "keywords": "Wick theorem contractions QFT quantum field theory 威克定理 维克定理 量子场论",
+        "areas": ["qft"]
+      },
+      {
+        "title": "Harmonic oscillator energy",
+        "decl": "ClassicalMechanics.HarmonicOscillator.trajectory_energy",
+        "source": "Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Energy.lean#L50",
+        "keywords": "energy conservation classical mechanics 简谐振子 谐振子 能量守恒 经典力学",
+        "areas": ["mechanics"]
+      }
+    ]
+  },
+  {
+    "areas": ["mechanics"],
+    "repo": "TataSatyaPratheek/mathematical-physics-lean",
+    "title": "Mathematical physics and gravitational waves",
+    "rev": "f897b7f42c6ce9681692c9e7f9160e91bfd9028a",
+    "lean": "4.26.0"
+  },
+  {
+    "areas": ["mechanics", "groups"],
+    "repo": "tsurumi-yizhou/SPG",
+    "title": "Spin point groups",
+    "rev": "6d0405cb7c1e0dea38694ed1f6665d7c937aff96",
+    "lean": "4.29.0-rc4"
+  }
+]

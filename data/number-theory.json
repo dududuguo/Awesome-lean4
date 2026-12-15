@@ -1,0 +1,738 @@
+[
+  {
+    "areas": ["primes", "zeta", "complex"],
+    "repo": "AlexKontorovich/PrimeNumberTheoremAnd",
+    "title": "Prime number theorem and analytic number theory",
+    "rev": "471f10c8164d59ed782680c5cd5d884e632e43c9",
+    "lean": "4.36.0",
+    "name": "PrimeNumberTheoremAnd",
+    "keywords": "PNT prime number theorem 素数定理 质数定理 数论",
+    "links": [
+      {
+        "title": "Strong prime number theorem",
+        "decl": "StrongPNT",
+        "source": "PrimeNumberTheoremAnd/StrongPNT.lean#L2922",
+        "keywords": "Chebyshev psi asymptotic error term 强素数定理 切比雪夫 误差项",
+        "areas": ["primes"]
+      },
+      {
+        "title": "Zeta zero-free region",
+        "decl": "ZetaZeroFree1",
+        "source": "PrimeNumberTheoremAnd/StrongPNT.lean#L2885",
+        "example": {
+          "title": "Use a zero-free region to prove holomorphy of the logarithmic derivative",
+          "zh": "用无零区域证明对数导数全纯",
+          "area": "zeta",
+          "source": "PrimeNumberTheoremAnd/StrongPNT.lean#L2903"
+        },
+        "keywords": "Riemann zeta zero free region 黎曼ζ函数 黎曼泽塔函数 零点 无零区域 零点自由区",
+        "areas": ["primes", "zeta"]
+      },
+      {
+        "title": "Borel–Carathéodory bound",
+        "decl": "borelCaratheodory'",
+        "source": "PrimeNumberTheoremAnd/StrongPNT.lean#L106",
+        "example": {
+          "title": "Control the modulus of a holomorphic function inside a disk",
+          "zh": "从实部上界估计圆盘内全纯函数的模",
+          "area": "complex",
+          "source": "PrimeNumberTheoremAnd/StrongPNT.lean#L194"
+        },
+        "keywords": "complex analysis Borel Caratheodory inequality 复分析 复变函数",
+        "areas": ["primes", "complex"]
+      }
+    ]
+  },
+  {
+    "areas": ["primes", "exponential-sums"],
+    "repo": "amellendijk/lean-bombieri-vinogradov",
+    "title": "Bombieri–Vinogradov theorem",
+    "rev": "74b68e7cde98ee68fc3764cb5f5cbc5278a7cb82",
+    "lean": "4.35.0"
+  },
+  {
+    "areas": ["primes", "arithmetic"],
+    "repo": "amellendijk/selberg-sieve4",
+    "title": "Selberg sieve",
+    "rev": "64530a38a1e7e32357e1be8462dbfce5e445919a",
+    "lean": "4.7.0-rc2"
+  },
+  {
+    "areas": ["primes"],
+    "repo": "AxiomMath/BGP212",
+    "title": "Bounded gaps between primes · 212",
+    "rev": "6641780bb6bab050fd400a348ba759d233e34fad",
+    "lean": "4.33.0-rc1"
+  },
+  {
+    "areas": ["primes"],
+    "repo": "AxiomMath/PrimeGapsLib",
+    "title": "Bounded prime gaps",
+    "rev": "1faa7b14e82ddebc2772dfb9153922f01b106477",
+    "lean": "4.33.0-rc1",
+    "keywords": "素数间隔",
+    "links": [
+      {
+        "title": "Prime gap ≤ 246 assuming Bombieri–Vinogradov",
+        "decl": "bombieriVinogradov_implies_frequently_prime_gap_le_246",
+        "source": "PrimeGaps/Bounded246.lean#L21",
+        "keywords": "条件结论 素数间隔"
+      }
+    ]
+  },
+  {
+    "areas": ["primes"],
+    "repo": "b-mehta/PrimeCert",
+    "title": "Primality certificates",
+    "rev": "4ea925fb4fb292dc74072231fd81c35569111dcf",
+    "lean": "4.37.0-rc2"
+  },
+  {
+    "areas": ["primes"],
+    "repo": "ElNando888/KrafftSieve",
+    "title": "Additive sieves",
+    "rev": "8484ed7f8adb23ec03dc797268854d2f1e80dbea",
+    "lean": "4.32.0"
+  },
+  {
+    "areas": ["primes", "algorithms"],
+    "repo": "hanwenzhu/miller-rabin",
+    "title": "Miller–Rabin primality testing",
+    "rev": "9042c23578732ec7a8609ea8a569f58d81614c8c",
+    "lean": "4.22.0"
+  },
+  {
+    "areas": ["primes"],
+    "repo": "kkaunda/spgf",
+    "title": "Prime gaps",
+    "rev": "0b5d5bbf84ef3ed705c2ed62e3b0e8a21ff6927a",
+    "lean": "4.21.0-rc3"
+  },
+  {
+    "areas": ["primes", "zeta"],
+    "repo": "math-inc/strongpnt",
+    "title": "Strong prime number theorem",
+    "rev": "2f5835c322314f55f1026ec2f139d704b7c45c69",
+    "lean": "4.21.0",
+    "keywords": "strong PNT 强素数定理 Gauss"
+  },
+  {
+    "areas": ["primes", "additive"],
+    "repo": "subfish-zhou/goldbach-lean",
+    "title": "Chen’s theorem · Goldbach 1+2",
+    "rev": "9d4c3a4010d42aedd9e7231bf94386019cfffccc",
+    "lean": "4.33.0-rc1",
+    "keywords": "陈氏定理 哥德巴赫猜想"
+  },
+  {
+    "areas": ["zeta", "complex"],
+    "repo": "anthropics/formal-math",
+    "title": "Zeta zeros on the critical line · Alpöge and Furman",
+    "rev": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+    "lean": "4.33.0-rc2",
+    "root": "zeta23",
+    "keywords": "Levent Alpoge 莱文特 黎曼ζ函数",
+    "links": [
+      {
+        "title": "Simple zeros on the critical line",
+        "decl": "two_thirds_simple_on_critical_line",
+        "source": "zeta23/Solution.lean#L60",
+        "keywords": "two thirds zeta 临界线 单零点"
+      }
+    ],
+    "name": "formal-math / zeta23"
+  },
+  {
+    "areas": ["zeta", "number-fields"],
+    "repo": "AxiomMath/DedekindZetaZeroFree",
+    "title": "Dedekind zeta zero-free region",
+    "rev": "15f9d0d31f2336fbc38f8c111e8d3b46e337bfe4",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["zeta", "number-fields"],
+    "repo": "AxiomMath/erh-totally-real",
+    "title": "Dedekind zeta functions of totally real fields",
+    "rev": "c578e9b1b80b7d649bde82eb8f0ff02d176ae301",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["zeta", "complex"],
+    "repo": "AxiomMath/RiemannJensen",
+    "title": "Jensen polynomials for Riemann and Dedekind zeta functions",
+    "rev": "99f4e82d63ea2decb9a671d7e49595b7f79dcee6",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["zeta", "complex"],
+    "repo": "AxiomMath/ZetaZeros",
+    "title": "Simple zeros of the Riemann zeta function",
+    "rev": "4bcaf70e544506c311d83a5a5b143a134b9fc5f7",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["zeta", "complex"],
+    "repo": "AxiomMath/ZetaZerosV2",
+    "title": "Critical and distinct zeros of the Riemann zeta function",
+    "rev": "1d7edeb4e67096f9da1b37cd4b763e8b73886655",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["zeta"],
+    "repo": "kimihiro64/Robin1984",
+    "title": "Robin’s criterion for the Riemann hypothesis",
+    "rev": "5d462e9160c92b76c0bcf28f85fe7715b7024acc",
+    "lean": "4.33.1"
+  },
+  {
+    "areas": ["zeta", "complex"],
+    "repo": "leanprover-community/riemann-hypothesis",
+    "title": "Riemann hypothesis and Dirichlet GRH · community adaptation of Levent Alpöge’s work",
+    "rev": "5b1449801724868df8f2f0d652a040ebc48421c8",
+    "lean": "4.37.0-rc1",
+    "keywords": "Levent Alpoge RH 黎曼猜想 广义黎曼猜想 莱文特 Claude",
+    "links": [
+      {
+        "title": "RH declaration · community version",
+        "decl": "riemannHypothesis",
+        "source": "src/Main.lean#L9",
+        "keywords": "zeta 黎曼猜想"
+      },
+      {
+        "title": "Dirichlet L-function zeros",
+        "decl": "LFunction_eq_zero_re",
+        "source": "src/Main.lean#L21",
+        "example": {
+          "title": "Specialize a statement about Dirichlet L-function zeros to primitive characters",
+          "zh": "将狄利克雷 L 函数零点的结论用于本原特征",
+          "area": "zeta",
+          "source": "src/Main.lean#L26"
+        },
+        "keywords": "GRH 广义黎曼猜想 L函数"
+      }
+    ]
+  },
+  {
+    "areas": ["zeta", "schemes"],
+    "repo": "math-inc/RiemannHypothesisCurves",
+    "title": "Riemann hypothesis for curves over finite fields",
+    "rev": "c99880dff2a087d59147ab832074379ac28f7e68",
+    "lean": "4.26.0-rc2",
+    "keywords": "曲线 黎曼猜想"
+  },
+  {
+    "areas": ["zeta"],
+    "repo": "MichaelStollBayreuth/EulerProducts",
+    "title": "Euler products",
+    "rev": "47a2bf2836d6b67c10ac3936140d4c69a6767fa8",
+    "lean": "4.29.0"
+  },
+  {
+    "areas": ["zeta", "numerics"],
+    "repo": "smmercuri/zeta",
+    "title": "Zeta zeros up to bounded height",
+    "rev": "af5c233dc3916fb515e39cd8c3902b1c7615c2bf",
+    "lean": "4.35.0",
+    "keywords": "黎曼猜想 Riemann hypothesis"
+  },
+  {
+    "areas": ["zeta", "complex"],
+    "repo": "tamnd/riemann-lean",
+    "title": "RH and Dirichlet GRH · mirror of Levent Alpöge’s November 2026 release",
+    "rev": "54f24d40f22dda515b978dfacfb3164991d30317",
+    "lean": "4.33.1",
+    "root": "lean",
+    "keywords": "黎曼猜想 广义黎曼猜想 Riemann hypothesis 莱文特",
+    "links": [
+      {
+        "title": "RH declaration · release mirror",
+        "decl": "riemannHypothesis",
+        "source": "lean/src/Main.lean#L4",
+        "keywords": "Riemann hypothesis 黎曼猜想"
+      }
+    ],
+    "kind": "mirror"
+  },
+  {
+    "areas": ["zeta"],
+    "repo": "TintifaxTheGreat/zeta-rigidity",
+    "title": "Valuations and zeta rigidity",
+    "rev": "ac9a69170c5c08c662f0d46e5c46ccf3a7d34da1",
+    "lean": "4.34.1"
+  },
+  {
+    "areas": ["flt", "diophantine"],
+    "repo": "anthropics/fermats-last-theorem",
+    "title": "Fermat’s last theorem · research artifact",
+    "rev": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+    "lean": "4.33.1",
+    "keywords": "FLT 费马大定理 Claude",
+    "links": [
+      {
+        "title": "Fermat’s last theorem",
+        "decl": "fermat_last_theorem",
+        "source": "Theorems/Thm_fermat_last_theorem.lean#L128",
+        "keywords": "费马大定理"
+      }
+    ]
+  },
+  {
+    "areas": ["flt", "number-fields", "diophantine"],
+    "repo": "ImperialCollegeLondon/FLT",
+    "title": "Fermat’s last theorem · Imperial College project",
+    "rev": "d8c19373a2800e8c658e5a8aa59d87f565ef30c7",
+    "lean": "4.36.0",
+    "name": "Imperial FLT",
+    "keywords": "Fermat's last theorem 费马大定理 数论",
+    "links": [
+      {
+        "title": "Frey curve at bad primes",
+        "decl": "FreyCurve.j_valuation_of_bad_prime",
+        "source": "FLT/FreyCurve/Basic.lean#L157",
+        "keywords": "elliptic curve j invariant p-adic valuation bad reduction 弗雷曲线 椭圆曲线 赋值 坏约化",
+        "areas": ["flt", "diophantine"]
+      },
+      {
+        "title": "Uniformizer decomposition",
+        "decl": "IsDedekindDomain.HeightOneSpectrum.adicCompletion.eq_pow_uniformizer_mul_unit",
+        "source": "FLT/DedekindDomain/AdicValuation.lean#L498",
+        "example": {
+          "title": "Factor an element into a uniformizer power and a unit",
+          "zh": "把非零元分解为一致化元的幂与单位的乘积",
+          "area": "number-fields",
+          "source": "FLT/DedekindDomain/AdicValuation.lean#L525"
+        },
+        "keywords": "adic completion Dedekind domain unit 离散赋值 局部域 完备化 戴德金整环",
+        "areas": ["flt", "number-fields"]
+      }
+    ]
+  },
+  {
+    "areas": ["flt", "number-fields"],
+    "repo": "leanprover-community/flt-regular",
+    "title": "Fermat’s last theorem for odd regular primes",
+    "rev": "e66a0cf8a2a9712c414788a98d1020fd8fa52d32",
+    "lean": "4.37.0-rc1",
+    "name": "FLT for regular primes",
+    "keywords": "Fermat's last theorem 费马大定理 FLT 正则素数 数论",
+    "links": [
+      {
+        "title": "FLT for odd regular primes",
+        "decl": "flt_regular",
+        "source": "FltRegular/FltRegular.lean#L21",
+        "keywords": "Fermat regular prime Kummer 奇正则素数 正则素数情形"
+      },
+      {
+        "title": "Kummer’s lemma",
+        "decl": "eq_pow_prime_of_unit_of_congruent",
+        "source": "FltRegular/NumberTheory/KummersLemma/KummersLemma.lean#L51",
+        "keywords": "Kummer lemma cyclotomic field units 库默引理 分圆域 单位"
+      }
+    ]
+  },
+  {
+    "areas": ["flt", "diophantine"],
+    "repo": "riccardobrasca/flt3",
+    "title": "Fermat’s last theorem for exponent three",
+    "rev": "e7f8239dc11ee1734bdc597131d76fb780bcf3ba",
+    "lean": "4.9.0-rc3",
+    "keywords": "费马大定理 FLT"
+  },
+  {
+    "areas": ["modular-forms", "partitions"],
+    "repo": "AxiomMath/EulerianModularity",
+    "title": "Eulerian series and modularity",
+    "rev": "76ee2c56f22aac1c6ee40959e8275597e3d27729",
+    "lean": "4.34.0"
+  },
+  {
+    "areas": ["modular-forms", "diophantine"],
+    "repo": "AxiomMath/ramanujan-tau-misses-primes",
+    "title": "Ramanujan tau values assuming abc",
+    "rev": "58669f754852dbd4b7afa061b0272bd93ecf35b4",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["modular-forms"],
+    "repo": "AxiomMath/RamanujanPetersson",
+    "title": "Ramanujan–Petersson conjecture",
+    "rev": "370925d38490a88e5e8c302ea3a9086279eb8f2b",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["modular-forms", "topology"],
+    "repo": "AxiomMath/SupersingularCongruences",
+    "title": "Supersingular congruences and modular forms",
+    "rev": "e2764c15b50f13b6977d681211c17d6b8fc05635",
+    "lean": "4.34.0"
+  },
+  {
+    "areas": ["modular-forms", "polynomial"],
+    "repo": "AxiomMath/TernaryPoly",
+    "title": "Ternary polynomial relations and cusp form periods",
+    "rev": "28679d7cad438a91a732422d4ab1b184ae17e532",
+    "lean": "4.35.0-rc3"
+  },
+  {
+    "areas": ["partitions", "modular-forms"],
+    "repo": "AxiomMath/HigherDyson2",
+    "title": "Elliptic corrections for higher Dyson rank",
+    "rev": "ca49de6f25b4e2658ad155d5cff9acfa27dbaffa",
+    "lean": "4.35.0-rc2"
+  },
+  {
+    "areas": ["partitions", "modular-forms"],
+    "repo": "AxiomMath/HigherDyson3",
+    "title": "Higher Dyson rank and mock modularity",
+    "rev": "1ac34d8d93279abed3204f7a63e87d8236599346",
+    "lean": "4.34.0"
+  },
+  {
+    "areas": ["partitions", "enumeration"],
+    "repo": "AxiomMath/HJO",
+    "title": "Rogers–Ramanujan identities from algebraic curves",
+    "rev": "6a58dfa6ab98bd35d841cb2cf8fd9081f62fad03",
+    "lean": "4.34.0-rc1"
+  },
+  {
+    "areas": ["partitions"],
+    "repo": "AxiomMath/HJOa3Small",
+    "title": "Small cases of HJO at a = 3",
+    "rev": "ca38932c74e34e43610e4ad1e18123babd4eae10",
+    "lean": "4.33.0-rc2"
+  },
+  {
+    "areas": ["partitions", "enumeration"],
+    "repo": "AxiomMath/NewmanParity",
+    "title": "Parity of partition numbers",
+    "rev": "bf2d97629a00fdf68175442a1908b1cbf6ce7f45",
+    "lean": "4.37.0-rc2"
+  },
+  {
+    "areas": ["partitions", "enumeration"],
+    "repo": "AxiomMath/PartitionZheng",
+    "title": "Odd values of the partition function",
+    "rev": "9bfb4326c4ea1e00016a842d7cc145e5c4e0684a",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["partitions", "enumeration"],
+    "repo": "AxiomMath/QSeriesLib",
+    "title": "q-series theory",
+    "rev": "17dee1264538f988d6a2c1aeb028b417601bfe84",
+    "lean": "4.34.0-rc1"
+  },
+  {
+    "areas": ["partitions", "enumeration"],
+    "repo": "AxiomMath/RogersRamanujan",
+    "title": "Rogers–Ramanujan identities and q-series",
+    "rev": "dd2ad2fe532b84a189812a30e3d3aec15a87eb60",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["partitions", "enumeration"],
+    "repo": "AxiomMath/RR_a3",
+    "title": "Rogers–Ramanujan identities",
+    "rev": "a732b1a5e38bba7af39a344ed627f903c79b0ba0",
+    "lean": "4.33.0-rc2"
+  },
+  {
+    "areas": ["number-fields"],
+    "repo": "acmepjz/lean-iwasawa",
+    "title": "Iwasawa theory",
+    "rev": "7fffeb8c80fbe13f989f318c23cbb0dcf2230092",
+    "lean": "4.33.0-rc1"
+  },
+  {
+    "areas": ["number-fields"],
+    "repo": "AxiomMath/GranvilleMoore",
+    "title": "Divisibility of Moore determinants",
+    "rev": "16181f1f6a46d3001c1011c8947df13bcede948c",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["number-fields", "primes"],
+    "repo": "AxiomMath/partial-regularity",
+    "title": "Partially regular primes",
+    "rev": "90e9fef30ec4deaab84034917424b011f4341ec7",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["number-fields"],
+    "repo": "AxiomMath/zeta-h123",
+    "title": "Power sums over finite-field polynomial rings",
+    "rev": "67f0d0bb66c95646c247d6d7118629f500d6c464",
+    "lean": "4.28.0"
+  },
+  {
+    "areas": ["number-fields"],
+    "repo": "kbuzzard/ClassFieldTheory",
+    "title": "Class field theory · Clay summer school",
+    "rev": "f11a56b6c915addc6bab9f831cfca67c286e017e",
+    "lean": "4.36.0-rc2"
+  },
+  {
+    "areas": ["number-fields", "polynomial"],
+    "repo": "leanprover/hex-number-field",
+    "title": "Algebraic numbers and number field arithmetic",
+    "rev": "02723e08f9f2f343f51e27ae2a796304154bf0e9",
+    "lean": "4.35.0"
+  },
+  {
+    "areas": ["number-fields"],
+    "repo": "n-yamaguchi-0729/ClassFieldTheory",
+    "title": "Local and global class field theory",
+    "rev": "fbd320cd8b1b06487c58227e92eb135794267709",
+    "lean": "4.35.0-rc2"
+  },
+  {
+    "areas": ["number-fields", "rings"],
+    "repo": "pitmonticone/QuadraticIntegers",
+    "title": "Quadratic integer rings",
+    "rev": "205ad5a8b24860b1332a603e5028aa9bf8ebb495",
+    "lean": "4.24.0"
+  },
+  {
+    "areas": ["number-fields"],
+    "repo": "riccardobrasca/KummerCriterion",
+    "title": "Kummer’s regularity criterion",
+    "rev": "972cab3c64ec7f9fdc889efb33f792ed12fc13cb",
+    "lean": "4.34.0-rc2"
+  },
+  {
+    "areas": ["number-fields", "topology"],
+    "repo": "smmercuri/adele-ring_locally-compact",
+    "title": "Local compactness of the adele ring",
+    "rev": "e8e34608c139ee95a1e21d9d24f138524196a2e1",
+    "lean": "4.10.0-rc2"
+  },
+  {
+    "areas": ["diophantine", "modular-forms"],
+    "repo": "AxiomMath/AnalyticRankExpDecay",
+    "title": "Analytic ranks of quadratic twists",
+    "rev": "9784152c35f9c219f05f4c332e60add229d07366",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["diophantine"],
+    "repo": "AxiomMath/BSDTamagawa",
+    "title": "Local factors in the Birch–Swinnerton-Dyer conjecture",
+    "rev": "5cdbc198a58eea13830614854ab60b7579f78112",
+    "lean": "4.35.0-rc3"
+  },
+  {
+    "areas": ["diophantine", "schemes"],
+    "repo": "AxiomMath/Mordell",
+    "title": "Mordell conjecture · Faltings’s theorem",
+    "rev": "5678849972bbad0fb58362c61b553f413a33c86a",
+    "lean": "4.36.0",
+    "keywords": "法尔廷斯定理 莫德尔猜想",
+    "links": [
+      {
+        "title": "Finiteness of rational points for genus ≥ 2",
+        "decl": "Faltings.finite_setOf_comp_eq_id_of_two_le_genus",
+        "source": "Mordell/MordellConjecture/Curve.lean#L798",
+        "keywords": "亏格 有理点"
+      }
+    ]
+  },
+  {
+    "areas": ["diophantine"],
+    "repo": "b-mehta/ABC-Exceptions",
+    "title": "Exceptional cases of the abc conjecture",
+    "rev": "d8ace7bbaa232b2b3df40f1cbd8ff4b45eed16d3",
+    "lean": "4.21.0-rc3"
+  },
+  {
+    "areas": ["diophantine"],
+    "repo": "MichaelStollBayreuth/Heights",
+    "title": "Heights",
+    "rev": "0e8e8db4a71b70f6d0404e1dcad326db1404f216",
+    "lean": "4.34.0"
+  },
+  {
+    "areas": ["diophantine"],
+    "repo": "MichaelStollBayreuth/LegendreQF",
+    "title": "Legendre’s theorem on ternary quadratic forms",
+    "rev": "db812acce46c2c3920ca76abe8b202db2f4caed4",
+    "lean": "4.34.0"
+  },
+  {
+    "areas": ["diophantine"],
+    "repo": "MichaelStollBayreuth/Weights",
+    "title": "Minimization of hypersurfaces",
+    "rev": "73b3ecbedc923944b6f87454c40129ee9886a1a8",
+    "lean": "4.34.0"
+  },
+  {
+    "areas": ["arithmetic", "erdos"],
+    "repo": "aimer-qz/erdos-406-lean4-certified",
+    "title": "Erdős 406 · 3-adic density bounds",
+    "rev": "d3231dbb58809b20b56045071205d24eb23cdcd0",
+    "lean": "4.36.0"
+  },
+  {
+    "areas": ["arithmetic"],
+    "repo": "AxiomMath/CollatzPositiveDensity",
+    "title": "Collatz convergence for a positive-density subset",
+    "rev": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
+    "lean": "4.35.0-rc2"
+  },
+  {
+    "areas": ["arithmetic"],
+    "repo": "AxiomMath/dead-ends",
+    "title": "Square-free digit walks",
+    "rev": "80fc9124841a1f37a167d227d00780479d04f701",
+    "lean": "4.26.0"
+  },
+  {
+    "areas": ["arithmetic"],
+    "repo": "CBirkbeck/AINTLIB",
+    "title": "Number theory atlas",
+    "rev": "a302aeacd86053f9d5f991fbbf664e1cc1051d08",
+    "lean": "4.35.0-rc1"
+  },
+  {
+    "areas": ["arithmetic"],
+    "repo": "ChironTheCentaur/rh-lab-erdos50",
+    "title": "Distribution of Euler’s totient ratio",
+    "rev": "3595520b7202a419e43da31c6bf81e1cabfaf4ee",
+    "lean": "4.35.0"
+  },
+  {
+    "areas": ["arithmetic"],
+    "repo": "hdmkindom/mathmatic_in_elementary_number_th",
+    "title": "Elementary number theory",
+    "rev": "6e6f806f88733f3d4949db1a03e79fec0d39e135",
+    "lean": "4.24.0-rc1"
+  },
+  {
+    "areas": ["arithmetic", "erdos"],
+    "repo": "math-inc/Erdos1196",
+    "title": "Erdős 1196 · primitive sets above a threshold",
+    "rev": "02fba13be7487cc51315f68d8fa7ef277633d3c8",
+    "lean": "4.30.0-rc1",
+    "links": [
+      {
+        "title": "Primitive sets above x",
+        "decl": "PrimitiveSetsAboveX.mainTheorem",
+        "source": "PrimitiveSetsAboveX/Main.lean#L53",
+        "keywords": "primitive set 本原集"
+      }
+    ],
+    "keywords": "Gauss 本原集"
+  },
+  {
+    "areas": ["arithmetic", "erdos"],
+    "repo": "plasma-ai/erdos-122",
+    "title": "Erdős 122 · density and expanding intervals",
+    "rev": "547ec707ee8cf5ae2b25e65a25f21d037f961cba",
+    "lean": "4.36.0",
+    "links": [
+      {
+        "title": "Totient function",
+        "decl": "Erdos122.totient_not_clustering",
+        "source": "Solution.lean#L51",
+        "keywords": "Erdos 122 埃尔德什"
+      }
+    ]
+  },
+  {
+    "areas": ["arithmetic", "erdos"],
+    "repo": "plasma-ai/erdos-408",
+    "title": "Erdős 408 · iterated totient heights",
+    "rev": "8ff35f2226e581306b082f30f383afe92e04b4a2",
+    "lean": "4.35.0-rc3",
+    "links": [
+      {
+        "title": "Normal order",
+        "decl": "Erdos408.normal_order_rate",
+        "source": "Solution.lean#L33",
+        "keywords": "Erdos 408 埃尔德什"
+      }
+    ]
+  },
+  {
+    "areas": ["arithmetic", "erdos"],
+    "repo": "plasma-ai/erdos-420",
+    "title": "Erdős 420 · partial results on shifted factorials",
+    "rev": "4d5c933913a044528b77d2b6388c67c46059a1a5",
+    "lean": "4.35.0-rc4",
+    "links": [
+      {
+        "title": "Part III",
+        "decl": "Erdos420.erdos_420.parts.iii",
+        "source": "Solution.lean#L16",
+        "keywords": "Erdos 420 埃尔德什"
+      }
+    ]
+  },
+  {
+    "areas": ["arithmetic", "erdos", "additive"],
+    "repo": "plasma-ai/erdos-535",
+    "title": "Erdős 535 · equal pairwise gcds",
+    "rev": "f71f5b894d008b4ddafe13754b350b7fb3417692",
+    "lean": "4.35.0",
+    "links": [
+      {
+        "title": "GCD bound",
+        "decl": "Erdos535.erdos_535",
+        "source": "Solution.lean#L37",
+        "keywords": "Erdos 535 埃尔德什"
+      }
+    ]
+  },
+  {
+    "areas": ["arithmetic", "erdos"],
+    "repo": "plasma-ai/erdos-940",
+    "title": "Erdős 940 · partial results on powerful numbers",
+    "rev": "6d128b549419a310068082badb5079e85a8ec8c7",
+    "lean": "4.35.0-rc4",
+    "links": [
+      {
+        "title": "Cubic case",
+        "decl": "Erdos940.cubic_complement_density",
+        "source": "Solution.lean#L16",
+        "keywords": "Erdos 940 埃尔德什"
+      }
+    ]
+  },
+  {
+    "areas": ["irrationality"],
+    "repo": "ahhwuhu/zeta_3_irrational",
+    "title": "Irrationality of ζ(3)",
+    "rev": "e8785315a01c8fbcddaa0fc03b3c8b29a61bc1f1",
+    "lean": "4.18.0",
+    "keywords": "Apery Apéry 常数 zeta 3"
+  },
+  {
+    "areas": ["irrationality"],
+    "repo": "AxiomMath/Zeta5Irrational",
+    "title": "Irrationality of ζ(5)",
+    "rev": "ac05f15d9eb58a190361f7461e794f539db041ff",
+    "lean": "4.35.0-rc2",
+    "keywords": "zeta 5 无理性"
+  },
+  {
+    "areas": ["irrationality"],
+    "repo": "mo271/Zeta5",
+    "title": "Irrationality of ζ(5) · project",
+    "rev": "7fe736760f4b96bfdb4334b68e3b3124ecbe10b0",
+    "lean": "4.34.0-rc1",
+    "keywords": "zeta 5"
+  },
+  {
+    "areas": ["irrationality", "complex"],
+    "repo": "samuelborza/IsTranscendentalPi",
+    "title": "Transcendence of π",
+    "rev": "40049d2c1f66846a19e7300ab7c7746c369dea12",
+    "lean": "4.30.0-rc2"
+  },
+  {
+    "areas": ["exponential-sums", "primes"],
+    "repo": "teorth/expdb",
+    "title": "Exponent pairs",
+    "rev": "b6152785cc500eb1cb893d6799883d1f5aaff41b",
+    "lean": "4.32.0"
+  }
+]
