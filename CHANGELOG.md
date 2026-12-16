@@ -2,7 +2,8 @@
 
 ## 2026-12-16
 
-- [英文首页](README.md)和[中文首页](README_zh.md)分别列出项目数与仓库数，提供本次新增的 36 个仓库的源码快照入口，可按学科展开查看研究项目。
+- 补入[圈双覆盖](docs/combinatorics.md#graph)、[Walsh 随机积分](docs/probability.md#processes)和 [TorchLean](docs/learning.md#networks)，新增 5 个声明链接和 3 个[调用示例](docs/examples.md)。
+- [英文首页](README.md)和[中文首页](README_zh.md)分别列出项目数与仓库数，可按学科展开查看新增项目的源码快照。
 - 新增 36 个仓库：Batteries、Aesop、Duper、Lean-auto、LeanHammer、Lean-SMT 等核心库与自动化工具，PutnamBench、miniF2F、ProofNet、CombiBench 和 LeanEuclid 原始仓库等基准，以及四色定理、Calabi 猜想、Hopf 问题、Mandelbrot 集连通性、统计学习理论、ZF 一致性等 25 个研究项目。
 - 中英文首页新增目录统计，列出仓库、研究方向、声明链接、调用示例和 Lean MCP 服务的数量。
 - 新增 GitHub Actions，在 PR 和推送到 `main` 时检查目录与生成页面。可在 Actions 中手动运行 `Link check` 检查 Markdown 链接。

@@ -7,7 +7,7 @@ Select a Lean name to read its statement. **See use** opens a proof that calls i
 
 点声明名看需要满足的假设，点**看用法**看其他证明怎样传参或改写目标。
 
-[Number theory / 数论](#number-theory) · [Algebra and algebraic geometry / 代数与代数几何](#algebra) · [Analysis and PDEs / 分析与偏微分方程](#analysis) · [Combinatorics and graphs / 组合与图论](#combinatorics) · [Geometry and topology / 几何与拓扑](#geometry) · [Probability and statistics / 概率与统计](#probability)
+[Number theory / 数论](#number-theory) · [Algebra and algebraic geometry / 代数与代数几何](#algebra) · [Analysis and PDEs / 分析与偏微分方程](#analysis) · [Combinatorics and graphs / 组合与图论](#combinatorics) · [Geometry and topology / 几何与拓扑](#geometry) · [Probability and statistics / 概率与统计](#probability) · [Machine learning / 机器学习](#learning)
 
 <a name="number-theory"></a>
 
@@ -52,6 +52,8 @@ Select a Lean name to read its statement. **See use** opens a proof that calls i
 
 ## Combinatorics and graphs · 组合与图论
 
+- **Obtain a nowhere-zero flow on a cubic expansion to build a cycle double cover** · 在三正则扩张图上取处处非零流，构造圈双覆盖
+  - [`CDCLean.FiniteGraph.jaegerKilpatrickEightFlow`](https://github.com/openai/cdc-lean/blob/577e9d9ea326d520f80672ee69b830bf1d513df5/CDCLean/JaegerKilpatrick.lean#L1205) · [See use / 看用法](https://github.com/openai/cdc-lean/blob/577e9d9ea326d520f80672ee69b830bf1d513df5/CDCLean/Main.lean#L66) · [cdc-lean](https://github.com/openai/cdc-lean/tree/577e9d9ea326d520f80672ee69b830bf1d513df5) · [Lean 4.31.0](https://github.com/openai/cdc-lean/blob/577e9d9ea326d520f80672ee69b830bf1d513df5/lean-toolchain)
 - **Remove empty bags from a tree decomposition** · 从树分解中去除空袋
   - [`OAI.BoundedTreewidthL1.nonempty_tree_decomposition`](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/Combinatorics/TreewidthL1/Main.lean#L11) · [See use / 看用法](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/Combinatorics/TreewidthL1/Main.lean#L153) · [math](https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI) · [Lean 4.34.1](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/lean-toolchain)
 - **Simplify an alternating binomial sum in a spectral calculation** · 在谱计算中化简交错二项式和
@@ -82,5 +84,14 @@ Select a Lean name to read its statement. **See use** opens a proof that calls i
   - [`HighDimProb.hoeffding_sum_bounded`](https://github.com/dududuguo/HighDimProb/blob/c0cb8d9e0ff2c3408c92681eb8bf0232e4673bae/HighDimProb/Concentration/Hoeffding.lean#L654) · [See use / 看用法](https://github.com/dududuguo/HighDimProb/blob/c0cb8d9e0ff2c3408c92681eb8bf0232e4673bae/HighDimProbJudge/Concentration/HoeffdingUse.lean#L24) · [HighDimProb](https://github.com/dududuguo/HighDimProb/tree/c0cb8d9e0ff2c3408c92681eb8bf0232e4673bae) · [Lean 4.29.1](https://github.com/dududuguo/HighDimProb/blob/c0cb8d9e0ff2c3408c92681eb8bf0232e4673bae/lean-toolchain)
 - **Preserve independence when centering random variables** · 随机变量中心化后保持独立性
   - [`HighDimProb.iIndepFun_centered_of_iIndepFun`](https://github.com/dududuguo/HighDimProb/blob/c0cb8d9e0ff2c3408c92681eb8bf0232e4673bae/HighDimProb/Concentration/Hoeffding.lean#L41) · [See use / 看用法](https://github.com/dududuguo/HighDimProb/blob/c0cb8d9e0ff2c3408c92681eb8bf0232e4673bae/HighDimProb/Concentration/Hoeffding.lean#L696) · [HighDimProb](https://github.com/dududuguo/HighDimProb/tree/c0cb8d9e0ff2c3408c92681eb8bf0232e4673bae) · [Lean 4.29.1](https://github.com/dududuguo/HighDimProb/blob/c0cb8d9e0ff2c3408c92681eb8bf0232e4673bae/lean-toolchain)
+- **Prove mean zero for the totalized Walsh integral on its integration domain** · 在可积条件下，用 L² 情形证明 Walsh 积分的期望为零
+  - [`WalshIntegral.Integral.integral_walshL2`](https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/WalshIntegral/Integral.lean#L804) · [See use / 看用法](https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/WalshIntegral/Integral.lean#L823) · [walsh-integral-lean](https://github.com/chenle02/walsh-integral-lean/tree/f157a015736c858563144d58cfa4b05abd347d98) · [Lean 4.35.0](https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/lean-toolchain)
 - **Turn almost-sure bounds and zero mean into a sub-Gaussian MGF bound** · 由几乎处处有界和零均值推出次高斯矩母函数界
   - [`HighDimProb.centeredSubGaussianMGF_of_ae_mem_Icc_of_centered`](https://github.com/dududuguo/HighDimProb/blob/c0cb8d9e0ff2c3408c92681eb8bf0232e4673bae/HighDimProb/Concentration/Hoeffding.lean#L316) · [See use / 看用法](https://github.com/dududuguo/HighDimProb/blob/c0cb8d9e0ff2c3408c92681eb8bf0232e4673bae/HighDimProb/Concentration/Hoeffding.lean#L380) · [HighDimProb](https://github.com/dududuguo/HighDimProb/tree/c0cb8d9e0ff2c3408c92681eb8bf0232e4673bae) · [Lean 4.29.1](https://github.com/dududuguo/HighDimProb/blob/c0cb8d9e0ff2c3408c92681eb8bf0232e4673bae/lean-toolchain)
+
+<a name="learning"></a>
+
+## Machine learning · 机器学习
+
+- **Rewrite the dot product in the proof of the mean squared error formula** · 用向量内积改写张量点积，推导均方误差公式
+  - [`TorchLean.Tensor.dot_eq_inner_toVec`](https://github.com/lean-dojo/TorchLean/blob/4f43acc1bd285397f721579fff52185afc554df2/TorchLean/NN/Vec.lean#L105) · [See use / 看用法](https://github.com/lean-dojo/TorchLean/blob/4f43acc1bd285397f721579fff52185afc554df2/TorchLean/NN/Tape/RealNode/MSE.lean#L40) · [TorchLean](https://github.com/lean-dojo/TorchLean/tree/4f43acc1bd285397f721579fff52185afc554df2) · [Lean 4.36.0](https://github.com/lean-dojo/TorchLean/blob/4f43acc1bd285397f721579fff52185afc554df2/lean-toolchain)

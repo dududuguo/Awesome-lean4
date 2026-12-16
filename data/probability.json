@@ -144,6 +144,28 @@
     "lean": "4.37.0-rc1"
   },
   {
+    "areas": ["processes"],
+    "repo": "chenle02/walsh-integral-lean",
+    "title": "Walsh stochastic integration against space-time white noise",
+    "rev": "f157a015736c858563144d58cfa4b05abd347d98",
+    "lean": "4.35.0",
+    "keywords": "Walsh integral predictable processes 时空白噪声 随机积分 可预测过程",
+    "links": [
+      {
+        "title": "Mean zero of the Walsh integral for predictable L² integrands",
+        "decl": "WalshIntegral.Integral.integral_walshL2",
+        "source": "WalshIntegral/Integral.lean#L804",
+        "keywords": "期望为零 零均值",
+        "example": {
+          "title": "Prove mean zero for the totalized Walsh integral on its integration domain",
+          "zh": "在可积条件下，用 L² 情形证明 Walsh 积分的期望为零",
+          "area": "processes",
+          "source": "WalshIntegral/Integral.lean#L823"
+        }
+      }
+    ]
+  },
+  {
     "areas": ["markov"],
     "repo": "AxiomMath/CycleCutoff",
     "title": "Adjacent transposition shuffle on a cycle",

@@ -4861,6 +4861,50 @@
     "links": []
   },
   {
+    "project": "cdc-lean",
+    "title": "Cycle double covers of finite loopless bridgeless multigraphs",
+    "topic": "Combinatorics and graphs",
+    "areas": [
+      "graph"
+    ],
+    "category": "combinatorics",
+    "owner": "openai",
+    "repo": "https://github.com/openai/cdc-lean",
+    "root": "",
+    "rev": "577e9d9ea326d520f80672ee69b830bf1d513df5",
+    "kind": "project",
+    "lean": "4.31.0",
+    "url": "https://github.com/openai/cdc-lean/tree/577e9d9ea326d520f80672ee69b830bf1d513df5",
+    "toolchain": "https://github.com/openai/cdc-lean/blob/577e9d9ea326d520f80672ee69b830bf1d513df5/lean-toolchain",
+    "keywords": "CDC graph theory 无桥图 多重图 圈双覆盖",
+    "links": [
+      {
+        "title": "Cycle double cover of a bridgeless graph",
+        "decl": "CDCLean.cycleDoubleCover_of_bridgeless",
+        "areas": [
+          "graph"
+        ],
+        "keywords": "圈双覆盖",
+        "url": "https://github.com/openai/cdc-lean/blob/577e9d9ea326d520f80672ee69b830bf1d513df5/CDCLean/Main.lean#L58"
+      },
+      {
+        "title": "Jaeger–Kilpatrick eight-flow theorem",
+        "decl": "CDCLean.FiniteGraph.jaegerKilpatrickEightFlow",
+        "areas": [
+          "graph"
+        ],
+        "keywords": "nowhere-zero flow 非零流 八流定理",
+        "url": "https://github.com/openai/cdc-lean/blob/577e9d9ea326d520f80672ee69b830bf1d513df5/CDCLean/JaegerKilpatrick.lean#L1205",
+        "example": {
+          "title": "Obtain a nowhere-zero flow on a cubic expansion to build a cycle double cover",
+          "zh": "在三正则扩张图上取处处非零流，构造圈双覆盖",
+          "area": "graph",
+          "url": "https://github.com/openai/cdc-lean/blob/577e9d9ea326d520f80672ee69b830bf1d513df5/CDCLean/Main.lean#L66"
+        }
+      }
+    ]
+  },
+  {
     "project": "ChromaticPolynomial",
     "title": "Chromatic polynomial",
     "topic": "Combinatorics and graphs",
@@ -6865,6 +6909,41 @@
     "links": []
   },
   {
+    "project": "walsh-integral-lean",
+    "title": "Walsh stochastic integration against space-time white noise",
+    "topic": "Probability and statistics",
+    "areas": [
+      "processes"
+    ],
+    "category": "probability",
+    "owner": "chenle02",
+    "repo": "https://github.com/chenle02/walsh-integral-lean",
+    "root": "",
+    "rev": "f157a015736c858563144d58cfa4b05abd347d98",
+    "kind": "project",
+    "lean": "4.35.0",
+    "url": "https://github.com/chenle02/walsh-integral-lean/tree/f157a015736c858563144d58cfa4b05abd347d98",
+    "toolchain": "https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/lean-toolchain",
+    "keywords": "Walsh integral predictable processes 时空白噪声 随机积分 可预测过程",
+    "links": [
+      {
+        "title": "Mean zero of the Walsh integral for predictable L² integrands",
+        "decl": "WalshIntegral.Integral.integral_walshL2",
+        "areas": [
+          "processes"
+        ],
+        "keywords": "期望为零 零均值",
+        "url": "https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/WalshIntegral/Integral.lean#L804",
+        "example": {
+          "title": "Prove mean zero for the totalized Walsh integral on its integration domain",
+          "zh": "在可积条件下，用 L² 情形证明 Walsh 积分的期望为零",
+          "area": "processes",
+          "url": "https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/WalshIntegral/Integral.lean#L823"
+        }
+      }
+    ]
+  },
+  {
     "project": "CycleCutoff",
     "title": "Adjacent transposition shuffle on a cycle",
     "topic": "Probability and statistics",
@@ -7356,6 +7435,50 @@
     "toolchain": "https://github.com/shosonoda/lean-ridgelet/blob/e9af79a1042c19891a9991addb92b75947886343/lean-toolchain",
     "keywords": "",
     "links": []
+  },
+  {
+    "project": "TorchLean",
+    "title": "TorchLean · tensor operations and neural network verification",
+    "topic": "Machine learning",
+    "areas": [
+      "networks"
+    ],
+    "category": "learning",
+    "owner": "lean-dojo",
+    "repo": "https://github.com/lean-dojo/TorchLean",
+    "root": "",
+    "rev": "4f43acc1bd285397f721579fff52185afc554df2",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/lean-dojo/TorchLean/tree/4f43acc1bd285397f721579fff52185afc554df2",
+    "toolchain": "https://github.com/lean-dojo/TorchLean/blob/4f43acc1bd285397f721579fff52185afc554df2/lean-toolchain",
+    "keywords": "autodiff tensor 神经网络验证 张量 自动微分",
+    "links": [
+      {
+        "title": "Mean squared error as normalized squared Euclidean distance",
+        "decl": "TorchLean.Tensor.mseLoss_eq_norm_sq_div",
+        "areas": [
+          "networks"
+        ],
+        "keywords": "MSE 均方误差 损失函数",
+        "url": "https://github.com/lean-dojo/TorchLean/blob/4f43acc1bd285397f721579fff52185afc554df2/TorchLean/NN/Tape/RealNode/MSE.lean#L33"
+      },
+      {
+        "title": "Tensor dot product as a Euclidean inner product",
+        "decl": "TorchLean.Tensor.dot_eq_inner_toVec",
+        "areas": [
+          "networks"
+        ],
+        "keywords": "张量点积 向量化 内积",
+        "url": "https://github.com/lean-dojo/TorchLean/blob/4f43acc1bd285397f721579fff52185afc554df2/TorchLean/NN/Vec.lean#L105",
+        "example": {
+          "title": "Rewrite the dot product in the proof of the mean squared error formula",
+          "zh": "用向量内积改写张量点积，推导均方误差公式",
+          "area": "networks",
+          "url": "https://github.com/lean-dojo/TorchLean/blob/4f43acc1bd285397f721579fff52185afc554df2/TorchLean/NN/Tape/RealNode/MSE.lean#L40"
+        }
+      }
+    ]
   },
   {
     "project": "MDPLib",
