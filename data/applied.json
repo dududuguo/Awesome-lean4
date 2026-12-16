@@ -137,6 +137,14 @@
     "lean": "4.30.0-rc2"
   },
   {
+    "areas": ["economics"],
+    "repo": "LeanEconomics/LeanEconomics",
+    "title": "Economic theory · Bewley–Huggett–Aiyagari equilibria",
+    "rev": "d349b23e5a3aa7c1c5b578d9f9e02c420aa05523",
+    "lean": "4.34.0",
+    "keywords": "economics stationary equilibrium 经济学 均衡"
+  },
+  {
     "areas": ["game-theory", "economics"],
     "repo": "AxiomMath/AgreeToDisagree",
     "title": "Aumann’s agreement theorem",

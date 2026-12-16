@@ -73,6 +73,22 @@
     "lean": "4.35.0-rc3"
   },
   {
+    "areas": ["quantum-information", "information"],
+    "repo": "QuAIR/Lean-QIT",
+    "title": "Quantum information theory · channels, coding and higher-order maps",
+    "rev": "8a931d4bda61ba503cfc0728704cfef5dedf2cff",
+    "lean": "4.34.0",
+    "keywords": "quantum channels capacity superchannels 量子信息 量子信道"
+  },
+  {
+    "areas": ["quantum-information", "linear"],
+    "repo": "marozols/SIC-existence",
+    "title": "SIC-POVMs exist in every positive finite dimension",
+    "rev": "91e3a438beb8dd4f580fd56195479981f0db49bd",
+    "lean": "4.34.1",
+    "keywords": "SIC POVM Zauner equiangular lines 对称信息完备测量"
+  },
+  {
     "areas": ["quantum-computing", "semantics"],
     "repo": "alexjgreig/QHL-Lean",
     "title": "Quantum Hoare logic",

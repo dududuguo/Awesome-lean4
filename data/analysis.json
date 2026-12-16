@@ -93,6 +93,14 @@
     "lean": "4.26.0"
   },
   {
+    "areas": ["complex"],
+    "repo": "girving/ray",
+    "title": "The Mandelbrot set is connected",
+    "rev": "75d38a904591d9ae222c5ee99952815ef07b60d9",
+    "lean": "4.35.0",
+    "keywords": "Mandelbrot Böttcher complex dynamics 曼德博集合 复动力系统"
+  },
+  {
     "areas": ["fourier", "pde"],
     "repo": "chenle02/neumann-cosine-lean",
     "title": "Neumann cosine series and Laplacian",
@@ -282,6 +290,14 @@
     "lean": "4.30.0"
   },
   {
+    "areas": ["pde", "processes"],
+    "repo": "scottnarmstrong/CoarseGraining",
+    "title": "Coarse-graining and stochastic homogenization of elliptic equations",
+    "rev": "310d1a6bab3ba2d398cdaffec32f3c9d4b5a24be",
+    "lean": "4.35.0-rc2",
+    "keywords": "homogenization elliptic Armstrong Kuusi 随机均匀化 椭圆方程"
+  },
+  {
     "areas": ["fluids", "pde"],
     "repo": "openai/NavierStokesAndEuler",
     "title": "Forced Navier–Stokes and Euler equations",
@@ -323,5 +339,13 @@
     "rev": "e704400f2fb2f26b2ee7f4372c3e1ecbbc82f3dc",
     "lean": "4.31.0-rc2",
     "keywords": "流体 纳维 斯托克斯"
+  },
+  {
+    "areas": ["fluids"],
+    "repo": "lukasliehr/Grad-Conjecture",
+    "title": "Counterexamples to Grad’s conjecture",
+    "rev": "1b2d0c1e8e06fbabd1c388f2c87238215c8bb0f7",
+    "lean": "4.33.1",
+    "keywords": "magnetohydrostatic MHD Grad 磁流体静力学"
   }
 ]

@@ -7,18 +7,24 @@
 
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/collections.json](../data/collections.json)
 
-- [General libraries · 综合数学库](#libraries) (4)
-- [Research papers and collections · 论文与研究成果集](#papers) (6)
-- [Erdős problems · 埃尔德什问题](#erdos) (20)
-- [IMO and Putnam · 数学竞赛与奥赛](#competitions) (8)
-- [Conjectures and benchmarks · 猜想与基准题集](#benchmarks) (4)
+- [General libraries · 综合数学库](#libraries) (10)
+- [Research papers and collections · 论文与研究成果集](#papers) (7)
+- [Erdős problems · 埃尔德什问题](#erdos) (21)
+- [IMO and Putnam · 数学竞赛与奥赛](#competitions) (11)
+- [Conjectures and benchmarks · 猜想与基准题集](#benchmarks) (9)
 
 <a name="libraries"></a>
 
 ## General libraries · 综合数学库
 
+- [Aesop · white-box proof search automation](https://github.com/leanprover-community/aesop/tree/ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2) · `leanprover-community/aesop` · [Lean 4.37.0](https://github.com/leanprover-community/aesop/blob/ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2/lean-toolchain)
+- [Batteries · extended standard library for Lean](https://github.com/leanprover-community/batteries/tree/18769424d1fbdc9c879be31a1c59d2f3aa5622b1) · `leanprover-community/batteries` · [Lean 4.37.0](https://github.com/leanprover-community/batteries/blob/18769424d1fbdc9c879be31a1c59d2f3aa5622b1/lean-toolchain)
+- [Duper · superposition prover tactic](https://github.com/leanprover-community/duper/tree/0958200fe25740c5a171bb2bf67559d631165d59) · `leanprover-community/duper` · [Lean 4.36.0](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/lean-toolchain)
 - [Lean Frontier · machine-generated mathematics](https://github.com/carlok/LeanFrontier/tree/27c683977de6e4243783f8d52923d62315d4a7ed) · `carlok/LeanFrontier` · [Lean 4.36.0](https://github.com/carlok/LeanFrontier/blob/27c683977de6e4243783f8d52923d62315d4a7ed/lean-toolchain)
 - [Lean Pool · projects beyond Mathlib](https://github.com/LeanPool/lean-pool/tree/0b71bbebe2f63525ffc62a1767bc250ce9b9d591) · `LeanPool/lean-pool` · [Lean 4.36.0](https://github.com/LeanPool/lean-pool/blob/0b71bbebe2f63525ffc62a1767bc250ce9b9d591/lean-toolchain)
+- [Lean-auto · interface to external automated provers](https://github.com/leanprover-community/lean-auto/tree/1b07c5c089785e5811165f2c67d11ec3ffb3e58c) · `leanprover-community/lean-auto` · [Lean 4.36.0](https://github.com/leanprover-community/lean-auto/blob/1b07c5c089785e5811165f2c67d11ec3ffb3e58c/lean-toolchain)
+- [Lean-SMT · tactics for SMT solvers](https://github.com/ufmg-smite/lean-smt/tree/0377cb93f787805f8b39f1713e35bca1e6e25c24) · `ufmg-smite/lean-smt` · [Lean 4.36.0](https://github.com/ufmg-smite/lean-smt/blob/0377cb93f787805f8b39f1713e35bca1e6e25c24/lean-toolchain)
+- [LeanHammer · premise selection with automated provers](https://github.com/JOSHCLUNE/LeanHammer/tree/93ab54b694b29352ac4a5862cd218a314c4501bd) · `JOSHCLUNE/LeanHammer` · [Lean 4.36.0](https://github.com/JOSHCLUNE/LeanHammer/blob/93ab54b694b29352ac4a5862cd218a314c4501bd/lean-toolchain)
 - [Mathlib · community mathematics library](https://github.com/leanprover-community/mathlib4/tree/2ed5baebfc9de2acc4ce70a4ec174b5f15dda31f) · `leanprover-community/mathlib4` · [Lean 4.37.0-rc2](https://github.com/leanprover-community/mathlib4/blob/2ed5baebfc9de2acc4ce70a4ec174b5f15dda31f/lean-toolchain)
 - [Tau Ceti · Mathlib extensions](https://github.com/TauCetiProject/TauCeti/tree/fe8ca5bb841a6c8c447853f23f8e96cff7edc983) · `TauCetiProject/TauCeti` · [Lean 4.36.0-rc1](https://github.com/TauCetiProject/TauCeti/blob/fe8ca5bb841a6c8c447853f23f8e96cff7edc983/lean-toolchain)
 
@@ -33,6 +39,7 @@
 - [Formal Papers · PaperLib shared library, some results use additional axioms](https://github.com/google-deepmind/formal-papers/tree/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib) · `google-deepmind/formal-papers` · [Lean 4.36.0](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/lean-toolchain)
 - [OpenAI mathematics · selected papers in Lean](https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI) · `openai/math` · [Lean 4.34.1](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/lean-toolchain)
   - [Symmetric Mahler inequality](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/Analysis/Mahler/MainTheorem.lean#L12) · [Bounded treewidth and L¹ embeddings](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/Combinatorics/TreewidthL1/Main.lean#L135) · [Removing empty bags in tree decompositions](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/Combinatorics/TreewidthL1/Main.lean#L11) ([Use / 用法](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/Combinatorics/TreewidthL1/Main.lean#L153)) · [Beal’s conjecture from four exponent families](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Signatures.lean#L56) ([Use / 用法](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Main.lean#L40)) · [Beal’s conjecture via a common prime divisor](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Main.lean#L31) ([Use / 用法](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/GCD.lean#L40)) · [Beal’s conjecture in gcd form](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/GCD.lean#L38) ([Use / 用法](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/FermatLastTheorem.lean#L36)) · [Fermat’s last theorem from Beal’s conjecture](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/FermatLastTheorem.lean#L32)
+- [OpenAI ten advances · sphere packing, codes and non-sofic groups](https://github.com/openai/ten-proofs/tree/94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6) · `openai/ten-proofs` · [Lean 4.32.0](https://github.com/openai/ten-proofs/blob/94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6/lean-toolchain)
 - [Proofs from THE BOOK](https://github.com/mo271/FormalBook/tree/7df264a4d5e57f9036acdf85f7a2702b3ad82a06) · `mo271/FormalBook` · [Lean 4.35.0-rc3](https://github.com/mo271/FormalBook/blob/7df264a4d5e57f9036acdf85f7a2702b3ad82a06/lean-toolchain)
 - [Minimum degree Erdős–Ko–Rado theorem · arXiv 2407.14091](https://github.com/google-deepmind/formal-papers-2024/tree/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2407.14091) · `google-deepmind/formal-papers-2024` · [Lean 4.36.0](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2407.14091/lean-toolchain)
   - [Minimum degree of intersecting families](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2407.14091/Papers/arxiv_2407_14091/MainTheorem.lean#L782) ([Use / 用法](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2407.14091/Papers/arxiv_2407_14091/MainTheorem.lean#L836)) · [Alternating binomial identity](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2407.14091/Papers/arxiv_2407_14091/SpectralInequalities.lean#L381) ([Use / 用法](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2407.14091/Papers/arxiv_2407_14091/SpectralInequalities.lean#L477))
@@ -43,6 +50,7 @@
 
 ## Erdős problems · 埃尔德什问题
 
+- [Erdős planar unit distances · fixed power gain conditional on two hypotheses](https://github.com/logical-intelligence/erdos-unit-distance/tree/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e) · `logical-intelligence/erdos-unit-distance` · [Lean 4.29.1](https://github.com/logical-intelligence/erdos-unit-distance/blob/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e/lean-toolchain)
 - [Erdős problem collection](https://github.com/AxiomMath/erdos-public/tree/3ccf48c78b9df4aa26e1b2f90058bdd3f61da1ab) · `AxiomMath/erdos-public` · [Lean 4.27.0](https://github.com/AxiomMath/erdos-public/blob/3ccf48c78b9df4aa26e1b2f90058bdd3f61da1ab/lean-toolchain)
   - [Erdős 209 · counterexample](https://github.com/AxiomMath/erdos-public/blob/3ccf48c78b9df4aa26e1b2f90058bdd3f61da1ab/Erdos/Erdos209/solution.lean#L1191)
 - [Erdős unit distances · Alpöge’s work on the uniform-constant conjecture](https://github.com/kim-em/erdos-unit-distance/tree/d748fd08b40a72f61e982325f2f0599228ca08b3) · `kim-em/erdos-unit-distance` · [Lean 4.32.2](https://github.com/kim-em/erdos-unit-distance/blob/d748fd08b40a72f61e982325f2f0599228ca08b3/lean-toolchain)
@@ -93,7 +101,10 @@
 - [Putnam 2025](https://github.com/AxiomMath/Putnam2025/tree/2653cded72f5112acdc935b4f674711a780af95d) · `AxiomMath/Putnam2025` · [Lean 4.21.0](https://github.com/AxiomMath/Putnam2025/blob/2653cded72f5112acdc935b4f674711a780af95d/lean-toolchain)
 - [Putnam 2025 solutions](https://github.com/project-numina/Numina-Putnam2025/tree/60d33c8ba19af905bd731e938ebde1c5b8c76519) · `project-numina/Numina-Putnam2025` · [Lean 4.26.0](https://github.com/project-numina/Numina-Putnam2025/blob/60d33c8ba19af905bd731e938ebde1c5b8c76519/lean-toolchain)
 - [AlphaProof Nexus · research and competition outputs](https://github.com/google-deepmind/alphaproof-nexus-results/tree/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs) · `google-deepmind/alphaproof-nexus-results` · [Lean 4.27.0](https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/lean-toolchain)
+- [CombiBench · combinatorics problems](https://github.com/MoonshotAI/CombiBench/tree/c67e4213597b1477351d9ef5ca37fb622084cc78/lean) · `MoonshotAI/CombiBench` · [Lean 4.24.0](https://github.com/MoonshotAI/CombiBench/blob/c67e4213597b1477351d9ef5ca37fb622084cc78/lean/lean-toolchain)
 - [FormalQualBench · qualifying exam problems](https://github.com/math-inc/FormalQualBench/tree/efaa113c6a00a79e92842ce541b407d7695d7699) · `math-inc/FormalQualBench` · [Lean 4.28.0](https://github.com/math-inc/FormalQualBench/blob/efaa113c6a00a79e92842ce541b407d7695d7699/lean-toolchain)
+- [miniF2F · olympiad-level problems in Lean 4](https://github.com/yangky11/miniF2F-lean4/tree/5746b7d6c47855ce1294bed87329618ff7f1bc31) · `yangky11/miniF2F-lean4` · [Lean 4.24.0](https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/lean-toolchain)
+- [PutnamBench · Putnam competition problems](https://github.com/trishullab/PutnamBench/tree/5fb50bbcdc24954889e571005dee91c199384360/lean4) · `trishullab/PutnamBench` · [Lean 4.33.1](https://github.com/trishullab/PutnamBench/blob/5fb50bbcdc24954889e571005dee91c199384360/lean4/lean-toolchain)
 
 [↑ Top](#overview)
 
@@ -101,9 +112,14 @@
 
 ## Conjectures and benchmarks · 猜想与基准题集
 
+- [CombiBench · combinatorics problems](https://github.com/MoonshotAI/CombiBench/tree/c67e4213597b1477351d9ef5ca37fb622084cc78/lean) · `MoonshotAI/CombiBench` · [Lean 4.24.0](https://github.com/MoonshotAI/CombiBench/blob/c67e4213597b1477351d9ef5ca37fb622084cc78/lean/lean-toolchain)
 - [Formal Conjectures · statement collection, not a proof index](https://github.com/google-deepmind/formal-conjectures/tree/91804c04e56b45f7b1a8c398737b9df77a3118d8) · `google-deepmind/formal-conjectures` · [Lean 4.34.1](https://github.com/google-deepmind/formal-conjectures/blob/91804c04e56b45f7b1a8c398737b9df77a3118d8/lean-toolchain)
 - [FormalQualBench · qualifying exam problems](https://github.com/math-inc/FormalQualBench/tree/efaa113c6a00a79e92842ce541b407d7695d7699) · `math-inc/FormalQualBench` · [Lean 4.28.0](https://github.com/math-inc/FormalQualBench/blob/efaa113c6a00a79e92842ce541b407d7695d7699/lean-toolchain)
 - [Lean Triathlon · benchmarks](https://github.com/project-numina/LeanTriathlon/tree/2aede4209c203ae9901eff870744e4b77dc6173f) · `project-numina/LeanTriathlon` · [Lean 4.30.0-rc2](https://github.com/project-numina/LeanTriathlon/blob/2aede4209c203ae9901eff870744e4b77dc6173f/lean-toolchain)
+- [miniF2F · olympiad-level problems in Lean 4](https://github.com/yangky11/miniF2F-lean4/tree/5746b7d6c47855ce1294bed87329618ff7f1bc31) · `yangky11/miniF2F-lean4` · [Lean 4.24.0](https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/lean-toolchain)
+- [ProofNet · undergraduate textbook theorems](https://github.com/rahul3613/ProofNet-lean4/tree/6deae98b38954dadf732746d023e8be65c56f246) · `rahul3613/ProofNet-lean4` · [Lean 4.20.0](https://github.com/rahul3613/ProofNet-lean4/blob/6deae98b38954dadf732746d023e8be65c56f246/lean-toolchain)
+- [PutnamBench · Putnam competition problems](https://github.com/trishullab/PutnamBench/tree/5fb50bbcdc24954889e571005dee91c199384360/lean4) · `trishullab/PutnamBench` · [Lean 4.33.1](https://github.com/trishullab/PutnamBench/blob/5fb50bbcdc24954889e571005dee91c199384360/lean4/lean-toolchain)
 - [Euclidean geometry benchmark · Numina copy](https://github.com/project-numina/LeanEuclid/tree/95fb0053b671806d236c783aa1da7432eeacf1b2) · `project-numina/LeanEuclid` · [Lean 4.8.0-rc2](https://github.com/project-numina/LeanEuclid/blob/95fb0053b671806d236c783aa1da7432eeacf1b2/lean-toolchain)
+- [Euclidean geometry benchmark · original repository](https://github.com/loganrjmurphy/LeanEuclid/tree/33a72c0fa83914202532998a2e7b8771295c3cc7) · `loganrjmurphy/LeanEuclid` · [Lean 4.19.0](https://github.com/loganrjmurphy/LeanEuclid/blob/33a72c0fa83914202532998a2e7b8771295c3cc7/lean-toolchain)
 
 [↑ Top](#overview)

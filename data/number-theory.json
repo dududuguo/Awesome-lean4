@@ -125,6 +125,22 @@
     "keywords": "陈氏定理 哥德巴赫猜想"
   },
   {
+    "areas": ["primes"],
+    "repo": "openai/PrimeGaps186",
+    "title": "Prime gaps at most 186 · conditional on three input axioms",
+    "rev": "61340d0b74163003b32756bb16e91d9209a5e330",
+    "lean": "4.34.0-rc2",
+    "keywords": "prime gaps DHL Maynard 素数间隙"
+  },
+  {
+    "areas": ["primes"],
+    "repo": "openai/LongGapsBetweenPrimes",
+    "title": "Long gaps between primes",
+    "rev": "03a1190d0bc5502d9f54eeb60ad3e45e22b0df0b",
+    "lean": "4.33.0",
+    "keywords": "large prime gaps 素数大间隙"
+  },
+  {
     "areas": ["zeta", "complex"],
     "repo": "anthropics/formal-math",
     "title": "Zeta zeros on the critical line · Alpöge and Furman",
@@ -372,6 +388,14 @@
     "title": "Ternary polynomial relations and cusp form periods",
     "rev": "28679d7cad438a91a732422d4ab1b184ae17e532",
     "lean": "4.35.0-rc3"
+  },
+  {
+    "areas": ["modular-forms", "diophantine"],
+    "repo": "Vilin97/MazurTheorem",
+    "title": "Mazur’s torsion theorem · work in progress",
+    "rev": "9327963d4ec14fba49c7b14b004fd00707ffc2e9",
+    "lean": "4.33.0-rc1",
+    "keywords": "elliptic curve torsion Mazur 椭圆曲线 挠子群"
   },
   {
     "areas": ["partitions", "modular-forms"],

@@ -155,6 +155,14 @@
     "keywords": "超度量空间 ultrametric"
   },
   {
+    "areas": ["rings"],
+    "repo": "frenzymath/Anderson-Conjecture",
+    "title": "Weakly quasi-complete Noetherian local rings · Archon",
+    "rev": "b8bd37b72ced46bb2d52fef583b8656a29019d3c",
+    "lean": "4.29.0-rc8",
+    "keywords": "Anderson conjecture Noetherian local ring 诺特局部环"
+  },
+  {
     "areas": ["polynomial"],
     "repo": "AxiomMath/fel-polynomial",
     "title": "Syzygies of numerical semigroups",

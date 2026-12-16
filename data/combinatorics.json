@@ -90,6 +90,14 @@
     "lean": "4.32.0"
   },
   {
+    "areas": ["additive"],
+    "repo": "mathlib-initiative/sum_product",
+    "title": "The sum–product conjecture fails over the reals · conditional on Martinet towers",
+    "rev": "80e4127a67742659d521466204c6d2d7e0ca2b3f",
+    "lean": "4.31.0-rc1",
+    "keywords": "sum-product Erdős–Szemerédi 和积猜想"
+  },
+  {
     "areas": ["graph", "extremal"],
     "repo": "celioboulay/expander-graphs",
     "title": "Expander graphs",
@@ -195,6 +203,14 @@
         "keywords": "Erdos 809 埃尔德什"
       }
     ]
+  },
+  {
+    "areas": ["coloring", "graph"],
+    "repo": "corun1024/4ct",
+    "title": "Four colour theorem",
+    "rev": "3db71e0a786a1f19be04c5266fe3d06fed216885",
+    "lean": "4.34.0-rc2",
+    "keywords": "four color 四色定理"
   },
   {
     "areas": ["extremal", "papers"],
@@ -416,6 +432,14 @@
     "keywords": "Levent Alpöge 艾尔德什 单位距离"
   },
   {
+    "areas": ["discrete-geometry", "erdos"],
+    "repo": "logical-intelligence/erdos-unit-distance",
+    "title": "Erdős planar unit distances · fixed power gain conditional on two hypotheses",
+    "rev": "b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e",
+    "lean": "4.29.1",
+    "keywords": "unit distance conjecture Golod–Shafarevich inequality Shafarevich relation rank bound 艾尔德什 单位距离猜想"
+  },
+  {
     "areas": ["boolean", "fourier"],
     "repo": "roos-j/lean-booleanfun",
     "title": "Analysis of Boolean functions",
@@ -429,6 +453,14 @@
     "rev": "9d2cff46ed11b43973a38d6150cf74dc8ab9a751",
     "lean": "4.28.0",
     "keywords": "敏感性猜想"
+  },
+  {
+    "areas": ["boolean", "information"],
+    "repo": "google-research/symmetric-q-stability-lean",
+    "title": "Symmetric q-stability for balanced functions on the discrete cube · 1/2 ≤ q ≤ 9",
+    "rev": "d891d0d792fccc54fb9d4cd7a61ac6756678141d",
+    "lean": "4.33.1",
+    "keywords": "Courtade–Kumar noise stability Boolean functions 布尔函数 噪声稳定性"
   },
   {
     "areas": ["games"],
@@ -471,5 +503,13 @@
     "title": "Combinatorics extensions to Mathlib",
     "rev": "9305ba6809f7a83de851216bf151c3777d6b14e3",
     "lean": "4.19.0-rc3"
+  },
+  {
+    "areas": ["sequences"],
+    "repo": "provables/sequencelib",
+    "title": "OEIS integer sequences",
+    "rev": "dfb06c18bba196b5aa5bcb3725fe9d201fb9a61a",
+    "lean": "4.30.0",
+    "keywords": "OEIS sequences 整数数列"
   }
 ]

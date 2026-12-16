@@ -39,6 +39,14 @@
     "keywords": "统计学习理论 经验 Bernstein"
   },
   {
+    "areas": ["learning-theory", "concentration", "statistics"],
+    "repo": "YuanheZ/lean-stat-learning-theory",
+    "title": "Statistical learning theory · empirical processes and minimax rates",
+    "rev": "d0f506f0a695018265dccb33bcb05e2f5ca1c876",
+    "lean": "4.32.0",
+    "keywords": "SLT Dudley entropy integral Gaussian concentration least squares 统计学习理论"
+  },
+  {
     "areas": ["networks"],
     "repo": "mkaratarakis/HopfieldNet",
     "title": "Hopfield networks",

@@ -7,13 +7,13 @@
 
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/logic.json](../data/logic.json)
 
-- [Set theory and cardinal arithmetic · 集合论与基数算术](#sets) (6)
+- [Set theory and cardinal arithmetic · 集合论与基数算术](#sets) (7)
 - [Mathematical logic and models · 数理逻辑与模型论](#formal-logic) (10)
 - [Incompleteness and arithmetic · 不完备性与算术](#incompleteness) (3)
 - [Modal and provability logic · 模态逻辑与可证性](#modal) (5)
 - [Type theory and lambda calculus · 类型论与 λ 演算](#types) (11)
-- [Category theory · 范畴论](#categories) (14)
-- [Higher categories and homotopy · 高阶范畴与同伦](#higher) (5)
+- [Category theory · 范畴论](#categories) (15)
+- [Higher categories and homotopy · 高阶范畴与同伦](#higher) (6)
 - [Computability and program logic · 可计算性与程序逻辑](#semantics) (12)
 
 <a name="sets"></a>
@@ -22,6 +22,7 @@
 
 - [Borel determinacy](https://github.com/sven-manthe/A-formalization-of-Borel-determinacy-in-Lean/tree/42bc874b2357ca7e7573b31854a0d09761e11e41) · `sven-manthe/A-formalization-of-Borel-determinacy-in-Lean` · [Lean 4.28.0-rc1](https://github.com/sven-manthe/A-formalization-of-Borel-determinacy-in-Lean/blob/42bc874b2357ca7e7573b31854a0d09761e11e41/lean-toolchain)
 - [Consistency of Quine’s New Foundations](https://github.com/leanprover-community/con-nf/tree/73f4033c7db83bce99c327606ad1ed9e947cd7f9) · `leanprover-community/con-nf` · [Lean 4.37.0-rc1](https://github.com/leanprover-community/con-nf/blob/73f4033c7db83bce99c327606ad1ed9e947cd7f9/lean-toolchain)
+- [Consistency of ZF from excluded middle](https://github.com/digama0/ConZF/tree/ac9f5938defe171bcdbef7e5469bc4a489392c17) · `digama0/ConZF` · [Lean 4.34.0-rc2](https://github.com/digama0/ConZF/blob/ac9f5938defe171bcdbef7e5469bc4a489392c17/lean-toolchain)
 - [PCF bounds on cardinal exponentiation](https://github.com/EgoFakeFantasy/PCFAlephOmega4/tree/9ecf082bec79e00b62d44548aa4cf2fa2c096adf) · `EgoFakeFantasy/PCFAlephOmega4` · [Lean 4.30.0](https://github.com/EgoFakeFantasy/PCFAlephOmega4/blob/9ecf082bec79e00b62d44548aa4cf2fa2c096adf/lean-toolchain)
 - [Possible cofinalities](https://github.com/YnirPaz/PCF-Theory/tree/a9e00b838852da97ae5d1c6f94af14ea78a14317) · `YnirPaz/PCF-Theory` · [Lean 4.18.0-rc1](https://github.com/YnirPaz/PCF-Theory/blob/a9e00b838852da97ae5d1c6f94af14ea78a14317/lean-toolchain)
 - [Set theory and ZFC](https://github.com/lanxinge/YesMetaZFC/tree/7b7a99ed15fc877936e71d97396066f94c7c4fea) · `lanxinge/YesMetaZFC` · [Lean 4.36.0](https://github.com/lanxinge/YesMetaZFC/blob/7b7a99ed15fc877936e71d97396066f94c7c4fea/lean-toolchain)
@@ -103,6 +104,7 @@
 - [Higher category theory](https://github.com/mariovagomarzal/higher_category_theory/tree/0b24e2d7cfdec04e27a8b445abc8b8147282fe86) · `mariovagomarzal/higher_category_theory` · [Lean 4.33.1](https://github.com/mariovagomarzal/higher_category_theory/blob/0b24e2d7cfdec04e27a8b445abc8b8147282fe86/lean-toolchain)
 - [Homotopy type theory in Lean](https://github.com/sinhp/HoTTLean/tree/8a89f6d102155053debdf70b0df184033cd9e184) · `sinhp/HoTTLean` · [Lean 4.25.0-rc2](https://github.com/sinhp/HoTTLean/blob/8a89f6d102155053debdf70b0df184033cd9e184/lean-toolchain)
 - [Infinity-cosmos theory](https://github.com/emilyriehl/infinity-cosmos/tree/d5b7e3ca91c8fe51cacbdf580d7e39ead4945ec6) · `emilyriehl/infinity-cosmos` · [Lean 4.34.0-rc1](https://github.com/emilyriehl/infinity-cosmos/blob/d5b7e3ca91c8fe51cacbdf580d7e39ead4945ec6/lean-toolchain)
+- [Model categories of topological spaces and simplicial sets](https://github.com/joelriou/topcat-model-category/tree/6c0c356fea469689fe76baeb47ba773460dfacee) · `joelriou/topcat-model-category` · [Lean 4.25.0-rc2](https://github.com/joelriou/topcat-model-category/blob/6c0c356fea469689fe76baeb47ba773460dfacee/lean-toolchain)
 - [Property F and weak integrality of modular tensor categories](https://github.com/project-numina/mtc/tree/6f02d2142abf718232756a3f079c8c59e44e768e) · `project-numina/mtc` · [Lean 4.35.0](https://github.com/project-numina/mtc/blob/6f02d2142abf718232756a3f079c8c59e44e768e/lean-toolchain)
 
 [↑ Top](#overview)
@@ -114,6 +116,7 @@
 - [A-infinity categories](https://github.com/marco-david/ainfinity-lean/tree/709754e62ea4cd4f207d22f19987064892858848) · `marco-david/ainfinity-lean` · [Lean 4.35.0](https://github.com/marco-david/ainfinity-lean/blob/709754e62ea4cd4f207d22f19987064892858848/lean-toolchain)
 - [Higher category theory](https://github.com/mariovagomarzal/higher_category_theory/tree/0b24e2d7cfdec04e27a8b445abc8b8147282fe86) · `mariovagomarzal/higher_category_theory` · [Lean 4.33.1](https://github.com/mariovagomarzal/higher_category_theory/blob/0b24e2d7cfdec04e27a8b445abc8b8147282fe86/lean-toolchain)
 - [Infinity-cosmos theory](https://github.com/emilyriehl/infinity-cosmos/tree/d5b7e3ca91c8fe51cacbdf580d7e39ead4945ec6) · `emilyriehl/infinity-cosmos` · [Lean 4.34.0-rc1](https://github.com/emilyriehl/infinity-cosmos/blob/d5b7e3ca91c8fe51cacbdf580d7e39ead4945ec6/lean-toolchain)
+- [Model categories of topological spaces and simplicial sets](https://github.com/joelriou/topcat-model-category/tree/6c0c356fea469689fe76baeb47ba773460dfacee) · `joelriou/topcat-model-category` · [Lean 4.25.0-rc2](https://github.com/joelriou/topcat-model-category/blob/6c0c356fea469689fe76baeb47ba773460dfacee/lean-toolchain)
 - [Homotopy type theory](https://github.com/rzrn/ground_zero/tree/2cbca29485c2e6f420c120365e00fe3b70db3acf) · `rzrn/ground_zero` · [Lean 4.28.0](https://github.com/rzrn/ground_zero/blob/2cbca29485c2e6f420c120365e00fe3b70db3acf/lean-toolchain)
 - [Homotopy type theory in Lean](https://github.com/sinhp/HoTTLean/tree/8a89f6d102155053debdf70b0df184033cd9e184) · `sinhp/HoTTLean` · [Lean 4.25.0-rc2](https://github.com/sinhp/HoTTLean/blob/8a89f6d102155053debdf70b0df184033cd9e184/lean-toolchain)
 

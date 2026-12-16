@@ -43,6 +43,14 @@
     "lean": "4.18.0-rc1"
   },
   {
+    "areas": ["sets"],
+    "repo": "digama0/ConZF",
+    "title": "Consistency of ZF from excluded middle",
+    "rev": "ac9f5938defe171bcdbef7e5469bc4a489392c17",
+    "lean": "4.34.0-rc2",
+    "keywords": "ZF consistency set theory ZF一致性 集合论"
+  },
+  {
     "areas": ["formal-logic"],
     "repo": "a2435191/lean-logic-formalization",
     "title": "Model theory and logic notes",
@@ -267,6 +275,14 @@
     "title": "Higher category theory",
     "rev": "0b24e2d7cfdec04e27a8b445abc8b8147282fe86",
     "lean": "4.33.1"
+  },
+  {
+    "areas": ["higher", "categories", "topology"],
+    "repo": "joelriou/topcat-model-category",
+    "title": "Model categories of topological spaces and simplicial sets",
+    "rev": "6c0c356fea469689fe76baeb47ba773460dfacee",
+    "lean": "4.25.0-rc2",
+    "keywords": "Quillen model category simplicial sets 模型范畴 单纯集"
   },
   {
     "areas": ["semantics", "complexity"],
