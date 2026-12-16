@@ -68,13 +68,36 @@ class CatalogTest(unittest.TestCase):
     def test_homepage_counts_match_the_catalog(self):
         repos = {row["repo"].casefold() for row in self.rows}
         areas = {slug for row in self.rows for slug in row["areas"]}
-        counts = (len(repos), len(areas), len(self.find(kind="links")),
+        counts = (len(self.find(kind="projects")), len(repos), len(areas), len(self.find(kind="links")),
                   len(self.find(kind="examples")), len(list(servers())))
-        for name, words in (("README.md", ("repositories", "research areas", "declaration links",
-                                            "usage examples", "Lean MCP servers")),
-                            ("README_zh.md", ("个仓库", "个研究方向", "个声明链接", "个调用示例", "个 Lean MCP 服务"))):
+        for name, words in (("README.md", ("projects", "repositories", "research areas",
+                                           "declaration links", "usage examples", "Lean MCP servers")),
+                            ("README_zh.md", ("个项目", "个仓库", "个研究方向", "个声明链接", "个调用示例", "个 Lean MCP 服务"))):
             expected = " · ".join(f"**{count}** {word}" for count, word in zip(counts, words))
             self.assertIn(expected, self.outputs[name].split("\n## ", 1)[0].splitlines())
+
+    def test_homepage_highlights_link_to_the_same_project_roots(self):
+        batch = json.loads((ROOT / "highlights.json").read_text(encoding="utf-8"))
+        catalog = {(p["repo"], p["root"]): p for p in self.rows}
+        for name, column in (("README.md", 0), ("README_zh.md", 1)):
+            section, = [s for s in self.outputs[name].split("\n## ") if batch["date"] in s.splitlines()[0]]
+            visible, research = section.split("<details>")
+            table, _ = research.split("</details>")
+            expected = set()
+            for group in ("libraries", "benchmarks", "research"):
+                for path, label in batch[group].items():
+                    owner, repo, *root = path.split("/", 2)
+                    p = catalog[(f"https://github.com/{owner}/{repo}", root[0] if root else "")]
+                    if group == "research":
+                        topic = f"](docs/{p['category']}.md)"
+                        row, = [line for line in table.splitlines() if topic in line]
+                        self.assertIn(f"[{label[column]}]({p['url']})", row)
+                    else:
+                        self.assertIn(group, p["areas"])
+                        self.assertIn(f"[{label}]({p['url']})", visible)
+                    expected.add(p["url"])
+            self.assertIn(str(len(expected)), visible.splitlines()[0].replace(batch["date"], ""))
+            self.assertCountEqual(re.findall(r"\]\((https://github.com/[^)]+)\)", section), expected)
 
     def test_readmes_link_to_each_other_and_the_guide(self):
         guide = (ROOT / "docs/usage.md").read_text(encoding="utf-8")
