@@ -83,7 +83,7 @@
   {
     "areas": ["quantum-information", "linear"],
     "repo": "marozols/SIC-existence",
-    "title": "SIC-POVMs exist in every dimension",
+    "title": "SIC-POVMs exist in every positive finite dimension",
     "rev": "91e3a438beb8dd4f580fd56195479981f0db49bd",
     "lean": "4.34.1",
     "keywords": "SIC POVM Zauner equiangular lines 对称信息完备测量"
