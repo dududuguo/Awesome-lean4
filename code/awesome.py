@@ -8,7 +8,9 @@ import sys
 from catalog import AREAS, ROOT, TEAMS, TOPICS, normalize, projects, search
 from mcp_index import directory as mcp_directory, overview as mcp_overview, search_servers, servers
 
-HEADER = "<!-- Generated from topics.json and data/*.json with python code/awesome.py --readme -->"
+GENERATED = "<!-- Generated from {} with python code/awesome.py --readme -->"
+HEADER = GENERATED.format("topics.json and data/*.json")
+README_HEADER = GENERATED.format("highlights.json, topics.json and data/*.json")
 
 
 def markdown(lines):
@@ -113,6 +115,7 @@ def topic_table(lang):
 
 def catalog_stats(rows, mcp_rows):
     return {
+        "projects": len(rows),
         "repos": len({p["repo"].casefold() for p in rows}),
         "areas": len(AREAS),
         "links": sum(len(p["links"]) for p in rows),
@@ -121,30 +124,87 @@ def catalog_stats(rows, mcp_rows):
     }
 
 
-def homepage(lang, stats, mcp_rows):
+def load_highlights(rows):
+    """Match owner/repo[/root] to a catalog entry without duplicating snapshot URLs."""
+    batch = json.loads((ROOT / "highlights.json").read_text(encoding="utf-8"))
+    index = {}
+    for p in rows:
+        slug = p["repo"].removeprefix("https://github.com/")
+        index[f"{slug}/{p['root']}" if p["root"] else slug] = p
+    seen = set()
+    groups = {}
+    for key in ("libraries", "benchmarks", "research"):
+        groups[key] = []
+        for path, label in batch[key].items():
+            if path not in index:
+                raise ValueError(f"Unknown project in highlights.json: {path}")
+            p = index[path]
+            if p["repo"].casefold() in seen:
+                raise ValueError(f"Duplicate repository in highlights.json: {path}")
+            seen.add(p["repo"].casefold())
+            groups[key].append((p, label))
+    return batch["date"], groups
+
+
+def highlight_lines(lang, date, groups):
+    zh = lang == "zh"
+    total = sum(map(len, groups.values()))
+    yield f"## {date} 新增的 {total} 个仓库" if zh else f"## {total} repositories added on {date}"
+    yield ""
+    for key, label in (("libraries", "个库与自动化工具" if zh else "libraries and automation tools"),
+                       ("benchmarks", "个基准题集" if zh else "benchmarks")):
+        items = groups[key]
+        links = " · ".join(f"[{name}]({p['url']})" for p, name in items)
+        yield f"- **[{len(items)} {label}](docs/collections.md#{key})** · {links}"
+
+    by_topic = {key: [] for key in TOPICS}
+    for p, (english, chinese) in groups["research"]:
+        by_topic[p["category"]].append(f"[{chinese if zh else english}]({p['url']})")
+    count = len(groups["research"])
+    summary = f"按学科查看 {count} 个研究项目" if zh else f"Browse {count} research projects by subject"
+    yield ""
+    yield "<details>"
+    yield f"<summary>{summary}</summary>"
+    yield ""
+    yield "| 学科 | 研究项目 |" if zh else "| Subject | Research projects |"
+    yield "| --- | --- |"
+    for key, links in by_topic.items():
+        if links:
+            yield f"| [{TOPICS[key][lang]}](docs/{key}.md) | {' · '.join(links)} |"
+    yield ""
+    yield "</details>"
+
+
+def homepage(lang, stats, mcp_rows, highlights):
     teams = " · ".join(f"[{name}](docs/teams.md#{team_anchor(name)})" for name in TEAMS.values())
     if lang == "zh":
-        intro = ("**按研究方向查找可复用的 Lean 4 定理和引理。** "
-                 "每个项目都附有源码快照和 Lean 版本。部分条目还提供声明链接和[引理调用示例](docs/examples.md)。")
-        counts = ("**{repos}** 个仓库 · **{areas}** 个研究方向 · **{links}** 个声明链接 · "
-                  "**{examples}** 个调用示例 · **{mcp}** 个 Lean MCP 服务")
+        intro = ("**按[学科](#数学领域)浏览 Lean 4 数学库、基准题集和形式化证明。** "
+                 "每个条目都附有源码快照和 Lean 版本。可[按关键词或版本检索](docs/usage.md#catalog)，"
+                 "也可查看[引理调用示例](docs/examples.md)。")
+        counts = ("**{projects}** 个项目 · **{repos}** 个仓库 · **{areas}** 个研究方向 · "
+                  "**{links}** 个声明链接 · **{examples}** 个调用示例 · **{mcp}** 个 Lean MCP 服务")
+        note = "一个仓库可以包含多个 Lean 项目。[目录](catalog.json)按项目根目录计数，同一项目跨学科收录时只计一次。"
         nav = ("[English](README.md) · [Lean MCP 工具](#lean-mcp-工具) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · "
                "[更新日志](CHANGELOG.md) · [提交你的仓库](CONTRIBUTING.md)")
         subjects_heading, teams_heading = "数学领域", "团队"
     else:
-        intro = ("**Find reusable Lean 4 theorems and lemmas by research area.** "
-                 "Each project links to a source snapshot and its Lean version. "
-                 "For selected results, jump to a declaration or [see how another proof uses it](docs/examples.md).")
-        counts = ("**{repos}** repositories · **{areas}** research areas · **{links}** declaration links · "
-                  "**{examples}** usage examples · **{mcp}** Lean MCP servers")
+        intro = ("**Browse Lean 4 libraries, benchmarks and formal proofs by [subject](#subjects).** "
+                 "Each entry links to a source snapshot and its Lean version. "
+                 "[Search by keyword or version](docs/usage.md#catalog) or "
+                 "[see how proofs use lemmas](docs/examples.md).")
+        counts = ("**{projects}** projects · **{repos}** repositories · **{areas}** research areas · "
+                  "**{links}** declaration links · **{examples}** usage examples · **{mcp}** Lean MCP servers")
+        note = ("A repository can contain several Lean projects. The [catalog](catalog.json) counts each "
+                "project directory once, even when it appears under several subjects.")
         nav = ("[简体中文](README_zh.md) · [Lean MCP servers](#lean-mcp-servers) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · "
                "[Changelog](CHANGELOG.md) · [Add your project](CONTRIBUTING.md)")
         subjects_heading, teams_heading = "Subjects", "Teams"
     return markdown([
-        HEADER, "# Awesome Lean 4", "",
+        README_HEADER, "# Awesome Lean 4", "",
         "[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) "
         "[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)",
-        "", intro, "", counts.format(**stats), "", nav, "",
+        "", intro, "", counts.format(**stats), "", note, "", nav, "",
+        *highlight_lines(lang, *highlights), "",
         f"## {subjects_heading}", "", *topic_table(lang), "",
         *mcp_overview(lang, mcp_rows), "", f"## {teams_heading}", "", teams,
     ])
@@ -164,9 +224,10 @@ def pages(rows):
     yield "docs/examples.md", examples_page(rows)
     mcp_rows = list(servers())
     stats = catalog_stats(rows, mcp_rows)
+    highlights = load_highlights(rows)
     yield "docs/mcp.md", mcp_directory(mcp_rows)
-    yield "README.md", homepage("title", stats, mcp_rows)
-    yield "README_zh.md", homepage("zh", stats, mcp_rows)
+    yield "README.md", homepage("title", stats, mcp_rows, highlights)
+    yield "README_zh.md", homepage("zh", stats, mcp_rows, highlights)
     yield "catalog.json", json.dumps(rows, ensure_ascii=False, indent=2) + "\n"
 
 

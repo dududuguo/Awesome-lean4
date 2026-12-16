@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-16",
+  "libraries": {
+    "leanprover-community/batteries": "Batteries",
+    "leanprover-community/aesop": "Aesop",
+    "leanprover-community/duper": "Duper",
+    "leanprover-community/lean-auto": "Lean-auto",
+    "JOSHCLUNE/LeanHammer": "LeanHammer",
+    "ufmg-smite/lean-smt": "Lean-SMT"
+  },
+  "benchmarks": {
+    "trishullab/PutnamBench/lean4": "PutnamBench",
+    "yangky11/miniF2F-lean4": "miniF2F",
+    "rahul3613/ProofNet-lean4": "ProofNet",
+    "MoonshotAI/CombiBench/lean": "CombiBench",
+    "loganrjmurphy/LeanEuclid": "LeanEuclid"
+  },
+  "research": {
+    "openai/PrimeGaps186": ["Prime gaps ≤ 186 (three input axioms)", "素数间隔 ≤ 186（依赖三条输入公理）"],
+    "openai/LongGapsBetweenPrimes": ["Long gaps between primes", "素数之间的长间隔"],
+    "Vilin97/MazurTheorem": ["Mazur’s torsion theorem (in progress)", "Mazur 有理挠点定理（进行中）"],
+    "frenzymath/Anderson-Conjecture": ["Anderson’s local ring counterexample", "Anderson 的局部环反例"],
+    "girving/ray": ["Connectivity of the Mandelbrot set", "Mandelbrot 集的连通性"],
+    "scottnarmstrong/CoarseGraining": ["Stochastic homogenization", "随机均匀化"],
+    "lukasliehr/Grad-Conjecture": ["Counterexamples to Grad’s conjecture", "Grad 猜想的反例"],
+    "corun1024/4ct": ["Four colour theorem", "四色定理"],
+    "provables/sequencelib": ["OEIS sequences", "OEIS 整数序列"],
+    "mathlib-initiative/sum_product": ["Sum–product conjecture (conditional)", "和积猜想（有条件）"],
+    "logical-intelligence/erdos-unit-distance": ["Erdős unit distances with a fixed power gain (two hypotheses)", "Erdős 单位距离的固定幂次改进（依赖两个假设）"],
+    "google-research/symmetric-q-stability-lean": ["Symmetric q-stability of balanced functions for 1/2 ≤ q ≤ 9", "平衡函数的对称 q 稳定性（1/2 ≤ q ≤ 9）"],
+    "plby/HopfProblem": ["Hopf problem", "Hopf 问题"],
+    "wxkj99/calabi-yau": ["Calabi conjecture", "Calabi 猜想"],
+    "qinz1yang/differential-geometry": ["Differential geometry and Ricci flow", "微分几何与 Ricci 流"],
+    "M32026/3d-sticky-kakeya": ["Sticky Kakeya sets in three dimensions", "三维黏性挂谷集"],
+    "Queuingtheorydotcom/11SquaresFormalized": ["Eleven-square packing (native_decide)", "11 个正方形的最优装填（native_decide）"],
+    "StatLean/Stat-Lean": ["Statistical theory", "统计理论"],
+    "YuanheZ/lean-stat-learning-theory": ["Statistical learning theory", "统计学习理论"],
+    "LeanEconomics/LeanEconomics": ["Economic equilibria", "经济均衡"],
+    "digama0/ConZF": ["Consistency of ZF from excluded middle", "由排中律推导 ZF 的一致性"],
+    "joelriou/topcat-model-category": ["Model categories of topological spaces", "拓扑空间的模型范畴"],
+    "QuAIR/Lean-QIT": ["Quantum information theory", "量子信息论"],
+    "marozols/SIC-existence": ["SIC-POVMs in positive finite dimensions", "正有限维空间中的 SIC-POVM"],
+    "openai/ten-proofs": ["OpenAI’s ten advances in mathematics and theoretical computer science", "OpenAI 的十项数学与理论计算机科学成果"]
+  }
+}
