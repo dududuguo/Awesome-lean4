@@ -50,7 +50,7 @@
 
 ## Erdős problems · 埃尔德什问题
 
-- [Erdős planar unit-distance conjecture disproof · conditional](https://github.com/logical-intelligence/erdos-unit-distance/tree/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e) · `logical-intelligence/erdos-unit-distance` · [Lean 4.29.1](https://github.com/logical-intelligence/erdos-unit-distance/blob/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e/lean-toolchain)
+- [Erdős planar unit distances · fixed power gain conditional on two hypotheses](https://github.com/logical-intelligence/erdos-unit-distance/tree/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e) · `logical-intelligence/erdos-unit-distance` · [Lean 4.29.1](https://github.com/logical-intelligence/erdos-unit-distance/blob/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e/lean-toolchain)
 - [Erdős problem collection](https://github.com/AxiomMath/erdos-public/tree/3ccf48c78b9df4aa26e1b2f90058bdd3f61da1ab) · `AxiomMath/erdos-public` · [Lean 4.27.0](https://github.com/AxiomMath/erdos-public/blob/3ccf48c78b9df4aa26e1b2f90058bdd3f61da1ab/lean-toolchain)
   - [Erdős 209 · counterexample](https://github.com/AxiomMath/erdos-public/blob/3ccf48c78b9df4aa26e1b2f90058bdd3f61da1ab/Erdos/Erdos209/solution.lean#L1191)
 - [Erdős unit distances · Alpöge’s work on the uniform-constant conjecture](https://github.com/kim-em/erdos-unit-distance/tree/d748fd08b40a72f61e982325f2f0599228ca08b3) · `kim-em/erdos-unit-distance` · [Lean 4.32.2](https://github.com/kim-em/erdos-unit-distance/blob/d748fd08b40a72f61e982325f2f0599228ca08b3/lean-toolchain)

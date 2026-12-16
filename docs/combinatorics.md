@@ -159,7 +159,7 @@
 ## Discrete geometry · 离散几何
 
 - [Binary X-rays and counting bounds](https://github.com/JD-Jones-ASES/x-ray-lean/tree/c0a7d9f6119ed1126a292081689fdf8927ac12ea) · `JD-Jones-ASES/x-ray-lean` · [Lean 4.33.0](https://github.com/JD-Jones-ASES/x-ray-lean/blob/c0a7d9f6119ed1126a292081689fdf8927ac12ea/lean-toolchain)
-- [Erdős planar unit-distance conjecture disproof · conditional](https://github.com/logical-intelligence/erdos-unit-distance/tree/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e) · `logical-intelligence/erdos-unit-distance` · [Lean 4.29.1](https://github.com/logical-intelligence/erdos-unit-distance/blob/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e/lean-toolchain)
+- [Erdős planar unit distances · fixed power gain conditional on two hypotheses](https://github.com/logical-intelligence/erdos-unit-distance/tree/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e) · `logical-intelligence/erdos-unit-distance` · [Lean 4.29.1](https://github.com/logical-intelligence/erdos-unit-distance/blob/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e/lean-toolchain)
 - [Erdős unit distances · Alpöge’s work on the uniform-constant conjecture](https://github.com/kim-em/erdos-unit-distance/tree/d748fd08b40a72f61e982325f2f0599228ca08b3) · `kim-em/erdos-unit-distance` · [Lean 4.32.2](https://github.com/kim-em/erdos-unit-distance/blob/d748fd08b40a72f61e982325f2f0599228ca08b3/lean-toolchain)
 - [Aperiodic monotiles](https://github.com/jsm28/AperiodicMonotilesLean/tree/19f004bf8fbcbfc2df810875010038f86594104e) · `jsm28/AperiodicMonotilesLean` · [Lean 4.37.0-rc1](https://github.com/jsm28/AperiodicMonotilesLean/blob/19f004bf8fbcbfc2df810875010038f86594104e/lean-toolchain)
 - [Counting lattice triangles](https://github.com/AxiomMath/paucity/tree/445e6b5aad65472fb7a0658798075ea8caa87b9a) · `AxiomMath/paucity` · [Lean 4.33.0-rc1](https://github.com/AxiomMath/paucity/blob/445e6b5aad65472fb7a0658798075ea8caa87b9a/lean-toolchain)
@@ -179,7 +179,7 @@
 
 - [Analysis of Boolean functions](https://github.com/roos-j/lean-booleanfun/tree/3a75a656104e18dec6169c3f06f340ed9da43370) · `roos-j/lean-booleanfun` · [Lean 4.34.0-rc2](https://github.com/roos-j/lean-booleanfun/blob/3a75a656104e18dec6169c3f06f340ed9da43370/lean-toolchain)
 - [Sensitivity conjecture](https://github.com/SamuelSchlesinger/sensitivity-conjecture/tree/9d2cff46ed11b43973a38d6150cf74dc8ab9a751) · `SamuelSchlesinger/sensitivity-conjecture` · [Lean 4.28.0](https://github.com/SamuelSchlesinger/sensitivity-conjecture/blob/9d2cff46ed11b43973a38d6150cf74dc8ab9a751/lean-toolchain)
-- [Symmetric q-stability on the discrete cube](https://github.com/google-research/symmetric-q-stability-lean/tree/d891d0d792fccc54fb9d4cd7a61ac6756678141d) · `google-research/symmetric-q-stability-lean` · [Lean 4.33.1](https://github.com/google-research/symmetric-q-stability-lean/blob/d891d0d792fccc54fb9d4cd7a61ac6756678141d/lean-toolchain)
+- [Symmetric q-stability for balanced functions on the discrete cube · 1/2 ≤ q ≤ 9](https://github.com/google-research/symmetric-q-stability-lean/tree/d891d0d792fccc54fb9d4cd7a61ac6756678141d) · `google-research/symmetric-q-stability-lean` · [Lean 4.33.1](https://github.com/google-research/symmetric-q-stability-lean/blob/d891d0d792fccc54fb9d4cd7a61ac6756678141d/lean-toolchain)
 - [Binary decision diagrams](https://github.com/eshelyaron/lean4-bdd/tree/e270e1568614a43ebdb1aeb41ab1fc82edaef353) · `eshelyaron/lean4-bdd` · [Lean 4.32.0](https://github.com/eshelyaron/lean4-bdd/blob/e270e1568614a43ebdb1aeb41ab1fc82edaef353/lean-toolchain)
 
 [↑ Top](#overview)

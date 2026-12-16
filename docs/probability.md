@@ -133,7 +133,7 @@
   - [Entropic Ruzsa triangle inequality](https://github.com/teorth/pfr/blob/33488bffbe72da5f8939701e89d1ccc0d6954ce6/PFR/ForMathlib/Entropy/RuzsaDist.lean#L443)
 - [Quantum information theory](https://github.com/Timeroot/Lean-QuantumInfo/tree/94d3fdd8458f2b63c6893d66b1dc62ee12263044) · `Timeroot/Lean-QuantumInfo` · [Lean 4.33.0](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/lean-toolchain)
 - [Quantum information theory · channels, coding and higher-order maps](https://github.com/QuAIR/Lean-QIT/tree/8a931d4bda61ba503cfc0728704cfef5dedf2cff) · `QuAIR/Lean-QIT` · [Lean 4.34.0](https://github.com/QuAIR/Lean-QIT/blob/8a931d4bda61ba503cfc0728704cfef5dedf2cff/lean-toolchain)
-- [Symmetric q-stability on the discrete cube](https://github.com/google-research/symmetric-q-stability-lean/tree/d891d0d792fccc54fb9d4cd7a61ac6756678141d) · `google-research/symmetric-q-stability-lean` · [Lean 4.33.1](https://github.com/google-research/symmetric-q-stability-lean/blob/d891d0d792fccc54fb9d4cd7a61ac6756678141d/lean-toolchain)
+- [Symmetric q-stability for balanced functions on the discrete cube · 1/2 ≤ q ≤ 9](https://github.com/google-research/symmetric-q-stability-lean/tree/d891d0d792fccc54fb9d4cd7a61ac6756678141d) · `google-research/symmetric-q-stability-lean` · [Lean 4.33.1](https://github.com/google-research/symmetric-q-stability-lean/blob/d891d0d792fccc54fb9d4cd7a61ac6756678141d/lean-toolchain)
 
 [↑ Top](#overview)
 
