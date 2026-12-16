@@ -154,6 +154,34 @@
     "lean": "4.29.0-rc4"
   },
   {
+    "areas": ["graph"],
+    "repo": "openai/cdc-lean",
+    "title": "Cycle double covers of finite loopless bridgeless multigraphs",
+    "rev": "577e9d9ea326d520f80672ee69b830bf1d513df5",
+    "lean": "4.31.0",
+    "keywords": "CDC graph theory 无桥图 多重图 圈双覆盖",
+    "links": [
+      {
+        "title": "Cycle double cover of a bridgeless graph",
+        "decl": "CDCLean.cycleDoubleCover_of_bridgeless",
+        "source": "CDCLean/Main.lean#L58",
+        "keywords": "圈双覆盖"
+      },
+      {
+        "title": "Jaeger–Kilpatrick eight-flow theorem",
+        "decl": "CDCLean.FiniteGraph.jaegerKilpatrickEightFlow",
+        "source": "CDCLean/JaegerKilpatrick.lean#L1205",
+        "keywords": "nowhere-zero flow 非零流 八流定理",
+        "example": {
+          "title": "Obtain a nowhere-zero flow on a cubic expansion to build a cycle double cover",
+          "zh": "在三正则扩张图上取处处非零流，构造圈双覆盖",
+          "area": "graph",
+          "source": "CDCLean/Main.lean#L66"
+        }
+      }
+    ]
+  },
+  {
     "areas": ["coloring"],
     "repo": "anlucia/ChromaticPolynomial",
     "title": "Chromatic polynomial",

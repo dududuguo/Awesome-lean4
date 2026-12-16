@@ -69,6 +69,34 @@
     "lean": "4.32.0"
   },
   {
+    "areas": ["networks"],
+    "repo": "lean-dojo/TorchLean",
+    "title": "TorchLean · tensor operations and neural network verification",
+    "rev": "4f43acc1bd285397f721579fff52185afc554df2",
+    "lean": "4.36.0",
+    "keywords": "autodiff tensor 神经网络验证 张量 自动微分",
+    "links": [
+      {
+        "title": "Mean squared error as normalized squared Euclidean distance",
+        "decl": "TorchLean.Tensor.mseLoss_eq_norm_sq_div",
+        "source": "TorchLean/NN/Tape/RealNode/MSE.lean#L33",
+        "keywords": "MSE 均方误差 损失函数"
+      },
+      {
+        "title": "Tensor dot product as a Euclidean inner product",
+        "decl": "TorchLean.Tensor.dot_eq_inner_toVec",
+        "source": "TorchLean/NN/Vec.lean#L105",
+        "keywords": "张量点积 向量化 内积",
+        "example": {
+          "title": "Rewrite the dot product in the proof of the mean squared error formula",
+          "zh": "用向量内积改写张量点积，推导均方误差公式",
+          "area": "networks",
+          "source": "TorchLean/NN/Tape/RealNode/MSE.lean#L40"
+        }
+      }
+    ]
+  },
+  {
     "areas": ["rl", "markov"],
     "repo": "formalproofs/MDPLib",
     "title": "Markov decision processes",
