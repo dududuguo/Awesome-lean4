@@ -5567,7 +5567,7 @@
   },
   {
     "project": "erdos-unit-distance",
-    "title": "Erdős planar unit-distance conjecture disproof · conditional",
+    "title": "Erdős planar unit distances · fixed power gain conditional on two hypotheses",
     "topic": "Combinatorics and graphs",
     "areas": [
       "discrete-geometry",
@@ -5582,7 +5582,7 @@
     "lean": "4.29.1",
     "url": "https://github.com/logical-intelligence/erdos-unit-distance/tree/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e",
     "toolchain": "https://github.com/logical-intelligence/erdos-unit-distance/blob/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e/lean-toolchain",
-    "keywords": "unit distance 单位距离",
+    "keywords": "unit distance conjecture Golod–Shafarevich inequality Shafarevich relation rank bound 艾尔德什 单位距离猜想",
     "links": []
   },
   {
@@ -5627,7 +5627,7 @@
   },
   {
     "project": "symmetric-q-stability-lean",
-    "title": "Symmetric q-stability on the discrete cube",
+    "title": "Symmetric q-stability for balanced functions on the discrete cube · 1/2 ≤ q ≤ 9",
     "topic": "Combinatorics and graphs",
     "areas": [
       "boolean",
@@ -9778,7 +9778,7 @@
   },
   {
     "project": "SIC-existence",
-    "title": "SIC-POVMs exist in every dimension",
+    "title": "SIC-POVMs exist in every positive finite dimension",
     "topic": "Mathematical physics",
     "areas": [
       "quantum-information",
