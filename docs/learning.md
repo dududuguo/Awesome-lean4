@@ -8,7 +8,7 @@
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/learning.json](../data/learning.json)
 
 - [Statistical learning and generalization · 统计学习与泛化界](#learning-theory) (8)
-- [Neural networks · 神经网络](#networks) (3)
+- [Neural networks · 神经网络](#networks) (4)
 - [Reinforcement learning and control · 强化学习与控制](#rl) (3)
 
 <a name="learning-theory"></a>
@@ -33,6 +33,8 @@
 - [Hopfield networks](https://github.com/mkaratarakis/HopfieldNet/tree/0bbb8999d1703776516f37f412334e01e07a30a0) · `mkaratarakis/HopfieldNet` · [Lean 4.27.0-rc1](https://github.com/mkaratarakis/HopfieldNet/blob/0bbb8999d1703776516f37f412334e01e07a30a0/lean-toolchain)
 - [Neural networks](https://github.com/or4nge19/NeuralNetworks/tree/15b2e42d4e06eb94baa989f19682b7934f017481) · `or4nge19/NeuralNetworks` · [Lean 4.24.0-rc1](https://github.com/or4nge19/NeuralNetworks/blob/15b2e42d4e06eb94baa989f19682b7934f017481/lean-toolchain)
 - [Ridgelets and neural network representations](https://github.com/shosonoda/lean-ridgelet/tree/e9af79a1042c19891a9991addb92b75947886343) · `shosonoda/lean-ridgelet` · [Lean 4.32.0](https://github.com/shosonoda/lean-ridgelet/blob/e9af79a1042c19891a9991addb92b75947886343/lean-toolchain)
+- [TorchLean · tensor operations and neural network verification](https://github.com/lean-dojo/TorchLean/tree/4f43acc1bd285397f721579fff52185afc554df2) · `lean-dojo/TorchLean` · [Lean 4.36.0](https://github.com/lean-dojo/TorchLean/blob/4f43acc1bd285397f721579fff52185afc554df2/lean-toolchain)
+  - [Mean squared error as normalized squared Euclidean distance](https://github.com/lean-dojo/TorchLean/blob/4f43acc1bd285397f721579fff52185afc554df2/TorchLean/NN/Tape/RealNode/MSE.lean#L33) · [Tensor dot product as a Euclidean inner product](https://github.com/lean-dojo/TorchLean/blob/4f43acc1bd285397f721579fff52185afc554df2/TorchLean/NN/Vec.lean#L105) ([Use / 用法](https://github.com/lean-dojo/TorchLean/blob/4f43acc1bd285397f721579fff52185afc554df2/TorchLean/NN/Tape/RealNode/MSE.lean#L40))
 
 [↑ Top](#overview)
 

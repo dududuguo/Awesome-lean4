@@ -8,7 +8,7 @@
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/combinatorics.json](../data/combinatorics.json)
 
 - [Additive combinatorics · 加法组合](#additive) (11)
-- [Graphs and networks · 图论与网络](#graph) (24)
+- [Graphs and networks · 图论与网络](#graph) (25)
 - [Coloring and Ramsey theory · 染色与拉姆齐理论](#coloring) (8)
 - [Extremal combinatorics · 极值组合与集合族](#extremal) (10)
 - [Enumeration and generating functions · 计数组合与生成函数](#enumeration) (24)
@@ -46,6 +46,8 @@
 
 - [Cambridge combinatorics and graph theory](https://github.com/YaelDillies/cam-combi/tree/844be46b115ffc0b8a72bec5e0423cf5397ee67a) · `YaelDillies/cam-combi` · [Lean 4.37.0-rc1](https://github.com/YaelDillies/cam-combi/blob/844be46b115ffc0b8a72bec5e0423cf5397ee67a/lean-toolchain)
 - [Chip firing and Riemann–Roch for graphs](https://github.com/DhyeyMavani2003/chip-firing-with-lean/tree/5b422d855c02af60591121ba7c11b5e8242542b8) · `DhyeyMavani2003/chip-firing-with-lean` · [Lean 4.34.0-rc2](https://github.com/DhyeyMavani2003/chip-firing-with-lean/blob/5b422d855c02af60591121ba7c11b5e8242542b8/lean-toolchain)
+- [Cycle double covers of finite loopless bridgeless multigraphs](https://github.com/openai/cdc-lean/tree/577e9d9ea326d520f80672ee69b830bf1d513df5) · `openai/cdc-lean` · [Lean 4.31.0](https://github.com/openai/cdc-lean/blob/577e9d9ea326d520f80672ee69b830bf1d513df5/lean-toolchain)
+  - [Cycle double cover of a bridgeless graph](https://github.com/openai/cdc-lean/blob/577e9d9ea326d520f80672ee69b830bf1d513df5/CDCLean/Main.lean#L58) · [Jaeger–Kilpatrick eight-flow theorem](https://github.com/openai/cdc-lean/blob/577e9d9ea326d520f80672ee69b830bf1d513df5/CDCLean/JaegerKilpatrick.lean#L1205) ([Use / 用法](https://github.com/openai/cdc-lean/blob/577e9d9ea326d520f80672ee69b830bf1d513df5/CDCLean/Main.lean#L66))
 - [Expander graphs](https://github.com/celioboulay/expander-graphs/tree/f977fcdab5ff18e20f796577c61a53add70f68f8) · `celioboulay/expander-graphs` · [Lean 4.31.0-rc1](https://github.com/celioboulay/expander-graphs/blob/f977fcdab5ff18e20f796577c61a53add70f68f8/lean-toolchain)
 - [Frucht’s theorem](https://github.com/znssong/Frucht/tree/458c314dcd53131a72d4e1c048cf7853fa0bbfef) · `znssong/Frucht` · [Lean 4.29.0-rc4](https://github.com/znssong/Frucht/blob/458c314dcd53131a72d4e1c048cf7853fa0bbfef/lean-toolchain)
 - [Graph theory library](https://github.com/PeterKementzey/graph-library-for-lean4/tree/913d75d381c9e0f27fb8f98117b52e15573fd1d6) · `PeterKementzey/graph-library-for-lean4` · [Lean 4.12.0](https://github.com/PeterKementzey/graph-library-for-lean4/blob/913d75d381c9e0f27fb8f98117b52e15573fd1d6/lean-toolchain)
