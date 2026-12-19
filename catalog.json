@@ -10746,22 +10746,22 @@
     "links": []
   },
   {
-    "project": "sqlite-lean",
+    "project": "leansqlite",
     "title": "SQLite bindings for Lean 4",
     "topic": "Libraries and problem sets",
     "areas": [
       "libraries"
     ],
     "category": "collections",
-    "owner": "BRonen",
-    "repo": "https://github.com/BRonen/sqlite-lean",
+    "owner": "leanprover",
+    "repo": "https://github.com/leanprover/leansqlite",
     "root": "",
-    "rev": "5b9091e8a3b6043f0f5b5d15f63c3ba6ed5dd547",
+    "rev": "c492dde5ad4e572c638b8c752d7413d9c73253c1",
     "kind": "project",
-    "lean": "4.25.1",
-    "url": "https://github.com/BRonen/sqlite-lean/tree/5b9091e8a3b6043f0f5b5d15f63c3ba6ed5dd547",
-    "toolchain": "https://github.com/BRonen/sqlite-lean/blob/5b9091e8a3b6043f0f5b5d15f63c3ba6ed5dd547/lean-toolchain",
-    "keywords": "SQLite sqlite3 database FFI bindings 数据库 绑定",
+    "lean": "4.38.0-rc2",
+    "url": "https://github.com/leanprover/leansqlite/tree/c492dde5ad4e572c638b8c752d7413d9c73253c1",
+    "toolchain": "https://github.com/leanprover/leansqlite/blob/c492dde5ad4e572c638b8c752d7413d9c73253c1/lean-toolchain",
+    "keywords": "SQLite sqlite3 database FFI bindings prepared statements 数据库 绑定",
     "links": []
   },
   {

@@ -26,7 +26,7 @@
 - [Lean-SMT · tactics for SMT solvers](https://github.com/ufmg-smite/lean-smt/tree/0377cb93f787805f8b39f1713e35bca1e6e25c24) · `ufmg-smite/lean-smt` · [Lean 4.36.0](https://github.com/ufmg-smite/lean-smt/blob/0377cb93f787805f8b39f1713e35bca1e6e25c24/lean-toolchain)
 - [LeanHammer · premise selection with automated provers](https://github.com/JOSHCLUNE/LeanHammer/tree/93ab54b694b29352ac4a5862cd218a314c4501bd) · `JOSHCLUNE/LeanHammer` · [Lean 4.36.0](https://github.com/JOSHCLUNE/LeanHammer/blob/93ab54b694b29352ac4a5862cd218a314c4501bd/lean-toolchain)
 - [Mathlib · community mathematics library](https://github.com/leanprover-community/mathlib4/tree/2ed5baebfc9de2acc4ce70a4ec174b5f15dda31f) · `leanprover-community/mathlib4` · [Lean 4.37.0-rc2](https://github.com/leanprover-community/mathlib4/blob/2ed5baebfc9de2acc4ce70a4ec174b5f15dda31f/lean-toolchain)
-- [SQLite bindings for Lean 4](https://github.com/BRonen/sqlite-lean/tree/5b9091e8a3b6043f0f5b5d15f63c3ba6ed5dd547) · `BRonen/sqlite-lean` · [Lean 4.25.1](https://github.com/BRonen/sqlite-lean/blob/5b9091e8a3b6043f0f5b5d15f63c3ba6ed5dd547/lean-toolchain)
+- [SQLite bindings for Lean 4](https://github.com/leanprover/leansqlite/tree/c492dde5ad4e572c638b8c752d7413d9c73253c1) · `leanprover/leansqlite` · [Lean 4.38.0-rc2](https://github.com/leanprover/leansqlite/blob/c492dde5ad4e572c638b8c752d7413d9c73253c1/lean-toolchain)
 - [Tau Ceti · Mathlib extensions](https://github.com/TauCetiProject/TauCeti/tree/fe8ca5bb841a6c8c447853f23f8e96cff7edc983) · `TauCetiProject/TauCeti` · [Lean 4.36.0-rc1](https://github.com/TauCetiProject/TauCeti/blob/fe8ca5bb841a6c8c447853f23f8e96cff7edc983/lean-toolchain)
 
 [↑ Top](#overview)
