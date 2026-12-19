@@ -141,6 +141,38 @@
     "keywords": "large prime gaps 素数大间隙"
   },
   {
+    "areas": ["primes", "zeta"],
+    "repo": "anotb/grh-bridge-lean",
+    "title": "Primes in arithmetic progressions uniformly in the modulus under GRH",
+    "rev": "ab0e8163e21bc233c03754a61094256d8d1bb962",
+    "lean": "4.35.0",
+    "keywords": "GRH arithmetic progressions primes in short intervals Levent Alpöge grh-lean 算术级数 素数 短区间"
+  },
+  {
+    "areas": ["primes", "zeta"],
+    "repo": "Vlado-V/ordinary-chowla",
+    "title": "Ordinary Chowla correlations of all orders from Dirichlet GRH",
+    "rev": "eb022d3b81880c295389e55757edebb56e03eb8d",
+    "lean": "4.35.0",
+    "keywords": "Chowla Liouville correlations GRH grh-lean Levent Alpöge 乔拉猜想 刘维尔函数"
+  },
+  {
+    "areas": ["primes", "zeta"],
+    "repo": "ToukoUrsin/chebyshev-bias",
+    "title": "Chebyshev’s bias from GRH · built on grh-lean",
+    "rev": "f3995eb837e1779b263407de8be5465353ffbbce",
+    "lean": "4.36.0",
+    "keywords": "Chebyshev bias prime races GRH grh-lean Levent Alpöge 切比雪夫偏差 素数竞赛"
+  },
+  {
+    "areas": ["primes", "graph"],
+    "repo": "ToukoUrsin/jmv-expander",
+    "title": "Small primes generate expanders on (ℤ/qℤ)* under GRH · Jao–Miller–Venkatesan",
+    "rev": "23028dbd0f10ace67591a46f9650e7d609a9fd0e",
+    "lean": "4.36.0",
+    "keywords": "expander graphs GRH grh-lean Levent Alpöge 扩展图 小素数"
+  },
+  {
     "areas": ["zeta", "complex"],
     "repo": "anthropics/formal-math",
     "title": "Zeta zeros on the critical line · Alpöge and Furman",
@@ -396,6 +428,14 @@
     "rev": "9327963d4ec14fba49c7b14b004fd00707ffc2e9",
     "lean": "4.33.0-rc1",
     "keywords": "elliptic curve torsion Mazur 椭圆曲线 挠子群"
+  },
+  {
+    "areas": ["modular-forms", "zeta"],
+    "repo": "pachterlab/maass-density",
+    "title": "Harmonic one-level density for Maass forms of level one · review of Alpöge and Miller",
+    "rev": "f02e1af5424a3e35efa02113d1f0b622aae70f68",
+    "lean": "4.30.0-rc2",
+    "keywords": "Maass forms one-level density low-lying zeros Levent Alpöge Miller 马斯形式 一级密度"
   },
   {
     "areas": ["partitions", "modular-forms"],
@@ -1156,6 +1196,32 @@
     ]
   },
   {
+    "areas": ["zeta", "complex"],
+    "repo": "lsernau/grh-lean",
+    "title": "RH and Dirichlet GRH · shortened edition of Levent Alpöge’s Lean development",
+    "rev": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "lean": "4.35.0",
+    "root": "grh",
+    "name": "grh-lean / grh",
+    "keywords": "Riemann hypothesis GRH Dirichlet L-functions Levent Alpöge Sernau Anthropic 黎曼猜想 广义黎曼猜想 精简版"
+  },
+  {
+    "areas": ["zeta", "complex"],
+    "repo": "markprizmic1-source/lindelof-grh-lean",
+    "title": "Lindelöf hypothesis for Dirichlet L-functions from GRH",
+    "rev": "d8f3b6f06e7462ff68f4ef4a4bb251174a681e3c",
+    "lean": "4.36.0",
+    "keywords": "Lindelof Lindelöf GRH Dirichlet L-functions Levent Alpöge 林德勒夫猜想 L函数",
+    "links": [
+      {
+        "title": "GRH implies Lindelöf for Dirichlet L-functions",
+        "decl": "Lindelof.lindeloef_hypothesis_dirichletL_of_GRH",
+        "source": "Solution.lean#L17",
+        "keywords": "Lindelöf GRH 林德勒夫"
+      }
+    ]
+  },
+  {
     "areas": ["diophantine", "birational"],
     "repo": "Deicyde/alpoge-dec14",
     "title": "Zilber–Pink and height bounds · Levent Alpöge et al. (mirror)",
@@ -1200,6 +1266,14 @@
     "title": "Minimization of hypersurfaces",
     "rev": "73b3ecbedc923944b6f87454c40129ee9886a1a8",
     "lean": "4.34.0"
+  },
+  {
+    "areas": ["diophantine", "number-fields"],
+    "repo": "1337isnot1337/alpoge-lean-deobfuscated",
+    "title": "Alpöge–Anonymous–Claude proofs · deobfuscated reading edition",
+    "rev": "8e2ccc599a3c57fd94fcc6dfe50b3b353cc9c50a",
+    "lean": "4.34.1",
+    "keywords": "Levent Alpöge Anonymous Claude abc Vojta Mordell deobfuscated 去混淆 可读版"
   },
   {
     "areas": ["arithmetic", "erdos"],
@@ -1371,5 +1445,13 @@
     "title": "Exponent pairs",
     "rev": "b6152785cc500eb1cb893d6799883d1f5aaff41b",
     "lean": "4.32.0"
+  },
+  {
+    "areas": ["exponential-sums", "zeta"],
+    "repo": "ToukoUrsin/montgomery-vaughan",
+    "title": "Character sums under GRH · Montgomery–Vaughan and Granville–Soundararajan",
+    "rev": "c348fdfd088dea0dd1ca62eeeba4045d86dc668b",
+    "lean": "4.36.0",
+    "keywords": "character sums Polya Vinogradov GRH grh-lean Levent Alpöge 特征和 波利亚 维诺格拉多夫"
   }
 ]

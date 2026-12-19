@@ -11,8 +11,8 @@
 - [Sphere packing and lattices · 球堆积与格](#packings) (6)
 - [Convex bodies and polyhedra · 凸几何与多面体](#convex) (5)
 - [Kakeya and geometric Ramsey theory · 挂谷与几何拉姆齐理论](#incidence) (6)
-- [Topology and homotopy · 拓扑与同伦论](#topology) (12)
-- [Manifolds and differential topology · 流形与微分拓扑](#manifolds) (9)
+- [Topology and homotopy · 拓扑与同伦论](#topology) (13)
+- [Manifolds and differential topology · 流形与微分拓扑](#manifolds) (10)
 
 <a name="euclidean"></a>
 
@@ -81,6 +81,7 @@
 - [Classification of compact surfaces](https://github.com/mccorvie/classification-of-surfaces/tree/e3c7230fe78d7b056a415d9ecae6f77887046b32) · `mccorvie/classification-of-surfaces` · [Lean 4.32.0](https://github.com/mccorvie/classification-of-surfaces/blob/e3c7230fe78d7b056a415d9ecae6f77887046b32/lean-toolchain)
 - [Classification of one-dimensional manifolds](https://github.com/sweeneyde/1mfld/tree/83e961ba28dd8182e7bae844756aba614eb1512e) · `sweeneyde/1mfld` · [Lean 4.33.0](https://github.com/sweeneyde/1mfld/blob/83e961ba28dd8182e7bae844756aba614eb1512e/lean-toolchain)
 - [Condensed mathematics](https://github.com/dagurtomas/LeanCondensed/tree/339ecc99fdc4bdb68ef248c16da0148dce61a639) · `dagurtomas/LeanCondensed` · [Lean 4.34.0-rc2](https://github.com/dagurtomas/LeanCondensed/blob/339ecc99fdc4bdb68ef248c16da0148dce61a639/lean-toolchain)
+- [Exotic 4-sphere · Alpöge’s claimed counterexample to the smooth 4D Poincaré conjecture](https://github.com/manolesc/ExoticFourSphere/tree/5845c7a2c1838138f1b73a862cb7225736977f77) · `manolesc/ExoticFourSphere` · [Lean 4.33.1](https://github.com/manolesc/ExoticFourSphere/blob/5845c7a2c1838138f1b73a862cb7225736977f77/lean-toolchain)
 - [Local compactness of the adele ring](https://github.com/smmercuri/adele-ring_locally-compact/tree/e8e34608c139ee95a1e21d9d24f138524196a2e1) · `smmercuri/adele-ring_locally-compact` · [Lean 4.10.0-rc2](https://github.com/smmercuri/adele-ring_locally-compact/blob/e8e34608c139ee95a1e21d9d24f138524196a2e1/lean-toolchain)
 - [Model categories of topological spaces and simplicial sets](https://github.com/joelriou/topcat-model-category/tree/6c0c356fea469689fe76baeb47ba773460dfacee) · `joelriou/topcat-model-category` · [Lean 4.25.0-rc2](https://github.com/joelriou/topcat-model-category/blob/6c0c356fea469689fe76baeb47ba773460dfacee/lean-toolchain)
 - [Sphere eversion and the h-principle](https://github.com/leanprover-community/sphere-eversion/tree/33ab3d626854a0f0f04ed5772e3102d652e96475) · `leanprover-community/sphere-eversion` · [Lean 4.35.0](https://github.com/leanprover-community/sphere-eversion/blob/33ab3d626854a0f0f04ed5772e3102d652e96475/lean-toolchain)
@@ -98,6 +99,7 @@
 - [Classification of compact surfaces](https://github.com/mccorvie/classification-of-surfaces/tree/e3c7230fe78d7b056a415d9ecae6f77887046b32) · `mccorvie/classification-of-surfaces` · [Lean 4.32.0](https://github.com/mccorvie/classification-of-surfaces/blob/e3c7230fe78d7b056a415d9ecae6f77887046b32/lean-toolchain)
 - [Classification of one-dimensional manifolds](https://github.com/sweeneyde/1mfld/tree/83e961ba28dd8182e7bae844756aba614eb1512e) · `sweeneyde/1mfld` · [Lean 4.33.0](https://github.com/sweeneyde/1mfld/blob/83e961ba28dd8182e7bae844756aba614eb1512e/lean-toolchain)
 - [Differential geometry and Ricci flow](https://github.com/qinz1yang/differential-geometry/tree/260d78bde1734eea2c25ed8b015c254d680f481f) · `qinz1yang/differential-geometry` · [Lean 4.36.0](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/lean-toolchain)
+- [Exotic 4-sphere · Alpöge’s claimed counterexample to the smooth 4D Poincaré conjecture](https://github.com/manolesc/ExoticFourSphere/tree/5845c7a2c1838138f1b73a862cb7225736977f77) · `manolesc/ExoticFourSphere` · [Lean 4.33.1](https://github.com/manolesc/ExoticFourSphere/blob/5845c7a2c1838138f1b73a862cb7225736977f77/lean-toolchain)
 - [Hopf problem · a complex structure on the six-sphere](https://github.com/plby/HopfProblem/tree/9ac8a456b526527837d7082ff775213ca8bc9809) · `plby/HopfProblem` · [Lean 4.33.0](https://github.com/plby/HopfProblem/blob/9ac8a456b526527837d7082ff775213ca8bc9809/lean-toolchain)
 - [Moreira’s version of Sard’s theorem](https://github.com/urkud/SardMoreira/tree/14bc8a1eeaedb14f9ae95e125c95a5eb4f47f8c5) · `urkud/SardMoreira` · [Lean 4.27.0-rc1](https://github.com/urkud/SardMoreira/blob/14bc8a1eeaedb14f9ae95e125c95a5eb4f47f8c5/lean-toolchain)
 - [Sard’s theorem](https://github.com/fpvandoorn/sard/tree/77da83ff581fc9bf8af67e18ba8949cf555cc41c) · `fpvandoorn/sard` · [Lean 4.12.0](https://github.com/fpvandoorn/sard/blob/77da83ff581fc9bf8af67e18ba8949cf555cc41c/lean-toolchain)

@@ -220,6 +220,38 @@
     "lean": "4.35.0-rc3"
   },
   {
+    "areas": ["polynomial"],
+    "repo": "alerad/alpoge-lean",
+    "title": "Alpöge’s counterexample to the Jacobian conjecture · verification and structure theory",
+    "rev": "b8eec94711a9b73151929b78cbd7cb999a008590",
+    "lean": "4.32.0",
+    "keywords": "Jacobian conjecture counterexample Levent Alpöge 雅可比猜想 反例",
+    "links": [
+      {
+        "title": "The map is not injective",
+        "decl": "Alpoge.not_injective",
+        "source": "Alpoge/Basic.lean#L141",
+        "keywords": "injective 单射"
+      }
+    ]
+  },
+  {
+    "areas": ["polynomial"],
+    "repo": "deancureton/jacobian",
+    "title": "Jacobian conjecture counterexample over every field · after Alpöge",
+    "rev": "0d4a9212d874226ad81ce5a926becddfa94e6a88",
+    "lean": "4.33.0-rc1",
+    "keywords": "Jacobian conjecture counterexample all characteristics Levent Alpöge 雅可比猜想 反例 任意特征",
+    "links": [
+      {
+        "title": "Counterexample in every characteristic",
+        "decl": "not_jacobianConjecture_all_char",
+        "source": "Jacobian/Counterexample.lean#L141",
+        "keywords": "Jacobian 雅可比"
+      }
+    ]
+  },
+  {
     "areas": ["linear"],
     "repo": "eric-wieser/lean-matrix-cookbook",
     "title": "Matrix identities and inequalities",

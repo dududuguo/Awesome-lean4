@@ -347,5 +347,15 @@
     "rev": "1b2d0c1e8e06fbabd1c388f2c87238215c8bb0f7",
     "lean": "4.33.1",
     "keywords": "magnetohydrostatic MHD Grad 磁流体静力学"
+  },
+  {
+    "areas": ["fluids", "pde"],
+    "repo": "tristanbuckmaster/navier-stokes",
+    "title": "Unforced Navier–Stokes blow-up · Lean development by Alpöge and Buckmaster",
+    "rev": "ad53419de079eb8f95f60313473374624a348546",
+    "lean": "4.33.1",
+    "root": "lean",
+    "name": "navier-stokes / lean",
+    "keywords": "Navier Stokes finite-time blow-up unforced Levent Alpöge Tristan Buckmaster 纳维-斯托克斯 爆破 无外力"
   }
 ]

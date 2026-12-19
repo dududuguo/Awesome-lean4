@@ -78,6 +78,14 @@
     "keywords": "SMT cvc5 tactic automation 自动化"
   },
   {
+    "areas": ["libraries"],
+    "repo": "BRonen/sqlite-lean",
+    "title": "SQLite bindings for Lean 4",
+    "rev": "5b9091e8a3b6043f0f5b5d15f63c3ba6ed5dd547",
+    "lean": "4.25.1",
+    "keywords": "SQLite sqlite3 database FFI bindings 数据库 绑定"
+  },
+  {
     "areas": ["papers"],
     "repo": "alok/ConvolutedProofs",
     "title": "Alternative proofs of elementary results",
@@ -218,6 +226,38 @@
     ]
   },
   {
+    "areas": ["erdos", "diophantine"],
+    "repo": "max-otc/crx-erdos-782",
+    "title": "Erdős Problem #782 · negative answer via Alpöge’s uniform Bombieri–Lang statement",
+    "rev": "5963ea671c48632623a740ffb9e18551007b6729",
+    "lean": "4.35.0-rc2",
+    "keywords": "Erdos 782 Hilbert cubes squares Levent Alpöge Bombieri Lang 希尔伯特立方 平方数",
+    "links": [
+      {
+        "title": "Squares contain no Hilbert cubes of every dimension",
+        "decl": "Erdos782.not_erdos_782_ii",
+        "source": "Solution.lean#L207",
+        "keywords": "Hilbert cube 平方数"
+      }
+    ]
+  },
+  {
+    "areas": ["erdos", "diophantine"],
+    "repo": "max-otc/crx-erdos-885",
+    "title": "Erdős Problem #885 · negative answer via Alpöge’s uniform Bombieri–Lang statement",
+    "rev": "ca54c7ea50fbadb27f6ada2d808367d736ee0b03",
+    "lean": "4.35.0-rc2",
+    "keywords": "Erdos 885 divisor differences Levent Alpöge Bombieri Lang 因子差",
+    "links": [
+      {
+        "title": "Common factor differences are bounded",
+        "decl": "Erdos885.not_erdos_885",
+        "source": "Solution.lean#L65",
+        "keywords": "divisor 因子"
+      }
+    ]
+  },
+  {
     "areas": ["competitions"],
     "repo": "1a776/IMO-",
     "title": "International Mathematical Olympiad problems",
@@ -321,5 +361,13 @@
     "lean": "4.24.0",
     "kind": "benchmark",
     "keywords": "combinatorics benchmark 组合 基准"
+  },
+  {
+    "areas": ["benchmarks", "diophantine"],
+    "repo": "TWildberger/alpoge-fc-bridges",
+    "title": "Bridges from the Alpöge–Anonymous–Claude statements to Formal Conjectures",
+    "rev": "9f3f637c26b9da9335105cc31890b44a1bc124fe",
+    "lean": "4.34.1",
+    "keywords": "formal-conjectures Fermat Catalan ERH Artin primitive roots Levent Alpöge 费马 卡塔兰 原根"
   }
 ]

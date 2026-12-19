@@ -9,7 +9,7 @@
 
 - [Group theory · 群论](#groups) (16)
 - [Rings and fields · 环与域](#rings) (12)
-- [Polynomials and computational algebra · 多项式与计算代数](#polynomial) (15)
+- [Polynomials and computational algebra · 多项式与计算代数](#polynomial) (17)
 - [Linear algebra and tensors · 线性代数与张量](#linear) (9)
 - [Lie theory and representations · 李代数与表示论](#lie) (5)
 - [Cluster algebras · 簇代数](#cluster) (2)
@@ -65,11 +65,15 @@
 
 ## Polynomials and computational algebra · 多项式与计算代数
 
+- [Alpöge’s counterexample to the Jacobian conjecture · verification and structure theory](https://github.com/alerad/alpoge-lean/tree/b8eec94711a9b73151929b78cbd7cb999a008590) · `alerad/alpoge-lean` · [Lean 4.32.0](https://github.com/alerad/alpoge-lean/blob/b8eec94711a9b73151929b78cbd7cb999a008590/lean-toolchain)
+  - [The map is not injective](https://github.com/alerad/alpoge-lean/blob/b8eec94711a9b73151929b78cbd7cb999a008590/Alpoge/Basic.lean#L141)
 - [Computable polynomials](https://github.com/Verified-zkEVM/CompPoly/tree/ab99722d732540d50314d07589c202266ed0b845) · `Verified-zkEVM/CompPoly` · [Lean 4.36.0](https://github.com/Verified-zkEVM/CompPoly/blob/ab99722d732540d50314d07589c202266ed0b845/lean-toolchain)
 - [Computational algebra](https://github.com/leanprover/hex/tree/d3dc6a9eb4c4bb03bbed7c2a716425d7261e83a3) · `leanprover/hex` · [Lean 4.37.0-rc2](https://github.com/leanprover/hex/blob/d3dc6a9eb4c4bb03bbed7c2a716425d7261e83a3/lean-toolchain)
 - [Dixmier to Jacobian implication](https://github.com/zblore/fc-dixmier-jacobian/tree/14d09da17dc21fa0a5532b3153ef50a3b87fe4a8) · `zblore/fc-dixmier-jacobian` · [Lean 4.35.0-rc3](https://github.com/zblore/fc-dixmier-jacobian/blob/14d09da17dc21fa0a5532b3153ef50a3b87fe4a8/lean-toolchain)
 - [From the Jacobian conjecture to the Poisson conjecture](https://github.com/zblore/fc-jacobian-poisson/tree/e395ab52d16b1c26b354daecf0c62b361f01c7a8) · `zblore/fc-jacobian-poisson` · [Lean 4.35.0-rc3](https://github.com/zblore/fc-jacobian-poisson/blob/e395ab52d16b1c26b354daecf0c62b361f01c7a8/lean-toolchain)
 - [Gröbner bases](https://github.com/WuProver/groebner_proj/tree/5ae0d42ebd6d9abd129c19c1e3720418eb590246) · `WuProver/groebner_proj` · [Lean 4.34.1](https://github.com/WuProver/groebner_proj/blob/5ae0d42ebd6d9abd129c19c1e3720418eb590246/lean-toolchain)
+- [Jacobian conjecture counterexample over every field · after Alpöge](https://github.com/deancureton/jacobian/tree/0d4a9212d874226ad81ce5a926becddfa94e6a88) · `deancureton/jacobian` · [Lean 4.33.0-rc1](https://github.com/deancureton/jacobian/blob/0d4a9212d874226ad81ce5a926becddfa94e6a88/lean-toolchain)
+  - [Counterexample in every characteristic](https://github.com/deancureton/jacobian/blob/0d4a9212d874226ad81ce5a926becddfa94e6a88/Jacobian/Counterexample.lean#L141)
 - [LLL lattice reduction](https://github.com/leanprover/hex-lll/tree/ca30af2c6d5d846327a66268b8258b780dde5a91) · `leanprover/hex-lll` · [Lean 4.34.0-rc2](https://github.com/leanprover/hex-lll/blob/ca30af2c6d5d846327a66268b8258b780dde5a91/lean-toolchain)
 - [Monomial orders and polynomial arithmetic](https://github.com/WuProver/MonomialOrderedPolynomial/tree/395c5f73357e6f8a377c97108ae8eb2123c4bfe1) · `WuProver/MonomialOrderedPolynomial` · [Lean 4.29.0-rc8](https://github.com/WuProver/MonomialOrderedPolynomial/blob/395c5f73357e6f8a377c97108ae8eb2123c4bfe1/lean-toolchain)
 - [Syzygies of numerical semigroups](https://github.com/AxiomMath/fel-polynomial/tree/0d2b549fc6c999c22628b37d4c5fca05ab5baa8d) · `AxiomMath/fel-polynomial` · [Lean 4.34.0-rc2](https://github.com/AxiomMath/fel-polynomial/blob/0d2b549fc6c999c22628b37d4c5fca05ab5baa8d/lean-toolchain)

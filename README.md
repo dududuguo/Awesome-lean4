@@ -5,7 +5,7 @@
 
 **Browse Lean 4 libraries, benchmarks and formal proofs by [subject](#subjects).** Each entry links to a source snapshot and its Lean version. [Search by keyword or version](docs/usage.md#catalog) or [see how proofs use lemmas](docs/examples.md).
 
-**484** projects · **465** repositories · **85** research areas · **128** declaration links · **26** usage examples · **27** Lean MCP servers
+**501** projects · **482** repositories · **85** research areas · **133** declaration links · **26** usage examples · **27** Lean MCP servers
 
 A repository can contain several Lean projects. The [catalog](catalog.json) counts each project directory once, even when it appears under several subjects.
 

@@ -335,5 +335,13 @@
     "rev": "91b1ddf000c7028bc42ae6102eba0e2042eb37ff",
     "lean": "4.34.1",
     "keywords": "Calabi Yau Monge–Ampère Kähler 卡拉比猜想"
+  },
+  {
+    "areas": ["manifolds", "topology"],
+    "repo": "manolesc/ExoticFourSphere",
+    "title": "Exotic 4-sphere · Alpöge’s claimed counterexample to the smooth 4D Poincaré conjecture",
+    "rev": "5845c7a2c1838138f1b73a862cb7225736977f77",
+    "lean": "4.33.1",
+    "keywords": "smooth Poincaré conjecture dimension four exotic sphere monopoles Levent Alpöge 光滑庞加莱猜想 怪球"
   }
 ]
