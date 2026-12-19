@@ -154,6 +154,8 @@ def highlight_lines(lang, date, groups):
     for key, label in (("libraries", "个库与自动化工具" if zh else "libraries and automation tools"),
                        ("benchmarks", "个基准题集" if zh else "benchmarks")):
         items = groups[key]
+        if not items:
+            continue
         links = " · ".join(f"[{name}]({p['url']})" for p, name in items)
         yield f"- **[{len(items)} {label}](docs/collections.md#{key})** · {links}"
 

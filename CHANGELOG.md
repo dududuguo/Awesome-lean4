@@ -1,5 +1,10 @@
 # Changelog · 更新日志
 
+## 2026-12-20
+
+- 新增 17 个仓库：官方 SQLite 绑定 [leansqlite](docs/collections.md#libraries)，以及 16 个围绕 Levent Alpöge 发布内容的 Lean 项目，包括黎曼猜想与狄利克雷 GRH 的精简版、12 月证明的去混淆可读版、[无外力 Navier–Stokes 爆破](docs/analysis.md#fluids)、[怪 4 维球](docs/geometry.md#manifolds)、两个[雅可比猜想反例](docs/algebra.md#polynomial)的形式化，以及基于 Lean 版 GRH 证明或 12 月命题的[后续结果](docs/number-theory.md#zeta)和 [Erdős 问题](docs/collections.md#erdos)。
+- 新增 5 个声明链接。中英文首页的新增栏目改为本批仓库，没有新增基准题集时不再显示该行。
+
 ## 2026-12-16
 
 - 补入[圈双覆盖](docs/combinatorics.md#graph)、[Walsh 随机积分](docs/probability.md#processes)和 [TorchLean](docs/learning.md#networks)，新增 5 个声明链接和 3 个[调用示例](docs/examples.md)。
