@@ -306,6 +306,86 @@
     "links": []
   },
   {
+    "project": "grh-bridge-lean",
+    "title": "Primes in arithmetic progressions uniformly in the modulus under GRH",
+    "topic": "Number theory",
+    "areas": [
+      "primes",
+      "zeta"
+    ],
+    "category": "number-theory",
+    "owner": "anotb",
+    "repo": "https://github.com/anotb/grh-bridge-lean",
+    "root": "",
+    "rev": "ab0e8163e21bc233c03754a61094256d8d1bb962",
+    "kind": "project",
+    "lean": "4.35.0",
+    "url": "https://github.com/anotb/grh-bridge-lean/tree/ab0e8163e21bc233c03754a61094256d8d1bb962",
+    "toolchain": "https://github.com/anotb/grh-bridge-lean/blob/ab0e8163e21bc233c03754a61094256d8d1bb962/lean-toolchain",
+    "keywords": "GRH arithmetic progressions primes in short intervals Levent Alpöge grh-lean 算术级数 素数 短区间",
+    "links": []
+  },
+  {
+    "project": "ordinary-chowla",
+    "title": "Ordinary Chowla correlations of all orders from Dirichlet GRH",
+    "topic": "Number theory",
+    "areas": [
+      "primes",
+      "zeta"
+    ],
+    "category": "number-theory",
+    "owner": "Vlado-V",
+    "repo": "https://github.com/Vlado-V/ordinary-chowla",
+    "root": "",
+    "rev": "eb022d3b81880c295389e55757edebb56e03eb8d",
+    "kind": "project",
+    "lean": "4.35.0",
+    "url": "https://github.com/Vlado-V/ordinary-chowla/tree/eb022d3b81880c295389e55757edebb56e03eb8d",
+    "toolchain": "https://github.com/Vlado-V/ordinary-chowla/blob/eb022d3b81880c295389e55757edebb56e03eb8d/lean-toolchain",
+    "keywords": "Chowla Liouville correlations GRH grh-lean Levent Alpöge 乔拉猜想 刘维尔函数",
+    "links": []
+  },
+  {
+    "project": "chebyshev-bias",
+    "title": "Chebyshev’s bias from GRH · built on grh-lean",
+    "topic": "Number theory",
+    "areas": [
+      "primes",
+      "zeta"
+    ],
+    "category": "number-theory",
+    "owner": "ToukoUrsin",
+    "repo": "https://github.com/ToukoUrsin/chebyshev-bias",
+    "root": "",
+    "rev": "f3995eb837e1779b263407de8be5465353ffbbce",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/ToukoUrsin/chebyshev-bias/tree/f3995eb837e1779b263407de8be5465353ffbbce",
+    "toolchain": "https://github.com/ToukoUrsin/chebyshev-bias/blob/f3995eb837e1779b263407de8be5465353ffbbce/lean-toolchain",
+    "keywords": "Chebyshev bias prime races GRH grh-lean Levent Alpöge 切比雪夫偏差 素数竞赛",
+    "links": []
+  },
+  {
+    "project": "jmv-expander",
+    "title": "Small primes generate expanders on (ℤ/qℤ)* under GRH · Jao–Miller–Venkatesan",
+    "topic": "Number theory",
+    "areas": [
+      "primes",
+      "graph"
+    ],
+    "category": "number-theory",
+    "owner": "ToukoUrsin",
+    "repo": "https://github.com/ToukoUrsin/jmv-expander",
+    "root": "",
+    "rev": "23028dbd0f10ace67591a46f9650e7d609a9fd0e",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/ToukoUrsin/jmv-expander/tree/23028dbd0f10ace67591a46f9650e7d609a9fd0e",
+    "toolchain": "https://github.com/ToukoUrsin/jmv-expander/blob/23028dbd0f10ace67591a46f9650e7d609a9fd0e/lean-toolchain",
+    "keywords": "expander graphs GRH grh-lean Levent Alpöge 扩展图 小素数",
+    "links": []
+  },
+  {
     "project": "formal-math / zeta23",
     "title": "Zeta zeros on the critical line · Alpöge and Furman",
     "topic": "Number theory",
@@ -868,6 +948,26 @@
     "url": "https://github.com/Vilin97/MazurTheorem/tree/9327963d4ec14fba49c7b14b004fd00707ffc2e9",
     "toolchain": "https://github.com/Vilin97/MazurTheorem/blob/9327963d4ec14fba49c7b14b004fd00707ffc2e9/lean-toolchain",
     "keywords": "elliptic curve torsion Mazur 椭圆曲线 挠子群",
+    "links": []
+  },
+  {
+    "project": "maass-density",
+    "title": "Harmonic one-level density for Maass forms of level one · review of Alpöge and Miller",
+    "topic": "Number theory",
+    "areas": [
+      "modular-forms",
+      "zeta"
+    ],
+    "category": "number-theory",
+    "owner": "pachterlab",
+    "repo": "https://github.com/pachterlab/maass-density",
+    "root": "",
+    "rev": "f02e1af5424a3e35efa02113d1f0b622aae70f68",
+    "kind": "project",
+    "lean": "4.30.0-rc2",
+    "url": "https://github.com/pachterlab/maass-density/tree/f02e1af5424a3e35efa02113d1f0b622aae70f68",
+    "toolchain": "https://github.com/pachterlab/maass-density/blob/f02e1af5424a3e35efa02113d1f0b622aae70f68/lean-toolchain",
+    "keywords": "Maass forms one-level density low-lying zeros Levent Alpöge Miller 马斯形式 一级密度",
     "links": []
   },
   {
@@ -2218,6 +2318,57 @@
     ]
   },
   {
+    "project": "grh-lean / grh",
+    "title": "RH and Dirichlet GRH · shortened edition of Levent Alpöge’s Lean development",
+    "topic": "Number theory",
+    "areas": [
+      "zeta",
+      "complex"
+    ],
+    "category": "number-theory",
+    "owner": "lsernau",
+    "repo": "https://github.com/lsernau/grh-lean",
+    "root": "grh",
+    "rev": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "kind": "project",
+    "lean": "4.35.0",
+    "url": "https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207/grh",
+    "toolchain": "https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/lean-toolchain",
+    "keywords": "Riemann hypothesis GRH Dirichlet L-functions Levent Alpöge Sernau Anthropic 黎曼猜想 广义黎曼猜想 精简版",
+    "links": []
+  },
+  {
+    "project": "lindelof-grh-lean",
+    "title": "Lindelöf hypothesis for Dirichlet L-functions from GRH",
+    "topic": "Number theory",
+    "areas": [
+      "zeta",
+      "complex"
+    ],
+    "category": "number-theory",
+    "owner": "markprizmic1-source",
+    "repo": "https://github.com/markprizmic1-source/lindelof-grh-lean",
+    "root": "",
+    "rev": "d8f3b6f06e7462ff68f4ef4a4bb251174a681e3c",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/markprizmic1-source/lindelof-grh-lean/tree/d8f3b6f06e7462ff68f4ef4a4bb251174a681e3c",
+    "toolchain": "https://github.com/markprizmic1-source/lindelof-grh-lean/blob/d8f3b6f06e7462ff68f4ef4a4bb251174a681e3c/lean-toolchain",
+    "keywords": "Lindelof Lindelöf GRH Dirichlet L-functions Levent Alpöge 林德勒夫猜想 L函数",
+    "links": [
+      {
+        "title": "GRH implies Lindelöf for Dirichlet L-functions",
+        "decl": "Lindelof.lindeloef_hypothesis_dirichletL_of_GRH",
+        "areas": [
+          "zeta",
+          "complex"
+        ],
+        "keywords": "Lindelöf GRH 林德勒夫",
+        "url": "https://github.com/markprizmic1-source/lindelof-grh-lean/blob/d8f3b6f06e7462ff68f4ef4a4bb251174a681e3c/Solution.lean#L17"
+      }
+    ]
+  },
+  {
     "project": "alpoge-dec14 / project-zilber-pink",
     "title": "Zilber–Pink and height bounds · Levent Alpöge et al. (mirror)",
     "topic": "Number theory",
@@ -2313,6 +2464,26 @@
     "url": "https://github.com/MichaelStollBayreuth/Weights/tree/73b3ecbedc923944b6f87454c40129ee9886a1a8",
     "toolchain": "https://github.com/MichaelStollBayreuth/Weights/blob/73b3ecbedc923944b6f87454c40129ee9886a1a8/lean-toolchain",
     "keywords": "",
+    "links": []
+  },
+  {
+    "project": "alpoge-lean-deobfuscated",
+    "title": "Alpöge–Anonymous–Claude proofs · deobfuscated reading edition",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine",
+      "number-fields"
+    ],
+    "category": "number-theory",
+    "owner": "1337isnot1337",
+    "repo": "https://github.com/1337isnot1337/alpoge-lean-deobfuscated",
+    "root": "",
+    "rev": "8e2ccc599a3c57fd94fcc6dfe50b3b353cc9c50a",
+    "kind": "project",
+    "lean": "4.34.1",
+    "url": "https://github.com/1337isnot1337/alpoge-lean-deobfuscated/tree/8e2ccc599a3c57fd94fcc6dfe50b3b353cc9c50a",
+    "toolchain": "https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/8e2ccc599a3c57fd94fcc6dfe50b3b353cc9c50a/lean-toolchain",
+    "keywords": "Levent Alpöge Anonymous Claude abc Vojta Mordell deobfuscated 去混淆 可读版",
     "links": []
   },
   {
@@ -2713,6 +2884,26 @@
     "url": "https://github.com/teorth/expdb/tree/b6152785cc500eb1cb893d6799883d1f5aaff41b",
     "toolchain": "https://github.com/teorth/expdb/blob/b6152785cc500eb1cb893d6799883d1f5aaff41b/lean-toolchain",
     "keywords": "",
+    "links": []
+  },
+  {
+    "project": "montgomery-vaughan",
+    "title": "Character sums under GRH · Montgomery–Vaughan and Granville–Soundararajan",
+    "topic": "Number theory",
+    "areas": [
+      "exponential-sums",
+      "zeta"
+    ],
+    "category": "number-theory",
+    "owner": "ToukoUrsin",
+    "repo": "https://github.com/ToukoUrsin/montgomery-vaughan",
+    "root": "",
+    "rev": "c348fdfd088dea0dd1ca62eeeba4045d86dc668b",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/ToukoUrsin/montgomery-vaughan/tree/c348fdfd088dea0dd1ca62eeeba4045d86dc668b",
+    "toolchain": "https://github.com/ToukoUrsin/montgomery-vaughan/blob/c348fdfd088dea0dd1ca62eeeba4045d86dc668b/lean-toolchain",
+    "keywords": "character sums Polya Vinogradov GRH grh-lean Levent Alpöge 特征和 波利亚 维诺格拉多夫",
     "links": []
   },
   {
@@ -3277,6 +3468,64 @@
     "toolchain": "https://github.com/zblore/fc-jacobian-poisson/blob/e395ab52d16b1c26b354daecf0c62b361f01c7a8/lean-toolchain",
     "keywords": "",
     "links": []
+  },
+  {
+    "project": "alpoge-lean",
+    "title": "Alpöge’s counterexample to the Jacobian conjecture · verification and structure theory",
+    "topic": "Algebra and algebraic geometry",
+    "areas": [
+      "polynomial"
+    ],
+    "category": "algebra",
+    "owner": "alerad",
+    "repo": "https://github.com/alerad/alpoge-lean",
+    "root": "",
+    "rev": "b8eec94711a9b73151929b78cbd7cb999a008590",
+    "kind": "project",
+    "lean": "4.32.0",
+    "url": "https://github.com/alerad/alpoge-lean/tree/b8eec94711a9b73151929b78cbd7cb999a008590",
+    "toolchain": "https://github.com/alerad/alpoge-lean/blob/b8eec94711a9b73151929b78cbd7cb999a008590/lean-toolchain",
+    "keywords": "Jacobian conjecture counterexample Levent Alpöge 雅可比猜想 反例",
+    "links": [
+      {
+        "title": "The map is not injective",
+        "decl": "Alpoge.not_injective",
+        "areas": [
+          "polynomial"
+        ],
+        "keywords": "injective 单射",
+        "url": "https://github.com/alerad/alpoge-lean/blob/b8eec94711a9b73151929b78cbd7cb999a008590/Alpoge/Basic.lean#L141"
+      }
+    ]
+  },
+  {
+    "project": "jacobian",
+    "title": "Jacobian conjecture counterexample over every field · after Alpöge",
+    "topic": "Algebra and algebraic geometry",
+    "areas": [
+      "polynomial"
+    ],
+    "category": "algebra",
+    "owner": "deancureton",
+    "repo": "https://github.com/deancureton/jacobian",
+    "root": "",
+    "rev": "0d4a9212d874226ad81ce5a926becddfa94e6a88",
+    "kind": "project",
+    "lean": "4.33.0-rc1",
+    "url": "https://github.com/deancureton/jacobian/tree/0d4a9212d874226ad81ce5a926becddfa94e6a88",
+    "toolchain": "https://github.com/deancureton/jacobian/blob/0d4a9212d874226ad81ce5a926becddfa94e6a88/lean-toolchain",
+    "keywords": "Jacobian conjecture counterexample all characteristics Levent Alpöge 雅可比猜想 反例 任意特征",
+    "links": [
+      {
+        "title": "Counterexample in every characteristic",
+        "decl": "not_jacobianConjecture_all_char",
+        "areas": [
+          "polynomial"
+        ],
+        "keywords": "Jacobian 雅可比",
+        "url": "https://github.com/deancureton/jacobian/blob/0d4a9212d874226ad81ce5a926becddfa94e6a88/Jacobian/Counterexample.lean#L141"
+      }
+    ]
   },
   {
     "project": "lean-matrix-cookbook",
@@ -4496,6 +4745,26 @@
     "url": "https://github.com/lukasliehr/Grad-Conjecture/tree/1b2d0c1e8e06fbabd1c388f2c87238215c8bb0f7",
     "toolchain": "https://github.com/lukasliehr/Grad-Conjecture/blob/1b2d0c1e8e06fbabd1c388f2c87238215c8bb0f7/lean-toolchain",
     "keywords": "magnetohydrostatic MHD Grad 磁流体静力学",
+    "links": []
+  },
+  {
+    "project": "navier-stokes / lean",
+    "title": "Unforced Navier–Stokes blow-up · Lean development by Alpöge and Buckmaster",
+    "topic": "Analysis and PDEs",
+    "areas": [
+      "fluids",
+      "pde"
+    ],
+    "category": "analysis",
+    "owner": "tristanbuckmaster",
+    "repo": "https://github.com/tristanbuckmaster/navier-stokes",
+    "root": "lean",
+    "rev": "ad53419de079eb8f95f60313473374624a348546",
+    "kind": "project",
+    "lean": "4.33.1",
+    "url": "https://github.com/tristanbuckmaster/navier-stokes/tree/ad53419de079eb8f95f60313473374624a348546/lean",
+    "toolchain": "https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/lean/lean-toolchain",
+    "keywords": "Navier Stokes finite-time blow-up unforced Levent Alpöge Tristan Buckmaster 纳维-斯托克斯 爆破 无外力",
     "links": []
   },
   {
@@ -6606,6 +6875,26 @@
     "url": "https://github.com/wxkj99/calabi-yau/tree/91b1ddf000c7028bc42ae6102eba0e2042eb37ff",
     "toolchain": "https://github.com/wxkj99/calabi-yau/blob/91b1ddf000c7028bc42ae6102eba0e2042eb37ff/lean-toolchain",
     "keywords": "Calabi Yau Monge–Ampère Kähler 卡拉比猜想",
+    "links": []
+  },
+  {
+    "project": "ExoticFourSphere",
+    "title": "Exotic 4-sphere · Alpöge’s claimed counterexample to the smooth 4D Poincaré conjecture",
+    "topic": "Geometry and topology",
+    "areas": [
+      "manifolds",
+      "topology"
+    ],
+    "category": "geometry",
+    "owner": "manolesc",
+    "repo": "https://github.com/manolesc/ExoticFourSphere",
+    "root": "",
+    "rev": "5845c7a2c1838138f1b73a862cb7225736977f77",
+    "kind": "project",
+    "lean": "4.33.1",
+    "url": "https://github.com/manolesc/ExoticFourSphere/tree/5845c7a2c1838138f1b73a862cb7225736977f77",
+    "toolchain": "https://github.com/manolesc/ExoticFourSphere/blob/5845c7a2c1838138f1b73a862cb7225736977f77/lean-toolchain",
+    "keywords": "smooth Poincaré conjecture dimension four exotic sphere monopoles Levent Alpöge 光滑庞加莱猜想 怪球",
     "links": []
   },
   {
@@ -10457,6 +10746,25 @@
     "links": []
   },
   {
+    "project": "leansqlite",
+    "title": "SQLite bindings for Lean 4",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "libraries"
+    ],
+    "category": "collections",
+    "owner": "leanprover",
+    "repo": "https://github.com/leanprover/leansqlite",
+    "root": "",
+    "rev": "c492dde5ad4e572c638b8c752d7413d9c73253c1",
+    "kind": "project",
+    "lean": "4.38.0-rc2",
+    "url": "https://github.com/leanprover/leansqlite/tree/c492dde5ad4e572c638b8c752d7413d9c73253c1",
+    "toolchain": "https://github.com/leanprover/leansqlite/blob/c492dde5ad4e572c638b8c752d7413d9c73253c1/lean-toolchain",
+    "keywords": "SQLite sqlite3 database FFI bindings prepared statements 数据库 绑定",
+    "links": []
+  },
+  {
     "project": "ConvolutedProofs",
     "title": "Alternative proofs of elementary results",
     "topic": "Libraries and problem sets",
@@ -10700,6 +11008,68 @@
         ],
         "keywords": "Gallai 埃尔德什 反例",
         "url": "https://github.com/AxiomMath/erdos-public/blob/3ccf48c78b9df4aa26e1b2f90058bdd3f61da1ab/Erdos/Erdos209/solution.lean#L1191"
+      }
+    ]
+  },
+  {
+    "project": "crx-erdos-782",
+    "title": "Erdős Problem #782 · negative answer via Alpöge’s uniform Bombieri–Lang statement",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "erdos",
+      "diophantine"
+    ],
+    "category": "collections",
+    "owner": "max-otc",
+    "repo": "https://github.com/max-otc/crx-erdos-782",
+    "root": "",
+    "rev": "5963ea671c48632623a740ffb9e18551007b6729",
+    "kind": "project",
+    "lean": "4.35.0-rc2",
+    "url": "https://github.com/max-otc/crx-erdos-782/tree/5963ea671c48632623a740ffb9e18551007b6729",
+    "toolchain": "https://github.com/max-otc/crx-erdos-782/blob/5963ea671c48632623a740ffb9e18551007b6729/lean-toolchain",
+    "keywords": "Erdos 782 Hilbert cubes squares Levent Alpöge Bombieri Lang 希尔伯特立方 平方数",
+    "links": [
+      {
+        "title": "Squares contain no Hilbert cubes of every dimension",
+        "decl": "Erdos782.not_erdos_782_ii",
+        "areas": [
+          "erdos",
+          "diophantine"
+        ],
+        "keywords": "Hilbert cube 平方数",
+        "url": "https://github.com/max-otc/crx-erdos-782/blob/5963ea671c48632623a740ffb9e18551007b6729/Solution.lean#L207"
+      }
+    ]
+  },
+  {
+    "project": "crx-erdos-885",
+    "title": "Erdős Problem #885 · negative answer via Alpöge’s uniform Bombieri–Lang statement",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "erdos",
+      "diophantine"
+    ],
+    "category": "collections",
+    "owner": "max-otc",
+    "repo": "https://github.com/max-otc/crx-erdos-885",
+    "root": "",
+    "rev": "ca54c7ea50fbadb27f6ada2d808367d736ee0b03",
+    "kind": "project",
+    "lean": "4.35.0-rc2",
+    "url": "https://github.com/max-otc/crx-erdos-885/tree/ca54c7ea50fbadb27f6ada2d808367d736ee0b03",
+    "toolchain": "https://github.com/max-otc/crx-erdos-885/blob/ca54c7ea50fbadb27f6ada2d808367d736ee0b03/lean-toolchain",
+    "keywords": "Erdos 885 divisor differences Levent Alpöge Bombieri Lang 因子差",
+    "links": [
+      {
+        "title": "Common factor differences are bounded",
+        "decl": "Erdos885.not_erdos_885",
+        "areas": [
+          "erdos",
+          "diophantine"
+        ],
+        "keywords": "divisor 因子",
+        "url": "https://github.com/max-otc/crx-erdos-885/blob/ca54c7ea50fbadb27f6ada2d808367d736ee0b03/Solution.lean#L65"
       }
     ]
   },
@@ -10953,6 +11323,26 @@
     "url": "https://github.com/MoonshotAI/CombiBench/tree/c67e4213597b1477351d9ef5ca37fb622084cc78/lean",
     "toolchain": "https://github.com/MoonshotAI/CombiBench/blob/c67e4213597b1477351d9ef5ca37fb622084cc78/lean/lean-toolchain",
     "keywords": "combinatorics benchmark 组合 基准",
+    "links": []
+  },
+  {
+    "project": "alpoge-fc-bridges",
+    "title": "Bridges from the Alpöge–Anonymous–Claude statements to Formal Conjectures",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "benchmarks",
+      "diophantine"
+    ],
+    "category": "collections",
+    "owner": "TWildberger",
+    "repo": "https://github.com/TWildberger/alpoge-fc-bridges",
+    "root": "",
+    "rev": "9f3f637c26b9da9335105cc31890b44a1bc124fe",
+    "kind": "project",
+    "lean": "4.34.1",
+    "url": "https://github.com/TWildberger/alpoge-fc-bridges/tree/9f3f637c26b9da9335105cc31890b44a1bc124fe",
+    "toolchain": "https://github.com/TWildberger/alpoge-fc-bridges/blob/9f3f637c26b9da9335105cc31890b44a1bc124fe/lean-toolchain",
+    "keywords": "formal-conjectures Fermat Catalan ERH Artin primitive roots Levent Alpöge 费马 卡塔兰 原根",
     "links": []
   }
 ]

@@ -8,13 +8,13 @@
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/analysis.json](../data/analysis.json)
 
 - [Real analysis and calculus · 实分析与微积分](#real) (7)
-- [Complex analysis and series · 复分析与级数](#complex) (18)
+- [Complex analysis and series · 复分析与级数](#complex) (20)
 - [Fourier analysis and inequalities · 傅里叶分析与调和分析](#fourier) (9)
 - [Functional analysis and operators · 泛函分析与算子理论](#operators) (5)
 - [Measure and ergodic theory · 测度与遍历理论](#measure) (7)
 - [Interpolation and approximation · 插值与逼近](#interpolation) (2)
-- [PDEs and regularity · 偏微分方程与正则性](#pde) (12)
-- [Navier–Stokes and Euler · 流体力学与纳维–斯托克斯方程](#fluids) (4)
+- [PDEs and regularity · 偏微分方程与正则性](#pde) (13)
+- [Navier–Stokes and Euler · 流体力学与纳维–斯托克斯方程](#fluids) (5)
 
 <a name="real"></a>
 
@@ -46,11 +46,14 @@
 - [Extended Riemann hypothesis, Artin holomorphy and Dedekind zeta quotients · Levent Alpöge et al. (mirror)](https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros) · `Deicyde/alpoge-dec14` · [Lean 4.34.1](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/lean-toolchain)
   - [Artin holomorphy](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/ArtinHolomorphyProved.lean#L4) · [Dedekind zeta quotient](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/DedekindConjectureProvedC.lean#L8) · [Dedekind zeta for a compositum](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/DedekindConjectureProvedE.lean#L87) · [Extended Riemann hypothesis for Dedekind zeta](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-zeros/src/Statements/ExtendedRiemannHypothesisProvedB.lean#L10)
 - [Jensen polynomials for Riemann and Dedekind zeta functions](https://github.com/AxiomMath/RiemannJensen/tree/99f4e82d63ea2decb9a671d7e49595b7f79dcee6) · `AxiomMath/RiemannJensen` · [Lean 4.36.0](https://github.com/AxiomMath/RiemannJensen/blob/99f4e82d63ea2decb9a671d7e49595b7f79dcee6/lean-toolchain)
+- [Lindelöf hypothesis for Dirichlet L-functions from GRH](https://github.com/markprizmic1-source/lindelof-grh-lean/tree/d8f3b6f06e7462ff68f4ef4a4bb251174a681e3c) · `markprizmic1-source/lindelof-grh-lean` · [Lean 4.36.0](https://github.com/markprizmic1-source/lindelof-grh-lean/blob/d8f3b6f06e7462ff68f4ef4a4bb251174a681e3c/lean-toolchain)
+  - [GRH implies Lindelöf for Dirichlet L-functions](https://github.com/markprizmic1-source/lindelof-grh-lean/blob/d8f3b6f06e7462ff68f4ef4a4bb251174a681e3c/Solution.lean#L17)
 - [Local complex analytic geometry and the Nullstellensatz](https://github.com/BochaoKong/nullstellensatz/tree/029697242294aea7989bf5d391199696a43490df) · `BochaoKong/nullstellensatz` · [Lean 4.32.0](https://github.com/BochaoKong/nullstellensatz/blob/029697242294aea7989bf5d391199696a43490df/lean-toolchain)
 - [Prime number theorem and analytic number theory](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/471f10c8164d59ed782680c5cd5d884e632e43c9) · `AlexKontorovich/PrimeNumberTheoremAnd` · [Lean 4.36.0](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/471f10c8164d59ed782680c5cd5d884e632e43c9/lean-toolchain)
   - [Borel–Carathéodory bound](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/471f10c8164d59ed782680c5cd5d884e632e43c9/PrimeNumberTheoremAnd/StrongPNT.lean#L106) ([Use / 用法](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/471f10c8164d59ed782680c5cd5d884e632e43c9/PrimeNumberTheoremAnd/StrongPNT.lean#L194))
 - [RH and Dirichlet GRH · mirror of Levent Alpöge’s November 2026 release](https://github.com/tamnd/riemann-lean/tree/54f24d40f22dda515b978dfacfb3164991d30317/lean) · `tamnd/riemann-lean` · [Lean 4.33.1](https://github.com/tamnd/riemann-lean/blob/54f24d40f22dda515b978dfacfb3164991d30317/lean/lean-toolchain)
   - [RH declaration · release mirror](https://github.com/tamnd/riemann-lean/blob/54f24d40f22dda515b978dfacfb3164991d30317/lean/src/Main.lean#L4)
+- [RH and Dirichlet GRH · shortened edition of Levent Alpöge’s Lean development](https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207/grh) · `lsernau/grh-lean` · [Lean 4.35.0](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/lean-toolchain)
 - [Riemann hypothesis and Dirichlet GRH · community adaptation of Levent Alpöge’s work](https://github.com/leanprover-community/riemann-hypothesis/tree/5b1449801724868df8f2f0d652a040ebc48421c8) · `leanprover-community/riemann-hypothesis` · [Lean 4.37.0-rc1](https://github.com/leanprover-community/riemann-hypothesis/blob/5b1449801724868df8f2f0d652a040ebc48421c8/lean-toolchain)
   - [RH declaration · community version](https://github.com/leanprover-community/riemann-hypothesis/blob/5b1449801724868df8f2f0d652a040ebc48421c8/src/Main.lean#L9) · [Dirichlet L-function zeros](https://github.com/leanprover-community/riemann-hypothesis/blob/5b1449801724868df8f2f0d652a040ebc48421c8/src/Main.lean#L21) ([Use / 用法](https://github.com/leanprover-community/riemann-hypothesis/blob/5b1449801724868df8f2f0d652a040ebc48421c8/src/Main.lean#L26))
 - [Simple zeros of the Riemann zeta function](https://github.com/AxiomMath/ZetaZeros/tree/4bcaf70e544506c311d83a5a5b143a134b9fc5f7) · `AxiomMath/ZetaZeros` · [Lean 4.34.0-rc2](https://github.com/AxiomMath/ZetaZeros/blob/4bcaf70e544506c311d83a5a5b143a134b9fc5f7/lean-toolchain)
@@ -134,6 +137,7 @@
 - [Hille–Yosida theorem and semigroups](https://github.com/mrdouglasny/hille-yosida/tree/680e9499ee866763e737c8d888c1248684ced667) · `mrdouglasny/hille-yosida` · [Lean 4.29.0](https://github.com/mrdouglasny/hille-yosida/blob/680e9499ee866763e737c8d888c1248684ced667/lean-toolchain)
 - [Leray–Hopf weak solutions to Navier–Stokes](https://github.com/uda-lab/leray-hopf/tree/e704400f2fb2f26b2ee7f4372c3e1ecbbc82f3dc) · `uda-lab/leray-hopf` · [Lean 4.31.0-rc2](https://github.com/uda-lab/leray-hopf/blob/e704400f2fb2f26b2ee7f4372c3e1ecbbc82f3dc/lean-toolchain)
 - [Neumann cosine series and Laplacian](https://github.com/chenle02/neumann-cosine-lean/tree/384daeca3fbf74fa51c077fe1dba2337495b97a6) · `chenle02/neumann-cosine-lean` · [Lean 4.35.0](https://github.com/chenle02/neumann-cosine-lean/blob/384daeca3fbf74fa51c077fe1dba2337495b97a6/lean-toolchain)
+- [Unforced Navier–Stokes blow-up · Lean development by Alpöge and Buckmaster](https://github.com/tristanbuckmaster/navier-stokes/tree/ad53419de079eb8f95f60313473374624a348546/lean) · `tristanbuckmaster/navier-stokes` · [Lean 4.33.1](https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/lean/lean-toolchain)
 
 [↑ Top](#overview)
 
@@ -146,5 +150,6 @@
 - [Forced Navier–Stokes and Euler equations](https://github.com/openai/NavierStokesAndEuler/tree/f9e8bc5b38b6e212696e8a30e3e91517af887bbd) · `openai/NavierStokesAndEuler` · [Lean 4.34.0-rc2](https://github.com/openai/NavierStokesAndEuler/blob/f9e8bc5b38b6e212696e8a30e3e91517af887bbd/lean-toolchain)
   - [Forced Navier–Stokes on ℝ³](https://github.com/openai/NavierStokesAndEuler/blob/f9e8bc5b38b6e212696e8a30e3e91517af887bbd/NavierStokes/ComparatorSolution.lean#L16) · [Forced periodic Navier–Stokes](https://github.com/openai/NavierStokesAndEuler/blob/f9e8bc5b38b6e212696e8a30e3e91517af887bbd/NavierStokes/ComparatorSolution.lean#L23) · [Euler singularity with compactly supported data](https://github.com/openai/NavierStokesAndEuler/blob/f9e8bc5b38b6e212696e8a30e3e91517af887bbd/Euler/Solution.lean#L43)
 - [Leray–Hopf weak solutions to Navier–Stokes](https://github.com/uda-lab/leray-hopf/tree/e704400f2fb2f26b2ee7f4372c3e1ecbbc82f3dc) · `uda-lab/leray-hopf` · [Lean 4.31.0-rc2](https://github.com/uda-lab/leray-hopf/blob/e704400f2fb2f26b2ee7f4372c3e1ecbbc82f3dc/lean-toolchain)
+- [Unforced Navier–Stokes blow-up · Lean development by Alpöge and Buckmaster](https://github.com/tristanbuckmaster/navier-stokes/tree/ad53419de079eb8f95f60313473374624a348546/lean) · `tristanbuckmaster/navier-stokes` · [Lean 4.33.1](https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/lean/lean-toolchain)
 
 [↑ Top](#overview)

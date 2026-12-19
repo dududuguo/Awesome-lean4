@@ -7,11 +7,11 @@
 
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/collections.json](../data/collections.json)
 
-- [General libraries · 综合数学库](#libraries) (10)
+- [General libraries · 综合数学库](#libraries) (11)
 - [Research papers and collections · 论文与研究成果集](#papers) (7)
-- [Erdős problems · 埃尔德什问题](#erdos) (21)
+- [Erdős problems · 埃尔德什问题](#erdos) (23)
 - [IMO and Putnam · 数学竞赛与奥赛](#competitions) (11)
-- [Conjectures and benchmarks · 猜想与基准题集](#benchmarks) (9)
+- [Conjectures and benchmarks · 猜想与基准题集](#benchmarks) (10)
 
 <a name="libraries"></a>
 
@@ -26,6 +26,7 @@
 - [Lean-SMT · tactics for SMT solvers](https://github.com/ufmg-smite/lean-smt/tree/0377cb93f787805f8b39f1713e35bca1e6e25c24) · `ufmg-smite/lean-smt` · [Lean 4.36.0](https://github.com/ufmg-smite/lean-smt/blob/0377cb93f787805f8b39f1713e35bca1e6e25c24/lean-toolchain)
 - [LeanHammer · premise selection with automated provers](https://github.com/JOSHCLUNE/LeanHammer/tree/93ab54b694b29352ac4a5862cd218a314c4501bd) · `JOSHCLUNE/LeanHammer` · [Lean 4.36.0](https://github.com/JOSHCLUNE/LeanHammer/blob/93ab54b694b29352ac4a5862cd218a314c4501bd/lean-toolchain)
 - [Mathlib · community mathematics library](https://github.com/leanprover-community/mathlib4/tree/2ed5baebfc9de2acc4ce70a4ec174b5f15dda31f) · `leanprover-community/mathlib4` · [Lean 4.37.0-rc2](https://github.com/leanprover-community/mathlib4/blob/2ed5baebfc9de2acc4ce70a4ec174b5f15dda31f/lean-toolchain)
+- [SQLite bindings for Lean 4](https://github.com/leanprover/leansqlite/tree/c492dde5ad4e572c638b8c752d7413d9c73253c1) · `leanprover/leansqlite` · [Lean 4.38.0-rc2](https://github.com/leanprover/leansqlite/blob/c492dde5ad4e572c638b8c752d7413d9c73253c1/lean-toolchain)
 - [Tau Ceti · Mathlib extensions](https://github.com/TauCetiProject/TauCeti/tree/fe8ca5bb841a6c8c447853f23f8e96cff7edc983) · `TauCetiProject/TauCeti` · [Lean 4.36.0-rc1](https://github.com/TauCetiProject/TauCeti/blob/fe8ca5bb841a6c8c447853f23f8e96cff7edc983/lean-toolchain)
 
 [↑ Top](#overview)
@@ -51,6 +52,10 @@
 ## Erdős problems · 埃尔德什问题
 
 - [Erdős planar unit distances · fixed power gain conditional on two hypotheses](https://github.com/logical-intelligence/erdos-unit-distance/tree/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e) · `logical-intelligence/erdos-unit-distance` · [Lean 4.29.1](https://github.com/logical-intelligence/erdos-unit-distance/blob/b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e/lean-toolchain)
+- [Erdős Problem #782 · negative answer via Alpöge’s uniform Bombieri–Lang statement](https://github.com/max-otc/crx-erdos-782/tree/5963ea671c48632623a740ffb9e18551007b6729) · `max-otc/crx-erdos-782` · [Lean 4.35.0-rc2](https://github.com/max-otc/crx-erdos-782/blob/5963ea671c48632623a740ffb9e18551007b6729/lean-toolchain)
+  - [Squares contain no Hilbert cubes of every dimension](https://github.com/max-otc/crx-erdos-782/blob/5963ea671c48632623a740ffb9e18551007b6729/Solution.lean#L207)
+- [Erdős Problem #885 · negative answer via Alpöge’s uniform Bombieri–Lang statement](https://github.com/max-otc/crx-erdos-885/tree/ca54c7ea50fbadb27f6ada2d808367d736ee0b03) · `max-otc/crx-erdos-885` · [Lean 4.35.0-rc2](https://github.com/max-otc/crx-erdos-885/blob/ca54c7ea50fbadb27f6ada2d808367d736ee0b03/lean-toolchain)
+  - [Common factor differences are bounded](https://github.com/max-otc/crx-erdos-885/blob/ca54c7ea50fbadb27f6ada2d808367d736ee0b03/Solution.lean#L65)
 - [Erdős problem collection](https://github.com/AxiomMath/erdos-public/tree/3ccf48c78b9df4aa26e1b2f90058bdd3f61da1ab) · `AxiomMath/erdos-public` · [Lean 4.27.0](https://github.com/AxiomMath/erdos-public/blob/3ccf48c78b9df4aa26e1b2f90058bdd3f61da1ab/lean-toolchain)
   - [Erdős 209 · counterexample](https://github.com/AxiomMath/erdos-public/blob/3ccf48c78b9df4aa26e1b2f90058bdd3f61da1ab/Erdos/Erdos209/solution.lean#L1191)
 - [Erdős unit distances · Alpöge’s work on the uniform-constant conjecture](https://github.com/kim-em/erdos-unit-distance/tree/d748fd08b40a72f61e982325f2f0599228ca08b3) · `kim-em/erdos-unit-distance` · [Lean 4.32.2](https://github.com/kim-em/erdos-unit-distance/blob/d748fd08b40a72f61e982325f2f0599228ca08b3/lean-toolchain)
@@ -112,6 +117,7 @@
 
 ## Conjectures and benchmarks · 猜想与基准题集
 
+- [Bridges from the Alpöge–Anonymous–Claude statements to Formal Conjectures](https://github.com/TWildberger/alpoge-fc-bridges/tree/9f3f637c26b9da9335105cc31890b44a1bc124fe) · `TWildberger/alpoge-fc-bridges` · [Lean 4.34.1](https://github.com/TWildberger/alpoge-fc-bridges/blob/9f3f637c26b9da9335105cc31890b44a1bc124fe/lean-toolchain)
 - [CombiBench · combinatorics problems](https://github.com/MoonshotAI/CombiBench/tree/c67e4213597b1477351d9ef5ca37fb622084cc78/lean) · `MoonshotAI/CombiBench` · [Lean 4.24.0](https://github.com/MoonshotAI/CombiBench/blob/c67e4213597b1477351d9ef5ca37fb622084cc78/lean/lean-toolchain)
 - [Formal Conjectures · statement collection, not a proof index](https://github.com/google-deepmind/formal-conjectures/tree/91804c04e56b45f7b1a8c398737b9df77a3118d8) · `google-deepmind/formal-conjectures` · [Lean 4.34.1](https://github.com/google-deepmind/formal-conjectures/blob/91804c04e56b45f7b1a8c398737b9df77a3118d8/lean-toolchain)
 - [FormalQualBench · qualifying exam problems](https://github.com/math-inc/FormalQualBench/tree/efaa113c6a00a79e92842ce541b407d7695d7699) · `math-inc/FormalQualBench` · [Lean 4.28.0](https://github.com/math-inc/FormalQualBench/blob/efaa113c6a00a79e92842ce541b407d7695d7699/lean-toolchain)

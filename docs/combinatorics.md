@@ -8,7 +8,7 @@
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/combinatorics.json](../data/combinatorics.json)
 
 - [Additive combinatorics · 加法组合](#additive) (11)
-- [Graphs and networks · 图论与网络](#graph) (25)
+- [Graphs and networks · 图论与网络](#graph) (26)
 - [Coloring and Ramsey theory · 染色与拉姆齐理论](#coloring) (8)
 - [Extremal combinatorics · 极值组合与集合族](#extremal) (10)
 - [Enumeration and generating functions · 计数组合与生成函数](#enumeration) (24)
@@ -73,6 +73,7 @@
 - [OpenAI mathematics · selected papers in Lean](https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI) · `openai/math` · [Lean 4.34.1](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/lean-toolchain)
   - [Bounded treewidth and L¹ embeddings](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/Combinatorics/TreewidthL1/Main.lean#L135) · [Removing empty bags in tree decompositions](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/Combinatorics/TreewidthL1/Main.lean#L11) ([Use / 用法](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/Combinatorics/TreewidthL1/Main.lean#L153))
 - [Seymour’s decomposition of regular matroids](https://github.com/Ivan-Sergeyev/seymour/tree/2769b10cb73fda17bafc0f13890dc057a2f4ff2a) · `Ivan-Sergeyev/seymour` · [Lean 4.18.0](https://github.com/Ivan-Sergeyev/seymour/blob/2769b10cb73fda17bafc0f13890dc057a2f4ff2a/lean-toolchain)
+- [Small primes generate expanders on (ℤ/qℤ)* under GRH · Jao–Miller–Venkatesan](https://github.com/ToukoUrsin/jmv-expander/tree/23028dbd0f10ace67591a46f9650e7d609a9fd0e) · `ToukoUrsin/jmv-expander` · [Lean 4.36.0](https://github.com/ToukoUrsin/jmv-expander/blob/23028dbd0f10ace67591a46f9650e7d609a9fd0e/lean-toolchain)
 - [Total coloring and rainbow subgraphs](https://github.com/chenle02/total-coloring-lean/tree/271735fed9fc3baef1c049012f8ab4f2b9261913) · `chenle02/total-coloring-lean` · [Lean 4.32.0](https://github.com/chenle02/total-coloring-lean/blob/271735fed9fc3baef1c049012f8ab4f2b9261913/lean-toolchain)
 
 [↑ Top](#overview)
