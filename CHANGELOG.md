@@ -2,6 +2,8 @@
 
 ## 2026-12-20
 
+- 更新 [OpenAI 数学仓库](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/386.md)的快照，新增 12 月 19 日发布的 6 个声明链接：ℚ 上椭圆曲线的 [BSD 秩猜想](docs/number-theory.md#diophantine)、椭圆曲线与数域上阿贝尔簇的 Tate–Shafarevich 群有限性、全局函数域上的完整 BSD 公式，以及有限域上曲面除子的 [Tate 猜想](docs/algebra.md#schemes)（ℚ_ℓ 与 ℤ_ℓ 系数）。
+- 新增每日运行的 OpenAI 同步工作流，由 `github-actions[bot]` 更新 OpenAI 仓库快照、收录新的 OpenAI Lean 4 仓库并开 PR 待审，见[来源与维护](docs/usage.md#sources)。
 - 新增 17 个仓库：官方 SQLite 绑定 [leansqlite](docs/collections.md#libraries)，以及 16 个围绕 Levent Alpöge 发布内容的 Lean 项目，包括黎曼猜想与狄利克雷 GRH 的精简版、12 月证明的去混淆可读版、[无外力 Navier–Stokes 爆破](docs/analysis.md#fluids)、[怪 4 维球](docs/geometry.md#manifolds)、两个[雅可比猜想反例](docs/algebra.md#polynomial)的形式化，以及基于 Lean 版 GRH 证明或 12 月命题的[后续结果](docs/number-theory.md#zeta)和 [Erdős 问题](docs/collections.md#erdos)。
 - 新增 5 个声明链接。中英文首页的新增栏目改为本批仓库，没有新增基准题集时不再显示该行。
 

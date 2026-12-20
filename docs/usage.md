@@ -111,6 +111,10 @@ python code/awesome.py --kind mcp --owner leanprover
 
 ## Sources and maintenance · 来源与维护
 
+Every morning (Sydney time) the [OpenAI sync](../.github/workflows/upstream.yml) workflow runs [code/upstream.py](../code/upstream.py). It moves OpenAI snapshots to the latest commit when every declaration link can be found again, adds new OpenAI Lean 4 repositories under [Research papers](collections.md#papers), and opens a pull request from `github-actions[bot]` for review. Run it by hand from the Actions tab, or locally with `python code/upstream.py --owner openai`.
+
+每天早上（悉尼时间）[OpenAI sync](../.github/workflows/upstream.yml) 会运行 [code/upstream.py](../code/upstream.py)：声明链接都能在新提交中找到时，把 OpenAI 仓库的快照更新到最新提交；发现新的 OpenAI Lean 4 仓库时先放进[研究论文](collections.md#papers)；再由 `github-actions[bot]` 开 PR 等待审核。也可在 Actions 页面手动运行。
+
 Project discovery draws on the [Reservoir index](https://github.com/leanprover/reservoir-index/tree/eb0ab9db96136db121cf71a09c793353e4ab33f3), the [Lean community list](https://leanprover-community.github.io/lean_projects.html) and [formalization-corpus](https://github.com/dzackgarza/formalization-corpus/blob/c0ad339d4fc38bd952ad34bc6943c71102e72f97/sources.tsv). Linked projects retain their own licenses.
 
 ```sh
