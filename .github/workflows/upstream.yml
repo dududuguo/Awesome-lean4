@@ -1,0 +1,76 @@
+name: OpenAI sync
+
+on:
+  schedule:
+    - cron: "17 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: upstream-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Refresh OpenAI Lean repositories
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      actions: write
+      contents: write
+      pull-requests: write
+    env:
+      BRANCH: bot/openai-sync
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.9"
+      - name: Update snapshots and add new repositories
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python -B code/upstream.py --owner openai --summary "$RUNNER_TEMP/summary.md"
+          cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Regenerate pages and run the checks
+        run: |
+          python -B code/awesome.py --readme
+          python -B code/awesome.py --check
+          python -B -m unittest discover -s code
+      - name: Open or update the pull request
+        run: |
+          if git diff --quiet; then
+            echo "Nothing new from OpenAI."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BRANCH"
+          git commit -am "Refresh OpenAI Lean repositories"
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null \
+              && git fetch --depth=1 origin "$BRANCH" \
+              && git diff --quiet FETCH_HEAD HEAD; then
+            echo "The open pull request already has these changes."
+            exit 0
+          fi
+          git push --force origin "HEAD:$BRANCH"
+          {
+            echo "Automatic update from \`code/upstream.py --owner openai\`. Review the titles and areas, then merge."
+            echo
+            cat "$RUNNER_TEMP/summary.md"
+            echo
+            echo "Before merging, add declaration links for new results and an entry in CHANGELOG.md if needed."
+          } > "$RUNNER_TEMP/body.md"
+          number=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh pr edit "$number" --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh pr create --base main --head "$BRANCH" --title "Refresh OpenAI Lean repositories" --body-file "$RUNNER_TEMP/body.md"
+          fi
+          # Pull requests opened with the workflow token do not trigger CI on their own.
+          gh workflow run ci.yml --ref "$BRANCH"

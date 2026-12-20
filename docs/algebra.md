@@ -13,7 +13,7 @@
 - [Linear algebra and tensors · 线性代数与张量](#linear) (9)
 - [Lie theory and representations · 李代数与表示论](#lie) (5)
 - [Cluster algebras · 簇代数](#cluster) (2)
-- [Schemes and cohomology · 概形与上同调](#schemes) (10)
+- [Schemes and cohomology · 概形与上同调](#schemes) (11)
 - [Varieties and birational geometry · 代数簇与双有理几何](#birational) (13)
 - [Derived categories and stability · 导出范畴与稳定性](#stability) (3)
 
@@ -140,6 +140,8 @@
 - [Harder–Narasimhan theory](https://github.com/YijunYuan/HarderNarasimhan/tree/20220e90b72c81d0c9008a96bf6735526cb2eaff) · `YijunYuan/HarderNarasimhan` · [Lean 4.31.0](https://github.com/YijunYuan/HarderNarasimhan/blob/20220e90b72c81d0c9008a96bf6735526cb2eaff/lean-toolchain)
 - [Mordell conjecture · Faltings’s theorem](https://github.com/AxiomMath/Mordell/tree/5678849972bbad0fb58362c61b553f413a33c86a) · `AxiomMath/Mordell` · [Lean 4.36.0](https://github.com/AxiomMath/Mordell/blob/5678849972bbad0fb58362c61b553f413a33c86a/lean-toolchain)
   - [Finiteness of rational points for genus ≥ 2](https://github.com/AxiomMath/Mordell/blob/5678849972bbad0fb58362c61b553f413a33c86a/Mordell/MordellConjecture/Curve.lean#L798)
+- [OpenAI mathematics · selected papers in Lean](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI) · `openai/math` · [Lean 4.34.1](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/lean-toolchain)
+  - [Tate conjecture for divisors on surfaces over finite fields, ℚ_ℓ coefficients](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/AlgebraicGeometry/FunctionFieldBSD/Comparator.lean#L57) · [Tate conjecture for divisors on surfaces over finite fields, ℤ_ℓ coefficients](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/AlgebraicGeometry/FunctionFieldBSD/Comparator.lean#L70)
 - [Resolution of singularities in characteristic zero](https://github.com/resolutionorg/hironaka/tree/044d89c9455859446fc5e986667319f910e15f4b) · `resolutionorg/hironaka` · [Lean 4.35.0](https://github.com/resolutionorg/hironaka/blob/044d89c9455859446fc5e986667319f910e15f4b/lean-toolchain)
 - [Riemann hypothesis for curves over finite fields](https://github.com/math-inc/RiemannHypothesisCurves/tree/c99880dff2a087d59147ab832074379ac28f7e68) · `math-inc/RiemannHypothesisCurves` · [Lean 4.26.0-rc2](https://github.com/math-inc/RiemannHypothesisCurves/blob/c99880dff2a087d59147ab832074379ac28f7e68/lean-toolchain)
 

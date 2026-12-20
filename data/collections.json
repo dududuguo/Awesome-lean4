@@ -117,13 +117,13 @@
     "lean": "4.35.0-rc3"
   },
   {
-    "areas": ["papers", "convex", "graph", "diophantine", "flt"],
+    "areas": ["papers", "convex", "graph", "diophantine", "flt", "zeta", "schemes"],
     "repo": "openai/math",
     "title": "OpenAI mathematics · selected papers in Lean",
-    "rev": "d8a83e95f2784780115951f4e26343f0de305676",
+    "rev": "25d68c071b4859f800ddbe07a3d51f37830104d2",
     "lean": "4.34.1",
     "root": "lean",
-    "keywords": "OAI 数学论文",
+    "keywords": "OAI 数学论文 BSD 椭圆曲线 Tate-Shafarevich 沙群",
     "links": [
       {
         "title": "Symmetric Mahler inequality",
@@ -197,6 +197,48 @@
         "source": "lean/OAI/NumberTheory/Beal/FermatLastTheorem.lean#L32",
         "keywords": "Beal FLT Fermat 费马大定理 费马最后定理 比尔猜想",
         "areas": ["papers", "flt", "diophantine"]
+      },
+      {
+        "title": "Birch and Swinnerton-Dyer rank conjecture over ℚ",
+        "decl": "WeierstrassCurve.Affine.Rat.weakBSD",
+        "source": "lean/OAI/NumberTheory/BSD/WeakBSD.lean#L96",
+        "keywords": "BSD Birch Swinnerton-Dyer 椭圆曲线 秩 L 函数 elliptic curve rank Millennium 千禧年问题",
+        "areas": ["papers", "diophantine", "zeta"]
+      },
+      {
+        "title": "Finite Tate–Shafarevich groups of elliptic curves over ℚ",
+        "decl": "WeierstrassCurve.Affine.Rat.finite_tateShafarevich",
+        "source": "lean/OAI/NumberTheory/ShaFiniteness/Comparator.lean#L113",
+        "keywords": "Sha Tate-Shafarevich 沙群 有限性 椭圆曲线 elliptic curve Galois cohomology 伽罗瓦上同调",
+        "areas": ["papers", "diophantine"]
+      },
+      {
+        "title": "Finite Tate–Shafarevich groups of abelian varieties over number fields",
+        "decl": "SAV.AbVar.finite_tateShafarevich",
+        "source": "lean/OAI/NumberTheory/ShaAV/Comparator.lean#L107",
+        "keywords": "Sha Tate-Shafarevich 沙群 阿贝尔簇 abelian variety number field 数域",
+        "areas": ["papers", "diophantine"]
+      },
+      {
+        "title": "Birch and Swinnerton-Dyer formula over global function fields",
+        "decl": "OAI.ArithmeticGeometry.FunctionField.Comparator.birch_swinnerton_dyer",
+        "source": "lean/OAI/AlgebraicGeometry/FunctionFieldBSD/Comparator.lean#L18",
+        "keywords": "BSD function field 函数域 阿贝尔簇 leading coefficient 首项系数 Sha 沙群",
+        "areas": ["papers", "diophantine", "zeta"]
+      },
+      {
+        "title": "Tate conjecture for divisors on surfaces over finite fields, ℚ_ℓ coefficients",
+        "decl": "OAI.ArithmeticGeometry.FunctionField.Comparator.tate_divisors_surface",
+        "source": "lean/OAI/AlgebraicGeometry/FunctionFieldBSD/Comparator.lean#L57",
+        "keywords": "Tate conjecture 泰特猜想 除子 曲面 étale cohomology 平展上同调 Frobenius 有限域",
+        "areas": ["papers", "schemes"]
+      },
+      {
+        "title": "Tate conjecture for divisors on surfaces over finite fields, ℤ_ℓ coefficients",
+        "decl": "OAI.ArithmeticGeometry.FunctionField.Comparator.tate_divisors_surface_integral",
+        "source": "lean/OAI/AlgebraicGeometry/FunctionFieldBSD/Comparator.lean#L70",
+        "keywords": "Tate conjecture 泰特猜想 整系数 除子 曲面 étale cohomology 平展上同调 Frobenius",
+        "areas": ["papers", "schemes"]
       }
     ],
     "entry": "lean/OAI"
