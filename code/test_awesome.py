@@ -114,6 +114,23 @@ class CatalogTest(unittest.TestCase):
                 self.assertNotIn(command, re.sub(r"<!--.*?-->", "", index))
                 self.assertIn(command, guide)
 
+    def test_feed_has_one_entry_per_changelog_batch(self):
+        import xml.etree.ElementTree as ET
+        from feed import FEED
+        ns = {"a": "http://www.w3.org/2005/Atom"}
+        root = ET.fromstring(self.outputs["feed.xml"])
+        dates = re.findall(r"^## (\d{4}-\d{2}-\d{2})$", (ROOT / "CHANGELOG.md").read_text(encoding="utf-8"), re.M)
+        entries = root.findall("a:entry", ns)
+        self.assertEqual([e.find("a:updated", ns).text[:10] for e in entries], dates)
+        self.assertEqual(root.find("a:updated", ns).text[:10], max(dates))
+        self.assertEqual(len({e.find("a:id", ns).text for e in entries}), len(entries))
+        for entry in entries:
+            body = entry.find("a:content", ns).text
+            self.assertTrue(body.startswith("<ul><li>"))
+            self.assertFalse(re.findall(r'href="(?!https://)', body))
+        for name in ("README.md", "README_zh.md"):
+            self.assertIn(f"]({FEED})", self.outputs[name])
+
     def test_mcp_directory_and_queries(self):
         entries = list(servers())
         self.assertEqual({e["group"] for e in entries}, set(GROUPS))

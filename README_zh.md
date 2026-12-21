@@ -9,7 +9,7 @@
 
 一个仓库可以包含多个 Lean 项目。[目录](catalog.json)按项目根目录计数，同一项目跨学科收录时只计一次。
 
-[English](README.md) · [Lean MCP 工具](#lean-mcp-工具) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · [更新日志](CHANGELOG.md) · [提交你的仓库](CONTRIBUTING.md)
+[English](README.md) · [Lean MCP 工具](#lean-mcp-工具) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · [更新日志](CHANGELOG.md)（[RSS 订阅](https://raw.githubusercontent.com/dududuguo/Awesome-lean4/main/feed.xml)） · [提交你的仓库](CONTRIBUTING.md)
 
 ## 2026-12-20 新增的 17 个仓库
 

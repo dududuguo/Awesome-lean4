@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <title>Awesome Lean 4 · 更新日志</title>
+  <subtitle>New Lean 4 projects, declaration links and tools in Awesome Lean 4</subtitle>
+  <id>https://github.com/dududuguo/Awesome-lean4</id>
+  <link rel="self" href="https://raw.githubusercontent.com/dududuguo/Awesome-lean4/main/feed.xml"/>
+  <link rel="alternate" href="https://github.com/dududuguo/Awesome-lean4/blob/main/CHANGELOG.md"/>
+  <updated>2026-12-21T00:00:00Z</updated>
+  <author><name>Awesome Lean 4</name></author>
+  <entry>
+    <title>2026-12-21 更新</title>
+    <id>tag:github.com,2026-12-21:dududuguo/Awesome-lean4/changelog/2026-12-21</id>
+    <link rel="alternate" href="https://github.com/dududuguo/Awesome-lean4/blob/main/CHANGELOG.md#2026-12-21"/>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;新增 &lt;a href="https://raw.githubusercontent.com/dududuguo/Awesome-lean4/main/feed.xml"&gt;RSS 订阅&lt;/a&gt;：每批更新一条，内容取自本更新日志，由 &lt;code&gt;python code/awesome.py --readme&lt;/code&gt; 生成 &lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/feed.xml"&gt;feed.xml&lt;/a&gt;。中英文首页的更新日志旁可直接复制订阅地址。&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>2026-12-20 更新</title>
+    <id>tag:github.com,2026-12-20:dududuguo/Awesome-lean4/changelog/2026-12-20</id>
+    <link rel="alternate" href="https://github.com/dududuguo/Awesome-lean4/blob/main/CHANGELOG.md#2026-12-20"/>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;更新 &lt;a href="https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/386.md"&gt;OpenAI 数学仓库&lt;/a&gt;的快照，新增 12 月 19 日发布的 6 个声明链接：ℚ 上椭圆曲线的 &lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/number-theory.md#diophantine"&gt;BSD 秩猜想&lt;/a&gt;、椭圆曲线与数域上阿贝尔簇的 Tate–Shafarevich 群有限性、全局函数域上的完整 BSD 公式，以及有限域上曲面除子的 &lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/algebra.md#schemes"&gt;Tate 猜想&lt;/a&gt;（ℚ_ℓ 与 ℤ_ℓ 系数）。&lt;/li&gt;&lt;li&gt;新增每日运行的 OpenAI 同步工作流，由 &lt;code&gt;github-actions[bot]&lt;/code&gt; 更新 OpenAI 仓库快照、收录新的 OpenAI Lean 4 仓库并开 PR 待审，见&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/usage.md#sources"&gt;来源与维护&lt;/a&gt;。&lt;/li&gt;&lt;li&gt;新增 17 个仓库：官方 SQLite 绑定 &lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/collections.md#libraries"&gt;leansqlite&lt;/a&gt;，以及 16 个围绕 Levent Alpöge 发布内容的 Lean 项目，包括黎曼猜想与狄利克雷 GRH 的精简版、12 月证明的去混淆可读版、&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/analysis.md#fluids"&gt;无外力 Navier–Stokes 爆破&lt;/a&gt;、&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/geometry.md#manifolds"&gt;怪 4 维球&lt;/a&gt;、两个&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/algebra.md#polynomial"&gt;雅可比猜想反例&lt;/a&gt;的形式化，以及基于 Lean 版 GRH 证明或 12 月命题的&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/number-theory.md#zeta"&gt;后续结果&lt;/a&gt;和 &lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/collections.md#erdos"&gt;Erdős 问题&lt;/a&gt;。&lt;/li&gt;&lt;li&gt;新增 5 个声明链接。中英文首页的新增栏目改为本批仓库，没有新增基准题集时不再显示该行。&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>2026-12-16 更新</title>
+    <id>tag:github.com,2026-12-16:dududuguo/Awesome-lean4/changelog/2026-12-16</id>
+    <link rel="alternate" href="https://github.com/dududuguo/Awesome-lean4/blob/main/CHANGELOG.md#2026-12-16"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;补入&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/combinatorics.md#graph"&gt;圈双覆盖&lt;/a&gt;、&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/probability.md#processes"&gt;Walsh 随机积分&lt;/a&gt;和 &lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/learning.md#networks"&gt;TorchLean&lt;/a&gt;，新增 5 个声明链接和 3 个&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/examples.md"&gt;调用示例&lt;/a&gt;。&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/README.md"&gt;英文首页&lt;/a&gt;和&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/README_zh.md"&gt;中文首页&lt;/a&gt;分别列出项目数与仓库数，可按学科展开查看新增项目的源码快照。&lt;/li&gt;&lt;li&gt;新增 36 个仓库：Batteries、Aesop、Duper、Lean-auto、LeanHammer、Lean-SMT 等核心库与自动化工具，PutnamBench、miniF2F、ProofNet、CombiBench 和 LeanEuclid 原始仓库等基准，以及四色定理、Calabi 猜想、Hopf 问题、Mandelbrot 集连通性、统计学习理论、ZF 一致性等 25 个研究项目。&lt;/li&gt;&lt;li&gt;中英文首页新增目录统计，列出仓库、研究方向、声明链接、调用示例和 Lean MCP 服务的数量。&lt;/li&gt;&lt;li&gt;新增 GitHub Actions，在 PR 和推送到 &lt;code&gt;main&lt;/code&gt; 时检查目录与生成页面。可在 Actions 中手动运行 &lt;code&gt;Link check&lt;/code&gt; 检查 Markdown 链接。&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>2026-12-15 更新</title>
+    <id>tag:github.com,2026-12-15:dududuguo/Awesome-lean4/changelog/2026-12-15</id>
+    <link rel="alternate" href="https://github.com/dududuguo/Awesome-lean4/blob/main/CHANGELOG.md#2026-12-15"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;首次收录 425 个 Lean 4 仓库，按 12 个领域、85 个研究方向整理，附源码快照和 Lean 版本。&lt;/li&gt;&lt;li&gt;新增 60 个定理和引理的源码链接，其中 17 个附有&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/examples.md"&gt;实际调用示例&lt;/a&gt;。&lt;/li&gt;&lt;li&gt;新增&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/teams.md"&gt;按团队浏览&lt;/a&gt;、&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/usage.md"&gt;关键词搜索和子定理检索&lt;/a&gt;及&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/CONTRIBUTING.md"&gt;项目投稿入口&lt;/a&gt;。&lt;/li&gt;&lt;li&gt;将检索、目录生成脚本和测试移入 &lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/code/"&gt;code/&lt;/a&gt;，中英文首页新增直接查看引理用法的入口。&lt;/li&gt;&lt;li&gt;新增 &lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/mcp.md"&gt;Lean MCP 工具目录&lt;/a&gt;，按用途收录 26 个服务，支持中英文关键词和工具名检索。&lt;/li&gt;&lt;li&gt;中文首页改名为 &lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/README_zh.md"&gt;README_zh.md&lt;/a&gt;，投稿页新增可直接交给 Agent 的提示词。&lt;/li&gt;&lt;li&gt;中英文首页按用途列出全部 Lean MCP 服务，新增 &lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/mcp.md#search"&gt;BeaconLight 数学检索&lt;/a&gt;。&lt;/li&gt;&lt;li&gt;中英文首页移除学科名称上的链接，保留各研究方向的直达链接。&lt;/li&gt;&lt;li&gt;收录 Levent Alpöge、匿名合作者与 Claude 的 &lt;a href="https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92"&gt;12 月 14 日 Lean 源码镜像&lt;/a&gt;，覆盖 &lt;a href="https://math.mit.edu/~drew/alpoge-anon-claude/"&gt;15 个项目和 41 份命题&lt;/a&gt;，新增 59 个声明链接和 3 个&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/examples.md"&gt;调用示例&lt;/a&gt;。可按 &lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/number-theory.md#diophantine"&gt;abc 与 Vojta 猜想&lt;/a&gt;、&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/number-theory.md#zeta"&gt;扩展黎曼猜想&lt;/a&gt;等方向查找。&lt;/li&gt;&lt;li&gt;更新 &lt;a href="https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md"&gt;OpenAI 数学仓库&lt;/a&gt;的快照，新增&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/number-theory.md#diophantine"&gt;比尔猜想&lt;/a&gt;及其推导&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/number-theory.md#flt"&gt;费马大定理&lt;/a&gt;的 4 个声明和 3 个&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/examples.md#number-theory"&gt;调用示例&lt;/a&gt;。&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

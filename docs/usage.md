@@ -115,6 +115,10 @@ Every morning (Sydney time) the [OpenAI sync](../.github/workflows/upstream.yml)
 
 每天早上（悉尼时间）[OpenAI sync](../.github/workflows/upstream.yml) 会运行 [code/upstream.py](../code/upstream.py)：声明链接都能在新提交中找到时，把 OpenAI 仓库的快照更新到最新提交；发现新的 OpenAI Lean 4 仓库时先放进[研究论文](collections.md#papers)；再由 `github-actions[bot]` 开 PR 等待审核。也可在 Actions 页面手动运行。
 
+To follow new batches, subscribe to the [RSS feed](https://raw.githubusercontent.com/dududuguo/Awesome-lean4/main/feed.xml) in any feed reader. It is generated from [CHANGELOG.md](../CHANGELOG.md), one entry per dated batch.
+
+想跟进更新，可在 RSS 阅读器中订阅上面的地址。它由[更新日志](../CHANGELOG.md)生成，每批更新一条。
+
 Project discovery draws on the [Reservoir index](https://github.com/leanprover/reservoir-index/tree/eb0ab9db96136db121cf71a09c793353e4ab33f3), the [Lean community list](https://leanprover-community.github.io/lean_projects.html) and [formalization-corpus](https://github.com/dzackgarza/formalization-corpus/blob/c0ad339d4fc38bd952ad34bc6943c71102e72f97/sources.tsv). Linked projects retain their own licenses.
 
 ```sh

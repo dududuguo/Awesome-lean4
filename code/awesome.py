@@ -6,6 +6,7 @@ import re
 import sys
 
 from catalog import AREAS, ROOT, TEAMS, TOPICS, normalize, projects, search
+from feed import FEED, atom
 from mcp_index import directory as mcp_directory, overview as mcp_overview, search_servers, servers
 
 GENERATED = "<!-- Generated from {} with python code/awesome.py --readme -->"
@@ -186,8 +187,8 @@ def homepage(lang, stats, mcp_rows, highlights):
         counts = ("**{projects}** 个项目 · **{repos}** 个仓库 · **{areas}** 个研究方向 · "
                   "**{links}** 个声明链接 · **{examples}** 个调用示例 · **{mcp}** 个 Lean MCP 服务")
         note = "一个仓库可以包含多个 Lean 项目。[目录](catalog.json)按项目根目录计数，同一项目跨学科收录时只计一次。"
-        nav = ("[English](README.md) · [Lean MCP 工具](#lean-mcp-工具) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · "
-               "[更新日志](CHANGELOG.md) · [提交你的仓库](CONTRIBUTING.md)")
+        nav = (f"[English](README.md) · [Lean MCP 工具](#lean-mcp-工具) · [按团队查找](docs/teams.md) · [使用说明](docs/usage.md) · "
+               f"[更新日志](CHANGELOG.md)（[RSS 订阅]({FEED})） · [提交你的仓库](CONTRIBUTING.md)")
         subjects_heading, teams_heading = "数学领域", "团队"
     else:
         intro = ("**Browse Lean 4 libraries, benchmarks and formal proofs by [subject](#subjects).** "
@@ -198,8 +199,8 @@ def homepage(lang, stats, mcp_rows, highlights):
                   "**{links}** declaration links · **{examples}** usage examples · **{mcp}** Lean MCP servers")
         note = ("A repository can contain several Lean projects. The [catalog](catalog.json) counts each "
                 "project directory once, even when it appears under several subjects.")
-        nav = ("[简体中文](README_zh.md) · [Lean MCP servers](#lean-mcp-servers) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · "
-               "[Changelog](CHANGELOG.md) · [Add your project](CONTRIBUTING.md)")
+        nav = (f"[简体中文](README_zh.md) · [Lean MCP servers](#lean-mcp-servers) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · "
+               f"[Changelog](CHANGELOG.md) ([RSS feed]({FEED})) · [Add your project](CONTRIBUTING.md)")
         subjects_heading, teams_heading = "Subjects", "Teams"
     return markdown([
         README_HEADER, "# Awesome Lean 4", "",
@@ -231,6 +232,7 @@ def pages(rows):
     yield "README.md", homepage("title", stats, mcp_rows, highlights)
     yield "README_zh.md", homepage("zh", stats, mcp_rows, highlights)
     yield "catalog.json", json.dumps(rows, ensure_ascii=False, indent=2) + "\n"
+    yield "feed.xml", atom()
 
 
 def main():

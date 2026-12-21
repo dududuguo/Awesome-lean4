@@ -1,5 +1,9 @@
 # Changelog · 更新日志
 
+## 2026-12-21
+
+- 新增 [RSS 订阅](https://raw.githubusercontent.com/dududuguo/Awesome-lean4/main/feed.xml)：每批更新一条，内容取自本更新日志，由 `python code/awesome.py --readme` 生成 [feed.xml](feed.xml)。中英文首页的更新日志旁可直接复制订阅地址。
+
 ## 2026-12-20
 
 - 更新 [OpenAI 数学仓库](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/386.md)的快照，新增 12 月 19 日发布的 6 个声明链接：ℚ 上椭圆曲线的 [BSD 秩猜想](docs/number-theory.md#diophantine)、椭圆曲线与数域上阿贝尔簇的 Tate–Shafarevich 群有限性、全局函数域上的完整 BSD 公式，以及有限域上曲面除子的 [Tate 猜想](docs/algebra.md#schemes)（ℚ_ℓ 与 ℤ_ℓ 系数）。
