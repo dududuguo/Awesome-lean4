@@ -9,7 +9,7 @@
 
 A repository can contain several Lean projects. The [catalog](catalog.json) counts each project directory once, even when it appears under several subjects.
 
-[简体中文](README_zh.md) · [Lean MCP servers](#lean-mcp-servers) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · [Changelog](CHANGELOG.md) · [Add your project](CONTRIBUTING.md)
+[简体中文](README_zh.md) · [Lean MCP servers](#lean-mcp-servers) · [By team](docs/teams.md) · [Usage guide](docs/usage.md) · [Changelog](CHANGELOG.md) ([RSS feed](https://raw.githubusercontent.com/dududuguo/Awesome-lean4/main/feed.xml)) · [Add your project](CONTRIBUTING.md)
 
 ## 17 repositories added on 2026-12-20
 
