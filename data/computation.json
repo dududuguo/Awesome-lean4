@@ -306,5 +306,21 @@
     "title": "Concurrent programs and partially ordered multisets",
     "rev": "2cbc9a17ab634218282ea1655da0018ad3d3e0ae",
     "lean": "4.32.2"
+  },
+  {
+    "areas": ["algorithms", "arithmetic"],
+    "repo": "OurGoldbachProofs/integer-skolem-lean",
+    "title": "Skolem problem for integer linear recurrences and effective Skolem–Mahler–Lech",
+    "rev": "77ed6ecda6b66925d5eb9ba94105793d3b68b5f7",
+    "lean": "4.36.0",
+    "keywords": "Skolem problem linear recurrence sequences Skolem Mahler Lech decidability 线性递推 可判定性 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["automata"],
+    "repo": "VictorTaelin/polyregular-lean",
+    "title": "Finite equivalence test for polyregular string functions (AI-generated, not yet reviewed)",
+    "rev": "98ce848503b3b3ff7bdedc6eb031255165e49cb6",
+    "lean": "4.34.0",
+    "keywords": "polyregular functions string transducers equivalence 多正则函数 字符串变换器"
   }
 ]

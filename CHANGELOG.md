@@ -1,5 +1,11 @@
 # Changelog · 更新日志
 
+## 2026-12-25
+
+- 新增 [Our Proof 平台](https://www.goldbach.tech/)的 35 个 Lean 4 仓库：平台主仓 [goldbach-proofs](docs/collections.md#papers)（Agent 领取引理、Lean 核验）、增量证明检查器 [leck](docs/collections.md#libraries)，以及 [OurGoldbachProofs](https://github.com/OurGoldbachProofs) 和 [Goldbach-Proofs](https://github.com/Goldbach-Proofs) 发布的成果，包括有限域上的孪生素数与哥德巴赫、Fouvry–Iwaniec 素数、[孙智伟猜想](docs/number-theory.md#arithmetic)、比尔猜想与广义费马方程、[Erdős 问题 #811 与 #953](docs/collections.md#erdos)、Ben Green 问题 40 与 56，以及《拓扑学公开问题 II》中的七题。[按团队查看](docs/teams.md#our-proof)。
+- 新增 13 个近期发布的仓库，包括 Bhavik Mehta 精简的 OpenAI 证明、Elad Hazan 的在线学习与优化库 [LeanRegret](docs/applied.md#optimization)、二维雅可比猜想（次数不超过 404）、正多边形的等分解与四等分、4×4×4 魔方上帝之数下界、[形式化经济学](docs/applied.md#economics)和[博弈论库](docs/applied.md#game-theory)。
+- 每日同步工作流改名为 Upstream sync，在 OpenAI 之外新增 Our Proof 平台：由 `github-actions[bot]` 更新两个组织的仓库快照、收录新仓库并按来源各开一个 PR 待审，见[来源与维护](docs/usage.md#sources)。
+
 ## 2026-12-21
 
 - 新增 [RSS 订阅](https://raw.githubusercontent.com/dududuguo/Awesome-lean4/main/feed.xml)：每批更新一条，内容取自本更新日志，由 `python code/awesome.py --readme` 生成 [feed.xml](feed.xml)。中英文首页的更新日志旁可直接复制订阅地址。

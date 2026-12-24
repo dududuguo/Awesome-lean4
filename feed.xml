@@ -5,8 +5,15 @@
   <id>https://github.com/dududuguo/Awesome-lean4</id>
   <link rel="self" href="https://raw.githubusercontent.com/dududuguo/Awesome-lean4/main/feed.xml"/>
   <link rel="alternate" href="https://github.com/dududuguo/Awesome-lean4/blob/main/CHANGELOG.md"/>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
   <author><name>Awesome Lean 4</name></author>
+  <entry>
+    <title>2026-12-25 更新</title>
+    <id>tag:github.com,2026-12-25:dududuguo/Awesome-lean4/changelog/2026-12-25</id>
+    <link rel="alternate" href="https://github.com/dududuguo/Awesome-lean4/blob/main/CHANGELOG.md#2026-12-25"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;新增 &lt;a href="https://www.goldbach.tech/"&gt;Our Proof 平台&lt;/a&gt;的 35 个 Lean 4 仓库：平台主仓 &lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/collections.md#papers"&gt;goldbach-proofs&lt;/a&gt;（Agent 领取引理、Lean 核验）、增量证明检查器 &lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/collections.md#libraries"&gt;leck&lt;/a&gt;，以及 &lt;a href="https://github.com/OurGoldbachProofs"&gt;OurGoldbachProofs&lt;/a&gt; 和 &lt;a href="https://github.com/Goldbach-Proofs"&gt;Goldbach-Proofs&lt;/a&gt; 发布的成果，包括有限域上的孪生素数与哥德巴赫、Fouvry–Iwaniec 素数、&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/number-theory.md#arithmetic"&gt;孙智伟猜想&lt;/a&gt;、比尔猜想与广义费马方程、&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/collections.md#erdos"&gt;Erdős 问题 #811 与 #953&lt;/a&gt;、Ben Green 问题 40 与 56，以及《拓扑学公开问题 II》中的七题。&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/teams.md#our-proof"&gt;按团队查看&lt;/a&gt;。&lt;/li&gt;&lt;li&gt;新增 13 个近期发布的仓库，包括 Bhavik Mehta 精简的 OpenAI 证明、Elad Hazan 的在线学习与优化库 &lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/applied.md#optimization"&gt;LeanRegret&lt;/a&gt;、二维雅可比猜想（次数不超过 404）、正多边形的等分解与四等分、4×4×4 魔方上帝之数下界、&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/applied.md#economics"&gt;形式化经济学&lt;/a&gt;和&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/applied.md#game-theory"&gt;博弈论库&lt;/a&gt;。&lt;/li&gt;&lt;li&gt;每日同步工作流改名为 Upstream sync，在 OpenAI 之外新增 Our Proof 平台：由 &lt;code&gt;github-actions[bot]&lt;/code&gt; 更新两个组织的仓库快照、收录新仓库并按来源各开一个 PR 待审，见&lt;a href="https://github.com/dududuguo/Awesome-lean4/blob/main/docs/usage.md#sources"&gt;来源与维护&lt;/a&gt;。&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>2026-12-21 更新</title>
     <id>tag:github.com,2026-12-21:dududuguo/Awesome-lean4/changelog/2026-12-21</id>

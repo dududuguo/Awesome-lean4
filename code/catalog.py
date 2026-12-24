@@ -22,6 +22,8 @@ TEAMS = {
     "axiommath": "Axiom Math",
     "math-inc": "Math Inc",
     "project-numina": "Project Numina",
+    "ourgoldbachproofs": "Our Proof",
+    "goldbach-proofs": "Goldbach Proofs",
 }
 SOURCE = re.compile(r"([\w./+-]+\.lean)#L([1-9]\d*)")
 

@@ -5,7 +5,7 @@
 
 Teams are grouped by GitHub owner. A project can include work from other contributors.
 
-[Anthropic](#anthropic) · [OpenAI](#openai) · [Plasma AI](#plasma-ai) · [Google DeepMind](#google-deepmind) · [Axiom Math](#axiom-math) · [Math Inc](#math-inc) · [Project Numina](#project-numina)
+[Anthropic](#anthropic) · [OpenAI](#openai) · [Plasma AI](#plasma-ai) · [Google DeepMind](#google-deepmind) · [Axiom Math](#axiom-math) · [Math Inc](#math-inc) · [Project Numina](#project-numina) · [Our Proof](#our-proof) · [Goldbach Proofs](#goldbach-proofs)
 
 ## Anthropic
 
@@ -241,3 +241,79 @@ Teams are grouped by GitHub owner. A project can include work from other contrib
   - [Effective upper bound](https://github.com/project-numina/BrascampLieb/blob/413f2bfd31100187eb6c2d632c9cbf12e3115494/BrascampLieb/Code/MainTheorems.lean#L142) · [Single-term estimate](https://github.com/project-numina/BrascampLieb/blob/413f2bfd31100187eb6c2d632c9cbf12e3115494/BrascampLieb/Code/MainTheorems.lean#L9) ([Use / 用法](https://github.com/project-numina/BrascampLieb/blob/413f2bfd31100187eb6c2d632c9cbf12e3115494/BrascampLieb/Code/MainTheorems.lean#L157))
 - [Property F and weak integrality of modular tensor categories](https://github.com/project-numina/mtc/tree/6f02d2142abf718232756a3f079c8c59e44e768e) · `project-numina/mtc` · [Lean 4.35.0](https://github.com/project-numina/mtc/blob/6f02d2142abf718232756a3f079c8c59e44e768e/lean-toolchain)
 - [Putnam 2025 solutions](https://github.com/project-numina/Numina-Putnam2025/tree/60d33c8ba19af905bd731e938ebde1c5b8c76519) · `project-numina/Numina-Putnam2025` · [Lean 4.26.0](https://github.com/project-numina/Numina-Putnam2025/blob/60d33c8ba19af905bd731e938ebde1c5b8c76519/lean-toolchain)
+
+## Our Proof
+
+[Number theory](#ourgoldbachproofs-number-theory) · [Algebra and algebraic geometry](#ourgoldbachproofs-algebra) · [Analysis and PDEs](#ourgoldbachproofs-analysis) · [Combinatorics and graphs](#ourgoldbachproofs-combinatorics) · [Geometry and topology](#ourgoldbachproofs-geometry) · [Theoretical computer science](#ourgoldbachproofs-computation) · [Libraries and problem sets](#ourgoldbachproofs-collections)
+
+<a name="ourgoldbachproofs-number-theory"></a>
+
+### Number theory
+
+- [Beal conjecture and generalized Fermat equations · Darmon big image and closed signatures](https://github.com/OurGoldbachProofs/beal-darmon-witt2-closures/tree/8f174267dc5bd3a6e193fa397f44503affdbcc43) · `OurGoldbachProofs/beal-darmon-witt2-closures` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/beal-darmon-witt2-closures/blob/8f174267dc5bd3a6e193fa397f44503affdbcc43/lean-toolchain)
+- [Bombieri–Vinogradov for Fouvry–Iwaniec primes and Artin primitive roots](https://github.com/OurGoldbachProofs/fouvry-iwaniec-bv-and-artin/tree/ad041d9b050fe183b370bfed02576badde8e61c7) · `OurGoldbachProofs/fouvry-iwaniec-bv-and-artin` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/fouvry-iwaniec-bv-and-artin/blob/ad041d9b050fe183b370bfed02576badde8e61c7/lean-toolchain)
+- [Elliptic Artin conjecture for non-CM curves of rank at least 7](https://github.com/OurGoldbachProofs/non-cm-elliptic-artin/tree/3a1296a80008c4fc3680056755007900908f313f) · `OurGoldbachProofs/non-cm-elliptic-artin` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/non-cm-elliptic-artin/blob/3a1296a80008c4fc3680056755007900908f313f/lean-toolchain)
+- [Erdős–Kac local law for growing shifts on fixed progressions](https://github.com/OurGoldbachProofs/moving-shift-erdos-kac/tree/c99013de01bcbc71c50cd0771b0efd7ab7b595d3) · `OurGoldbachProofs/moving-shift-erdos-kac` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/moving-shift-erdos-kac/blob/c99013de01bcbc71c50cd0771b0efd7ab7b595d3/lean-toolchain)
+- [Every large even integer is a Fouvry–Iwaniec prime plus a squarefree rough P₆](https://github.com/OurGoldbachProofs/fi-prime-plus-p6/tree/a12943ee69820f720a0f977bab0fc35298652552) · `OurGoldbachProofs/fi-prime-plus-p6` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/fi-prime-plus-p6/blob/a12943ee69820f720a0f977bab0fc35298652552/lean-toolchain)
+- [Gaussian integers as sums of five odd Gaussian prime squares](https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/tree/fd618e186734b2d781d3657ac51202564a7eb412) · `OurGoldbachProofs/gaussian-five-prime-squares` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/blob/fd618e186734b2d781d3657ac51202564a7eb412/lean-toolchain)
+- [Goldbach, Möbius in progressions and parity problems over ℤ and F_q[T] · tasks and certificates](https://github.com/OurGoldbachProofs/NappuHidda-fq-goldbach-tools/tree/7a46e5bbddab7a4dac6f8fabec8e1d79dab8a4cf) · `OurGoldbachProofs/NappuHidda-fq-goldbach-tools` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/NappuHidda-fq-goldbach-tools/blob/7a46e5bbddab7a4dac6f8fabec8e1d79dab8a4cf/lean-toolchain)
+- [Kellner’s conjecture on denominators of Bernoulli polynomials (OEIS A195441)](https://github.com/OurGoldbachProofs/kellner-bernoulli-denominators/tree/77f33c76d9acd8169c3033f65edb323342866af5) · `OurGoldbachProofs/kellner-bernoulli-denominators` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/kellner-bernoulli-denominators/blob/77f33c76d9acd8169c3033f65edb323342866af5/lean-toolchain)
+- [Local law for ratios of consecutive divisor counts](https://github.com/OurGoldbachProofs/adjacent-divisor-ratio/tree/9077c0164f620460eb93f409b26751aecdef6f3a) · `OurGoldbachProofs/adjacent-divisor-ratio` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/adjacent-divisor-ratio/blob/9077c0164f620460eb93f409b26751aecdef6f3a/lean-toolchain)
+- [Twin primes and binary Goldbach over every fixed finite field](https://github.com/OurGoldbachProofs/finite-field-twin-primes-goldbach/tree/ccb4f4160929102332f1be715db558f71ec56f77) · `OurGoldbachProofs/finite-field-twin-primes-goldbach` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/finite-field-twin-primes-goldbach/blob/ccb4f4160929102332f1be715db558f71ec56f77/lean-toolchain)
+- [Twin primes and strong binary Goldbach over F_q[T] in characteristic 2](https://github.com/OurGoldbachProofs/char2-twin-primes-goldbach/tree/2e6d1e78af486f51b2bc631ca56333f2388afceb) · `OurGoldbachProofs/char2-twin-primes-goldbach` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/char2-twin-primes-goldbach/blob/2e6d1e78af486f51b2bc631ca56333f2388afceb/lean-toolchain)
+- [Two-point Liouville correlations uniform over all shifts up to N](https://github.com/OurGoldbachProofs/liouville-uniform-shifts/tree/bee5222beefc5baeb491a3094b83259740a0348f) · `OurGoldbachProofs/liouville-uniform-shifts` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/liouville-uniform-shifts/blob/bee5222beefc5baeb491a3094b83259740a0348f/lean-toolchain)
+- [Two-point Möbius and Liouville correlations over F₃[T]](https://github.com/OurGoldbachProofs/fq-char3-exp-two-point-chowla/tree/adf51b6e13482bd782b31da81193d9cbaf045104) · `OurGoldbachProofs/fq-char3-exp-two-point-chowla` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/fq-char3-exp-two-point-chowla/blob/adf51b6e13482bd782b31da81193d9cbaf045104/lean-toolchain)
+- [Uniform torsion bounds for abelian surfaces (from Strong Bombieri–Lang and ERH)](https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion/tree/6b88beb47aca8505e4677b72e1a93dda014e82ee) · `OurGoldbachProofs/abelian-surface-uniform-torsion` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion/blob/6b88beb47aca8505e4677b72e1a93dda014e82ee/lean-toolchain)
+- [Vilenkin–Dirichlet digit pairing · scaffold with ten Goldbach.tech proof tasks](https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing/tree/aa55e069941165a1d174bb32ba8772da427ff1d2) · `OurGoldbachProofs/vilenkin-dirichlet-pairing` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing/blob/aa55e069941165a1d174bb32ba8772da427ff1d2/lean-toolchain)
+- [Zeros in the binary expansion of n² tend to infinity (OEIS A214560)](https://github.com/OurGoldbachProofs/oeis-a214560/tree/6f466c5917a4530a40d542f09a4f5f3782aebe42) · `OurGoldbachProofs/oeis-a214560` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/oeis-a214560/blob/6f466c5917a4530a40d542f09a4f5f3782aebe42/lean-toolchain)
+- [Zhi-Wei Sun’s conjectures · proofs and refutations for 13 OEIS entries](https://github.com/OurGoldbachProofs/zhi-wei-sun-conjectures/tree/b91c537bd7e024e829f2de4cfc4220640de391c1) · `OurGoldbachProofs/zhi-wei-sun-conjectures` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/zhi-wei-sun-conjectures/blob/b91c537bd7e024e829f2de4cfc4220640de391c1/lean-toolchain)
+
+<a name="ourgoldbachproofs-algebra"></a>
+
+### Algebra and algebraic geometry
+
+- [Condensed mathematics, gaseous rings and light solid modules](https://github.com/OurGoldbachProofs/condensed-analytic-lean/tree/d3a30f9f5a2b36d308cc85914b2d0c263a2e89fd) · `OurGoldbachProofs/condensed-analytic-lean` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/condensed-analytic-lean/blob/d3a30f9f5a2b36d308cc85914b2d0c263a2e89fd/lean-toolchain)
+
+<a name="ourgoldbachproofs-analysis"></a>
+
+### Analysis and PDEs
+
+- [Uniqueness of Thomas–Fermi–Choquard ground states](https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness/tree/d8fc5d3d084e7cda4c033e367bf9fa443eb59e5a) · `OurGoldbachProofs/thomas-fermi-choquard-uniqueness` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness/blob/d8fc5d3d084e7cda4c033e367bf9fa443eb59e5a/lean-toolchain)
+
+<a name="ourgoldbachproofs-combinatorics"></a>
+
+### Combinatorics and graphs
+
+- [Ben Green’s problem 40 · refutation of the all-length divergence variant](https://github.com/OurGoldbachProofs/green-40-linear-covering/tree/b7359bf8059b074aecb6afc76e6852bb8e151898) · `OurGoldbachProofs/green-40-linear-covering` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/green-40-linear-covering/blob/b7359bf8059b074aecb6afc76e6852bb8e151898/lean-toolchain)
+- [Ben Green’s problem 56 · no prime-independent exponent in the s = 2 Gowers inverse bound](https://github.com/OurGoldbachProofs/green-56-uniform-exponent/tree/0a2f7f60dcd15eeb77e8d9bfd79bad437e113fc0) · `OurGoldbachProofs/green-56-uniform-exponent` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/green-56-uniform-exponent/blob/0a2f7f60dcd15eeb77e8d9bfd79bad437e113fc0/lean-toolchain)
+- [Fon-Der-Flaass bound for oriented graphs without induced directed 4-cycles](https://github.com/OurGoldbachProofs/fon-der-flaass-bound/tree/d68b087186f323d5e7e458e5e42547ffae2eaf9e) · `OurGoldbachProofs/fon-der-flaass-bound` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/fon-der-flaass-bound/blob/d68b087186f323d5e7e458e5e42547ffae2eaf9e/lean-toolchain)
+- [Hypergraph matching polynomials and zero-free polydiscs](https://github.com/OurGoldbachProofs/hypergraph-matching-tools/tree/10785dc0ff17c0b869a70626ed48739b3192ea14) · `OurGoldbachProofs/hypergraph-matching-tools` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/hypergraph-matching-tools/blob/10785dc0ff17c0b869a70626ed48739b3192ea14/lean-toolchain)
+- [Manyama’s two permutation-counting conjectures (OEIS A179967)](https://github.com/OurGoldbachProofs/oeis-a179967/tree/d07192294cfeee92d0fa4ec6abd7f9f7bccb16f5) · `OurGoldbachProofs/oeis-a179967` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/oeis-a179967/blob/d07192294cfeee92d0fa4ec6abd7f9f7bccb16f5/lean-toolchain)
+- [Permutation-avoidance game · second-player win for every pattern length k ≥ 3](https://github.com/OurGoldbachProofs/permutation-avoidance-game/tree/69b1f0a6824d168227f306c3a59172a95d511d74) · `OurGoldbachProofs/permutation-avoidance-game` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/permutation-avoidance-game/blob/69b1f0a6824d168227f306c3a59172a95d511d74/lean-toolchain)
+
+<a name="ourgoldbachproofs-geometry"></a>
+
+### Geometry and topology
+
+- [Problems 361, 383, 388, 389, 391 and 478 from Open Problems in Topology II](https://github.com/OurGoldbachProofs/topology-selection-and-covering/tree/70eb65d6f6266898e901a9d4d0582e78ac50d031) · `OurGoldbachProofs/topology-selection-and-covering` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/topology-selection-and-covering/blob/70eb65d6f6266898e901a9d4d0582e78ac50d031/lean-toolchain)
+
+<a name="ourgoldbachproofs-computation"></a>
+
+### Theoretical computer science
+
+- [Skolem problem for integer linear recurrences and effective Skolem–Mahler–Lech](https://github.com/OurGoldbachProofs/integer-skolem-lean/tree/77ed6ecda6b66925d5eb9ba94105793d3b68b5f7) · `OurGoldbachProofs/integer-skolem-lean` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/integer-skolem-lean/blob/77ed6ecda6b66925d5eb9ba94105793d3b68b5f7/lean-toolchain)
+
+<a name="ourgoldbachproofs-collections"></a>
+
+### Libraries and problem sets
+
+- [Erdős Problem #811 · rainbow C₆ case for large balanced complete graphs](https://github.com/OurGoldbachProofs/erdos-811-rainbow-cycle/tree/0f22185920aa42ae44333eb31d56ee671951e81c) · `OurGoldbachProofs/erdos-811-rainbow-cycle` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/erdos-811-rainbow-cycle/blob/0f22185920aa42ae44333eb31d56ee671951e81c/lean-toolchain)
+- [Erdős Problem #953 · area lower bound for planar sets avoiding integer distances](https://github.com/OurGoldbachProofs/erdos-p953/tree/55193b89e8e40d000c30ceb302d329c4d84727c2) · `OurGoldbachProofs/erdos-p953` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/erdos-p953/blob/55193b89e8e40d000c30ceb302d329c4d84727c2/lean-toolchain)
+
+## Goldbach Proofs
+
+- [Binary Corrádi–Kátai conjecture for all positive targets (vendored Dirichlet GRH)](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/tree/ed8973cdab5372e520a9be0f301d96791eddc615) · `Goldbach-Proofs/binary-goldbach-chowla` · [Lean 4.36.0](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/blob/ed8973cdab5372e520a9be0f301d96791eddc615/lean-toolchain)
+- [Granville’s conjecture 4.4 on smooth numbers in short intervals (vendored Dirichlet GRH)](https://github.com/Goldbach-Proofs/granville-smooth-intervals/tree/4e793b1b98d706ce79edee68abd05e42b6002020) · `Goldbach-Proofs/granville-smooth-intervals` · [Lean 4.36.0](https://github.com/Goldbach-Proofs/granville-smooth-intervals/blob/4e793b1b98d706ce79edee68abd05e42b6002020/lean-toolchain)
+- [Hildebrand’s conjecture · consecutive divisor-count ratios at all large scales](https://github.com/Goldbach-Proofs/two-point-local-limit-notes/tree/da4a4ce6d9eb74be5c6d1ab08d2b23403bc42d86) · `Goldbach-Proofs/two-point-local-limit-notes` · [Lean 4.36.0](https://github.com/Goldbach-Proofs/two-point-local-limit-notes/blob/da4a4ce6d9eb74be5c6d1ab08d2b23403bc42d86/lean-toolchain)
+- [leck · incremental proof checker for Lean 4 (Rust)](https://github.com/Goldbach-Proofs/leck/tree/982eb1684c2cba0238856dc6db3ebd703fe35744) · `Goldbach-Proofs/leck` · [Lean 4.36.0](https://github.com/Goldbach-Proofs/leck/blob/982eb1684c2cba0238856dc6db3ebd703fe35744/lean-toolchain)
+- [Linnik–Goldbach with three powers of two under GRH and Elliott–Halberstam](https://github.com/Goldbach-Proofs/linnik-goldbach-k3-grh-eh/tree/6188b52ac97b75ab0bcf78e3119d87aa7a3b7718) · `Goldbach-Proofs/linnik-goldbach-k3-grh-eh` · [Lean 4.36.0](https://github.com/Goldbach-Proofs/linnik-goldbach-k3-grh-eh/blob/6188b52ac97b75ab0bcf78e3119d87aa7a3b7718/lean-toolchain)

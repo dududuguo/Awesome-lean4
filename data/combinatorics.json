@@ -539,5 +539,78 @@
     "rev": "dfb06c18bba196b5aa5bcb3725fe9d201fb9a61a",
     "lean": "4.30.0",
     "keywords": "OEIS sequences 整数数列"
+  },
+  {
+    "areas": ["graph", "extremal"],
+    "repo": "OurGoldbachProofs/fon-der-flaass-bound",
+    "title": "Fon-Der-Flaass bound for oriented graphs without induced directed 4-cycles",
+    "rev": "d68b087186f323d5e7e458e5e42547ffae2eaf9e",
+    "lean": "4.36.0",
+    "keywords": "Fon-Der-Flaass oriented graphs directed four cycle Turan 定向图 有向圈 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["additive"],
+    "repo": "OurGoldbachProofs/green-40-linear-covering",
+    "title": "Ben Green’s problem 40 · refutation of the all-length divergence variant",
+    "rev": "b7359bf8059b074aecb6afc76e6852bb8e151898",
+    "lean": "4.36.0",
+    "keywords": "Ben Green open problems covering additive combinatorics counterexample 加法组合 反例 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["additive"],
+    "repo": "OurGoldbachProofs/green-56-uniform-exponent",
+    "title": "Ben Green’s problem 56 · no prime-independent exponent in the s = 2 Gowers inverse bound",
+    "rev": "0a2f7f60dcd15eeb77e8d9bfd79bad437e113fc0",
+    "lean": "4.36.0",
+    "keywords": "Ben Green Gowers norms inverse theorem counterexample Gowers 范数 逆定理 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["games"],
+    "repo": "OurGoldbachProofs/permutation-avoidance-game",
+    "title": "Permutation-avoidance game · second-player win for every pattern length k ≥ 3",
+    "rev": "69b1f0a6824d168227f306c3a59172a95d511d74",
+    "lean": "4.36.0",
+    "keywords": "permutation pattern avoidance game strategy 排列模式 博弈 必胜策略 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["graph", "enumeration"],
+    "repo": "OurGoldbachProofs/hypergraph-matching-tools",
+    "title": "Hypergraph matching polynomials and zero-free polydiscs",
+    "rev": "10785dc0ff17c0b869a70626ed48739b3192ea14",
+    "lean": "4.36.0",
+    "keywords": "hypergraph matching polynomial zero-free Fuss Catalan 超图 匹配多项式 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["enumeration"],
+    "repo": "OurGoldbachProofs/oeis-a179967",
+    "title": "Manyama’s two permutation-counting conjectures (OEIS A179967)",
+    "rev": "d07192294cfeee92d0fa4ec6abd7f9f7bccb16f5",
+    "lean": "4.36.0",
+    "keywords": "permutations counting generating function OEIS A179967 排列计数 生成函数 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["enumeration", "games"],
+    "repo": "jamf999/rubik-4x4-gods-number-lower-bounds",
+    "title": "Lower bounds for God’s number of the 4×4×4 Rubik’s Cube",
+    "rev": "b5855938971520ad48583e8715552a8f67d4e88d",
+    "lean": "4.37.1",
+    "root": "lean",
+    "keywords": "Rubik's cube God's number lower bound counting 魔方 上帝之数"
+  },
+  {
+    "areas": ["enumeration"],
+    "repo": "coldbean-s/gamma-free-matrices",
+    "title": "Counting weakly Γ-free binary matrices",
+    "rev": "df7cfd3a6bdf168551193596821032f87841bf59",
+    "lean": "4.19.0",
+    "keywords": "Gamma-free matrices binary matrices counting automaton 二元矩阵 计数 自动机"
+  },
+  {
+    "areas": ["matroids", "enumeration"],
+    "repo": "LimLi0930/posets-and-topologies-21",
+    "title": "Labeled posets and topologies on 21 points, counted",
+    "rev": "c63d5524fa11747b159c3024415f9ebb3d6d209e",
+    "lean": "4.19.0",
+    "keywords": "posets finite topologies counting OEIS 偏序集 有限拓扑 计数"
   }
 ]

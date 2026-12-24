@@ -1,4 +1,4 @@
-name: OpenAI sync
+name: Upstream sync
 
 on:
   schedule:
@@ -14,15 +14,28 @@ concurrency:
 
 jobs:
   sync:
-    name: Refresh OpenAI Lean repositories
+    name: Refresh ${{ matrix.name }} Lean repositories
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
       actions: write
       contents: write
       pull-requests: write
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - name: OpenAI
+            owners: openai
+            branch: bot/openai-sync
+          - name: Our Proof
+            owners: OurGoldbachProofs Goldbach-Proofs
+            branch: bot/our-proof-sync
     env:
-      BRANCH: bot/openai-sync
+      BRANCH: ${{ matrix.branch }}
+      OWNERS: ${{ matrix.owners }}
+      SOURCE: ${{ matrix.name }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -35,7 +48,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          python -B code/upstream.py --owner openai --summary "$RUNNER_TEMP/summary.md"
+          args=()
+          for owner in $OWNERS; do args+=(--owner "$owner"); done
+          python -B code/upstream.py "${args[@]}" --summary "$RUNNER_TEMP/summary.md"
           cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"
       - name: Regenerate pages and run the checks
         run: |
@@ -45,13 +60,13 @@ jobs:
       - name: Open or update the pull request
         run: |
           if git diff --quiet; then
-            echo "Nothing new from OpenAI."
+            echo "Nothing new from $SOURCE."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -C "$BRANCH"
-          git commit -am "Refresh OpenAI Lean repositories"
+          git commit -am "Refresh $SOURCE Lean repositories"
           if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null \
               && git fetch --depth=1 origin "$BRANCH" \
               && git diff --quiet FETCH_HEAD HEAD; then
@@ -60,17 +75,17 @@ jobs:
           fi
           git push --force origin "HEAD:$BRANCH"
           {
-            echo "Automatic update from \`code/upstream.py --owner openai\`. Review the titles and areas, then merge."
+            echo "Automatic update from \`code/upstream.py\` for $OWNERS. Review the titles and areas, then merge."
             echo
             cat "$RUNNER_TEMP/summary.md"
             echo
-            echo "Before merging, add declaration links for new results and an entry in CHANGELOG.md if needed."
+            echo "Before merging, file new repositories under their subject, add declaration links for new results and an entry in CHANGELOG.md if needed."
           } > "$RUNNER_TEMP/body.md"
           number=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
           if [ -n "$number" ]; then
             gh pr edit "$number" --body-file "$RUNNER_TEMP/body.md"
           else
-            gh pr create --base main --head "$BRANCH" --title "Refresh OpenAI Lean repositories" --body-file "$RUNNER_TEMP/body.md"
+            gh pr create --base main --head "$BRANCH" --title "Refresh $SOURCE Lean repositories" --body-file "$RUNNER_TEMP/body.md"
           fi
           # Pull requests opened with the workflow token do not trigger CI on their own.
           gh workflow run ci.yml --ref "$BRANCH"

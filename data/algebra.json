@@ -400,5 +400,21 @@
     "title": "Harder–Narasimhan theory",
     "rev": "20220e90b72c81d0c9008a96bf6735526cb2eaff",
     "lean": "4.31.0"
+  },
+  {
+    "areas": ["schemes"],
+    "repo": "OurGoldbachProofs/condensed-analytic-lean",
+    "title": "Condensed mathematics, gaseous rings and light solid modules",
+    "rev": "d3a30f9f5a2b36d308cc85914b2d0c263a2e89fd",
+    "lean": "4.36.0",
+    "keywords": "condensed mathematics Clausen Scholze gaseous rings solid modules 凝聚数学 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["polynomial"],
+    "repo": "siqiliu-tsinghua/jc2",
+    "title": "Two-dimensional Jacobian conjecture up to degree 404 in characteristic zero",
+    "rev": "330c2d843f7b4c6dbb2273a6e330c236340a276d",
+    "lean": "4.35.0",
+    "keywords": "Jacobian conjecture plane polynomial maps degree bound 雅可比猜想 多项式映射"
   }
 ]

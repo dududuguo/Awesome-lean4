@@ -110,5 +110,14 @@
     "rev": "fec0b5d1a03e90479945286532f89e4f22cfcd1e",
     "lean": "4.22.0-rc3",
     "keywords": "强化学习"
+  },
+  {
+    "areas": ["learning-theory", "networks"],
+    "repo": "jsmy-CTH/why-jepa-can-fail",
+    "title": "Why JEPA and LeJEPA can fail at every global optimum",
+    "rev": "cb374ec23ceb2db6fd827fa88c400dd51a0a979c",
+    "lean": "4.24.0",
+    "root": "lean",
+    "keywords": "JEPA LeJEPA self-supervised learning representation collapse 自监督学习 表征坍缩"
   }
 ]

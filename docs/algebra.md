@@ -9,11 +9,11 @@
 
 - [Group theory · 群论](#groups) (16)
 - [Rings and fields · 环与域](#rings) (12)
-- [Polynomials and computational algebra · 多项式与计算代数](#polynomial) (17)
+- [Polynomials and computational algebra · 多项式与计算代数](#polynomial) (18)
 - [Linear algebra and tensors · 线性代数与张量](#linear) (9)
 - [Lie theory and representations · 李代数与表示论](#lie) (5)
 - [Cluster algebras · 簇代数](#cluster) (2)
-- [Schemes and cohomology · 概形与上同调](#schemes) (11)
+- [Schemes and cohomology · 概形与上同调](#schemes) (12)
 - [Varieties and birational geometry · 代数簇与双有理几何](#birational) (13)
 - [Derived categories and stability · 导出范畴与稳定性](#stability) (3)
 
@@ -77,6 +77,7 @@
 - [LLL lattice reduction](https://github.com/leanprover/hex-lll/tree/ca30af2c6d5d846327a66268b8258b780dde5a91) · `leanprover/hex-lll` · [Lean 4.34.0-rc2](https://github.com/leanprover/hex-lll/blob/ca30af2c6d5d846327a66268b8258b780dde5a91/lean-toolchain)
 - [Monomial orders and polynomial arithmetic](https://github.com/WuProver/MonomialOrderedPolynomial/tree/395c5f73357e6f8a377c97108ae8eb2123c4bfe1) · `WuProver/MonomialOrderedPolynomial` · [Lean 4.29.0-rc8](https://github.com/WuProver/MonomialOrderedPolynomial/blob/395c5f73357e6f8a377c97108ae8eb2123c4bfe1/lean-toolchain)
 - [Syzygies of numerical semigroups](https://github.com/AxiomMath/fel-polynomial/tree/0d2b549fc6c999c22628b37d4c5fca05ab5baa8d) · `AxiomMath/fel-polynomial` · [Lean 4.34.0-rc2](https://github.com/AxiomMath/fel-polynomial/blob/0d2b549fc6c999c22628b37d4c5fca05ab5baa8d/lean-toolchain)
+- [Two-dimensional Jacobian conjecture up to degree 404 in characteristic zero](https://github.com/siqiliu-tsinghua/jc2/tree/330c2d843f7b4c6dbb2273a6e330c236340a276d) · `siqiliu-tsinghua/jc2` · [Lean 4.35.0](https://github.com/siqiliu-tsinghua/jc2/blob/330c2d843f7b4c6dbb2273a6e330c236340a276d/lean-toolchain)
 - [Algebraic numbers and number field arithmetic](https://github.com/leanprover/hex-number-field/tree/02723e08f9f2f343f51e27ae2a796304154bf0e9) · `leanprover/hex-number-field` · [Lean 4.35.0](https://github.com/leanprover/hex-number-field/blob/02723e08f9f2f343f51e27ae2a796304154bf0e9/lean-toolchain)
 - [Arithmetic circuit lower bounds for VP and VNP](https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp) · `anthropics/formal-math` · [Lean 4.33.1](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/lean-toolchain)
 - [Bombieri–Lang, Faltings cosets and Szpiro over number fields · Levent Alpöge et al. (mirror)](https://github.com/Deicyde/alpoge-dec14/tree/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05) · `Deicyde/alpoge-dec14` · [Lean 4.34.1](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/lean-toolchain)
@@ -132,6 +133,7 @@
 ## Schemes and cohomology · 概形与上同调
 
 - [Algebraic geometry](https://github.com/a-dangelo/Lean-AG/tree/35d2ef18d5c2b3800312c1b3e2c67d176a19e6fd) · `a-dangelo/Lean-AG` · [Lean 4.24.0](https://github.com/a-dangelo/Lean-AG/blob/35d2ef18d5c2b3800312c1b3e2c67d176a19e6fd/lean-toolchain)
+- [Condensed mathematics, gaseous rings and light solid modules](https://github.com/OurGoldbachProofs/condensed-analytic-lean/tree/d3a30f9f5a2b36d308cc85914b2d0c263a2e89fd) · `OurGoldbachProofs/condensed-analytic-lean` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/condensed-analytic-lean/blob/d3a30f9f5a2b36d308cc85914b2d0c263a2e89fd/lean-toolchain)
 - [Elliptic curves over schemes](https://github.com/kckennylau/EllipticCurve/tree/2b319cc0cc5d7d057c239955a1d127e2da9b5754) · `kckennylau/EllipticCurve` · [Lean 4.25.0-rc2](https://github.com/kckennylau/EllipticCurve/blob/2b319cc0cc5d7d057c239955a1d127e2da9b5754/lean-toolchain)
 - [Local complex analytic geometry and the Nullstellensatz](https://github.com/BochaoKong/nullstellensatz/tree/029697242294aea7989bf5d391199696a43490df) · `BochaoKong/nullstellensatz` · [Lean 4.32.0](https://github.com/BochaoKong/nullstellensatz/blob/029697242294aea7989bf5d391199696a43490df/lean-toolchain)
 - [Proétale cohomology](https://github.com/chrisflav/proetale/tree/c815a07678fc5937809e6d4c8af78a107b064056) · `chrisflav/proetale` · [Lean 4.30.0](https://github.com/chrisflav/proetale/blob/c815a07678fc5937809e6d4c8af78a107b064056/lean-toolchain)

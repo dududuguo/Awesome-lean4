@@ -7,20 +7,22 @@
 
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/geometry.json](../data/geometry.json)
 
-- [Euclidean geometry · 欧氏几何](#euclidean) (5)
+- [Euclidean geometry · 欧氏几何](#euclidean) (7)
 - [Sphere packing and lattices · 球堆积与格](#packings) (6)
 - [Convex bodies and polyhedra · 凸几何与多面体](#convex) (5)
 - [Kakeya and geometric Ramsey theory · 挂谷与几何拉姆齐理论](#incidence) (6)
-- [Topology and homotopy · 拓扑与同伦论](#topology) (13)
+- [Topology and homotopy · 拓扑与同伦论](#topology) (14)
 - [Manifolds and differential topology · 流形与微分拓扑](#manifolds) (10)
 
 <a name="euclidean"></a>
 
 ## Euclidean geometry · 欧氏几何
 
+- [Equidecompositions of regular polygons using at most four translations](https://github.com/kanicoro0/regular-polygon-four-translations/tree/78c2bb806cd3a7f0906d1ee198c0c29d89ad4eb8) · `kanicoro0/regular-polygon-four-translations` · [Lean 4.19.0](https://github.com/kanicoro0/regular-polygon-four-translations/blob/78c2bb806cd3a7f0906d1ee198c0c29d89ad4eb8/lean-toolchain)
 - [Euclidean geometry](https://github.com/project-numina/LeanGeo/tree/9212b89ef0cb08adb049b32f6332a1f2b9e551ab) · `project-numina/LeanGeo` · [Lean 4.15.0](https://github.com/project-numina/LeanGeo/blob/9212b89ef0cb08adb049b32f6332a1f2b9e551ab/lean-toolchain)
 - [Euclidean geometry benchmark · Numina copy](https://github.com/project-numina/LeanEuclid/tree/95fb0053b671806d236c783aa1da7432eeacf1b2) · `project-numina/LeanEuclid` · [Lean 4.8.0-rc2](https://github.com/project-numina/LeanEuclid/blob/95fb0053b671806d236c783aa1da7432eeacf1b2/lean-toolchain)
 - [Euclidean geometry benchmark · original repository](https://github.com/loganrjmurphy/LeanEuclid/tree/33a72c0fa83914202532998a2e7b8771295c3cc7) · `loganrjmurphy/LeanEuclid` · [Lean 4.19.0](https://github.com/loganrjmurphy/LeanEuclid/blob/33a72c0fa83914202532998a2e7b8771295c3cc7/lean-toolchain)
+- [Every regular polygon divides into four congruent parts](https://github.com/dtq1997/regular-polygons-in-four/tree/ba6bae3cdbe144e1ca83dc403bf22b58a14930cb) · `dtq1997/regular-polygons-in-four` · [Lean 4.37.1](https://github.com/dtq1997/regular-polygons-in-four/blob/ba6bae3cdbe144e1ca83dc403bf22b58a14930cb/lean-toolchain)
 - [Geodesic midpoint rigidity](https://github.com/JD-Jones-ASES/PlanarMidpoint/tree/148b39618710caf576189cbdb75551cec1735201) · `JD-Jones-ASES/PlanarMidpoint` · [Lean 4.35.0-rc3](https://github.com/JD-Jones-ASES/PlanarMidpoint/blob/148b39618710caf576189cbdb75551cec1735201/lean-toolchain)
 - [Synthetic Euclidean geometry](https://github.com/ah1112/synthetic_euclid_4/tree/4e20409da008849747314d734855ba4f745cd30a) · `ah1112/synthetic_euclid_4` · [Lean 4.28.0](https://github.com/ah1112/synthetic_euclid_4/blob/4e20409da008849747314d734855ba4f745cd30a/lean-toolchain)
 
@@ -77,6 +79,7 @@
 - [Banach–Tarski paradox](https://github.com/Bergschaf/lean-banach-tarski/tree/1c6bf6edb1dff258a7967a51986f7139bf89a51b) · `Bergschaf/lean-banach-tarski` · [Lean 4.25.0-rc2](https://github.com/Bergschaf/lean-banach-tarski/blob/1c6bf6edb1dff258a7967a51986f7139bf89a51b/lean-toolchain)
 - [Covering spaces](https://github.com/AlexKontorovich/CoveringSpacesProject/tree/0a4f80df363ca93c7028bf186203e733f2dcf1ca) · `AlexKontorovich/CoveringSpacesProject` · [Lean 4.29.0-rc8](https://github.com/AlexKontorovich/CoveringSpacesProject/blob/0a4f80df363ca93c7028bf186203e733f2dcf1ca/lean-toolchain)
 - [Directed topology](https://github.com/Dominique-Lawson/Directed-Topology-Lean-4/tree/009529606c66d37ef93b4b81b8587f71ce4d2c56) · `Dominique-Lawson/Directed-Topology-Lean-4` · [Lean 4.6.0-rc1](https://github.com/Dominique-Lawson/Directed-Topology-Lean-4/blob/009529606c66d37ef93b4b81b8587f71ce4d2c56/lean-toolchain)
+- [Problems 361, 383, 388, 389, 391 and 478 from Open Problems in Topology II](https://github.com/OurGoldbachProofs/topology-selection-and-covering/tree/70eb65d6f6266898e901a9d4d0582e78ac50d031) · `OurGoldbachProofs/topology-selection-and-covering` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/topology-selection-and-covering/blob/70eb65d6f6266898e901a9d4d0582e78ac50d031/lean-toolchain)
 - [Stable Adams conjecture at a prime](https://github.com/AxiomMath/StableAdams/tree/7c47f828a35db6ba4bb49c7835e50ae1480ba35c) · `AxiomMath/StableAdams` · [Lean 4.37.0-rc1](https://github.com/AxiomMath/StableAdams/blob/7c47f828a35db6ba4bb49c7835e50ae1480ba35c/lean-toolchain)
 - [Classification of compact surfaces](https://github.com/mccorvie/classification-of-surfaces/tree/e3c7230fe78d7b056a415d9ecae6f77887046b32) · `mccorvie/classification-of-surfaces` · [Lean 4.32.0](https://github.com/mccorvie/classification-of-surfaces/blob/e3c7230fe78d7b056a415d9ecae6f77887046b32/lean-toolchain)
 - [Classification of one-dimensional manifolds](https://github.com/sweeneyde/1mfld/tree/83e961ba28dd8182e7bae844756aba614eb1512e) · `sweeneyde/1mfld` · [Lean 4.33.0](https://github.com/sweeneyde/1mfld/blob/83e961ba28dd8182e7bae844756aba614eb1512e/lean-toolchain)

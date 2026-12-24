@@ -8,7 +8,7 @@
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/physics.json](../data/physics.json)
 
 - [Quantum mechanics and foundations · 量子力学与基础](#quantum) (4)
-- [Quantum information and many-body systems · 量子信息与多体系统](#quantum-information) (10)
+- [Quantum information and many-body systems · 量子信息与多体系统](#quantum-information) (11)
 - [Quantum algorithms and computing · 量子计算与算法](#quantum-computing) (7)
 - [Field theory and gauge theory · 场论与规范理论](#qft) (7)
 - [Mechanics and physical models · 经典力学与物理建模](#mechanics) (6)
@@ -36,6 +36,7 @@
 - [Single-qudit Clifford group](https://github.com/marozols/clifford-project/tree/b2d42aefdeef5bcc5f120598fea548fc9cf63e3c) · `marozols/clifford-project` · [Lean 4.31.0](https://github.com/marozols/clifford-project/blob/b2d42aefdeef5bcc5f120598fea548fc9cf63e3c/lean-toolchain)
 - [Tensor networks and matrix product states](https://github.com/LionSR/TNLean/tree/7e6de295be4ba18b89d8118b8fdb298b52eb9c3b) · `LionSR/TNLean` · [Lean 4.37.0-rc2](https://github.com/LionSR/TNLean/blob/7e6de295be4ba18b89d8118b8fdb298b52eb9c3b/lean-toolchain)
 - [Two-dimensional area law under a global spectral gap](https://github.com/AxiomMath/AreaLaw2D/tree/7768136b2e90d736e5de25a6d857b2ea4fdea7b2) · `AxiomMath/AreaLaw2D` · [Lean 4.33.0](https://github.com/AxiomMath/AreaLaw2D/blob/7768136b2e90d736e5de25a6d857b2ea4fdea7b2/lean-toolchain)
+- [Uncomputability of unassisted quantum channel capacity](https://github.com/CAIMEOX/QuantumCapacity/tree/6849aa7c3378e9b9aaa6cb08f4f8c394b9be3e34) · `CAIMEOX/QuantumCapacity` · [Lean 4.36.0-rc2](https://github.com/CAIMEOX/QuantumCapacity/blob/6849aa7c3378e9b9aaa6cb08f4f8c394b9be3e34/lean-toolchain)
 - [MIP* and recursively enumerable languages](https://github.com/LionSR/MIPStarRE/tree/6203928569d45956b9c3e1f808e8e1a9f0116f70) · `LionSR/MIPStarRE` · [Lean 4.35.0-rc2](https://github.com/LionSR/MIPStarRE/blob/6203928569d45956b9c3e1f808e8e1a9f0116f70/lean-toolchain)
 - [Quantum information and computation](https://github.com/Hayata-Yamasaki-Group/lean-quantum/tree/a1256b75b8df99c8b2112a771f5a470d5e06648e) · `Hayata-Yamasaki-Group/lean-quantum` · [Lean 4.29.0-rc6](https://github.com/Hayata-Yamasaki-Group/lean-quantum/blob/a1256b75b8df99c8b2112a771f5a470d5e06648e/lean-toolchain)
 

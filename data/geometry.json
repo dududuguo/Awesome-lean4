@@ -343,5 +343,29 @@
     "rev": "5845c7a2c1838138f1b73a862cb7225736977f77",
     "lean": "4.33.1",
     "keywords": "smooth Poincaré conjecture dimension four exotic sphere monopoles Levent Alpöge 光滑庞加莱猜想 怪球"
+  },
+  {
+    "areas": ["topology"],
+    "repo": "OurGoldbachProofs/topology-selection-and-covering",
+    "title": "Problems 361, 383, 388, 389, 391 and 478 from Open Problems in Topology II",
+    "rev": "70eb65d6f6266898e901a9d4d0582e78ac50d031",
+    "lean": "4.36.0",
+    "keywords": "Open Problems in Topology selection principles covering properties 选择原理 覆盖性质 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["euclidean"],
+    "repo": "kanicoro0/regular-polygon-four-translations",
+    "title": "Equidecompositions of regular polygons using at most four translations",
+    "rev": "78c2bb806cd3a7f0906d1ee198c0c29d89ad4eb8",
+    "lean": "4.19.0",
+    "keywords": "equidecomposition regular polygons translations scissors congruence 等分解 正多边形 平移"
+  },
+  {
+    "areas": ["euclidean"],
+    "repo": "dtq1997/regular-polygons-in-four",
+    "title": "Every regular polygon divides into four congruent parts",
+    "rev": "ba6bae3cdbe144e1ca83dc403bf22b58a14930cb",
+    "lean": "4.37.1",
+    "keywords": "regular polygons dissection congruent parts 正多边形 全等 分割"
   }
 ]

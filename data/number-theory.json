@@ -1453,5 +1453,174 @@
     "rev": "c348fdfd088dea0dd1ca62eeeba4045d86dc668b",
     "lean": "4.36.0",
     "keywords": "character sums Polya Vinogradov GRH grh-lean Levent Alpöge 特征和 波利亚 维诺格拉多夫"
+  },
+  {
+    "areas": ["primes"],
+    "repo": "OurGoldbachProofs/finite-field-twin-primes-goldbach",
+    "title": "Twin primes and binary Goldbach over every fixed finite field",
+    "rev": "ccb4f4160929102332f1be715db558f71ec56f77",
+    "lean": "4.36.0",
+    "keywords": "twin primes binary Goldbach function field F_q[T] 孪生素数 哥德巴赫 有限域 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["primes"],
+    "repo": "OurGoldbachProofs/char2-twin-primes-goldbach",
+    "title": "Twin primes and strong binary Goldbach over F_q[T] in characteristic 2",
+    "rev": "2e6d1e78af486f51b2bc631ca56333f2388afceb",
+    "lean": "4.36.0",
+    "keywords": "twin primes Goldbach characteristic two function field 孪生素数 哥德巴赫 特征二 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["primes"],
+    "repo": "OurGoldbachProofs/NappuHidda-fq-goldbach-tools",
+    "title": "Goldbach, Möbius in progressions and parity problems over ℤ and F_q[T] · tasks and certificates",
+    "rev": "7a46e5bbddab7a4dac6f8fabec8e1d79dab8a4cf",
+    "lean": "4.36.0",
+    "keywords": "Goldbach Mobius arithmetic progressions parity function field certificates 哥德巴赫 莫比乌斯 奇偶性 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["primes"],
+    "repo": "OurGoldbachProofs/fq-char3-exp-two-point-chowla",
+    "title": "Two-point Möbius and Liouville correlations over F₃[T]",
+    "rev": "adf51b6e13482bd782b31da81193d9cbaf045104",
+    "lean": "4.36.0",
+    "keywords": "Chowla Mobius Liouville correlations function field 莫比乌斯 刘维尔 相关 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["primes"],
+    "repo": "OurGoldbachProofs/liouville-uniform-shifts",
+    "title": "Two-point Liouville correlations uniform over all shifts up to N",
+    "rev": "bee5222beefc5baeb491a3094b83259740a0348f",
+    "lean": "4.36.0",
+    "keywords": "Liouville correlations shifts Chowla 刘维尔函数 相关 移位 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["primes"],
+    "repo": "OurGoldbachProofs/fi-prime-plus-p6",
+    "title": "Every large even integer is a Fouvry–Iwaniec prime plus a squarefree rough P₆",
+    "rev": "a12943ee69820f720a0f977bab0fc35298652552",
+    "lean": "4.36.0",
+    "keywords": "Fouvry Iwaniec primes almost primes Goldbach sieve 几乎素数 筛法 哥德巴赫 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["primes"],
+    "repo": "OurGoldbachProofs/fouvry-iwaniec-bv-and-artin",
+    "title": "Bombieri–Vinogradov for Fouvry–Iwaniec primes and Artin primitive roots",
+    "rev": "ad041d9b050fe183b370bfed02576badde8e61c7",
+    "lean": "4.36.0",
+    "keywords": "Bombieri Vinogradov Fouvry Iwaniec Artin primitive roots 原根 素数分布 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["primes", "number-fields"],
+    "repo": "OurGoldbachProofs/gaussian-five-prime-squares",
+    "title": "Gaussian integers as sums of five odd Gaussian prime squares",
+    "rev": "fd618e186734b2d781d3657ac51202564a7eb412",
+    "lean": "4.36.0",
+    "keywords": "Gaussian integers Gaussian primes Waring Goldbach squares 高斯整数 高斯素数 平方和 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["diophantine", "primes"],
+    "repo": "OurGoldbachProofs/non-cm-elliptic-artin",
+    "title": "Elliptic Artin conjecture for non-CM curves of rank at least 7",
+    "rev": "3a1296a80008c4fc3680056755007900908f313f",
+    "lean": "4.36.0",
+    "keywords": "elliptic Artin conjecture non-CM elliptic curves rank 椭圆曲线 Artin 猜想 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["diophantine"],
+    "repo": "OurGoldbachProofs/abelian-surface-uniform-torsion",
+    "title": "Uniform torsion bounds for abelian surfaces (from Strong Bombieri–Lang and ERH)",
+    "rev": "6b88beb47aca8505e4677b72e1a93dda014e82ee",
+    "lean": "4.36.0",
+    "keywords": "abelian surfaces torsion Merel uniform boundedness Bombieri Lang ERH 阿贝尔簇 挠点 一致有界 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["diophantine", "flt"],
+    "repo": "OurGoldbachProofs/beal-darmon-witt2-closures",
+    "title": "Beal conjecture and generalized Fermat equations · Darmon big image and closed signatures",
+    "rev": "8f174267dc5bd3a6e193fa397f44503affdbcc43",
+    "lean": "4.36.0",
+    "keywords": "Beal conjecture generalized Fermat Darmon Frey Mazur 比尔猜想 广义费马方程 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["arithmetic", "sequences"],
+    "repo": "OurGoldbachProofs/zhi-wei-sun-conjectures",
+    "title": "Zhi-Wei Sun’s conjectures · proofs and refutations for 13 OEIS entries",
+    "rev": "b91c537bd7e024e829f2de4cfc4220640de391c1",
+    "lean": "4.36.0",
+    "keywords": "Zhi-Wei Sun conjectures OEIS refutations 孙智伟 猜想 反例 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["arithmetic"],
+    "repo": "OurGoldbachProofs/oeis-a214560",
+    "title": "Zeros in the binary expansion of n² tend to infinity (OEIS A214560)",
+    "rev": "6f466c5917a4530a40d542f09a4f5f3782aebe42",
+    "lean": "4.36.0",
+    "keywords": "binary digits squares OEIS A214560 二进制 平方数 数位 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["arithmetic"],
+    "repo": "OurGoldbachProofs/kellner-bernoulli-denominators",
+    "title": "Kellner’s conjecture on denominators of Bernoulli polynomials (OEIS A195441)",
+    "rev": "77f33c76d9acd8169c3033f65edb323342866af5",
+    "lean": "4.36.0",
+    "keywords": "Bernoulli polynomials denominators Kellner OEIS A195441 伯努利多项式 分母 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["arithmetic"],
+    "repo": "OurGoldbachProofs/adjacent-divisor-ratio",
+    "title": "Local law for ratios of consecutive divisor counts",
+    "rev": "9077c0164f620460eb93f409b26751aecdef6f3a",
+    "lean": "4.36.0",
+    "keywords": "divisor function consecutive ratios local law Tao Teravainen 除数函数 局部律 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["arithmetic", "limits"],
+    "repo": "OurGoldbachProofs/moving-shift-erdos-kac",
+    "title": "Erdős–Kac local law for growing shifts on fixed progressions",
+    "rev": "c99013de01bcbc71c50cd0771b0efd7ab7b595d3",
+    "lean": "4.36.0",
+    "keywords": "Erdos Kac local limit theorem prime factors shifts 素因子个数 局部极限 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["exponential-sums"],
+    "repo": "OurGoldbachProofs/vilenkin-dirichlet-pairing",
+    "title": "Vilenkin–Dirichlet digit pairing · scaffold with ten Goldbach.tech proof tasks",
+    "rev": "aa55e069941165a1d174bb32ba8772da427ff1d2",
+    "lean": "4.36.0",
+    "keywords": "Vilenkin Dirichlet characters digits pairing proof tasks 数位 狄利克雷特征 证明任务 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "kind": "statements"
+  },
+  {
+    "areas": ["primes"],
+    "repo": "Goldbach-Proofs/binary-goldbach-chowla",
+    "title": "Binary Corrádi–Kátai conjecture for all positive targets (vendored Dirichlet GRH)",
+    "rev": "ed8973cdab5372e520a9be0f301d96791eddc615",
+    "lean": "4.36.0",
+    "keywords": "Corradi Katai binary Goldbach Chowla Liouville Mobius GRH 哥德巴赫 广义黎曼猜想 Goldbach Proofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["primes"],
+    "repo": "Goldbach-Proofs/granville-smooth-intervals",
+    "title": "Granville’s conjecture 4.4 on smooth numbers in short intervals (vendored Dirichlet GRH)",
+    "rev": "4e793b1b98d706ce79edee68abd05e42b6002020",
+    "lean": "4.36.0",
+    "keywords": "smooth numbers short intervals Granville GRH 光滑数 短区间 Goldbach Proofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["primes"],
+    "repo": "Goldbach-Proofs/linnik-goldbach-k3-grh-eh",
+    "title": "Linnik–Goldbach with three powers of two under GRH and Elliott–Halberstam",
+    "rev": "6188b52ac97b75ab0bcf78e3119d87aa7a3b7718",
+    "lean": "4.36.0",
+    "keywords": "Linnik Goldbach powers of two GRH Elliott Halberstam 哥德巴赫 2的幂 Goldbach Proofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["arithmetic", "limits"],
+    "repo": "Goldbach-Proofs/two-point-local-limit-notes",
+    "title": "Hildebrand’s conjecture · consecutive divisor-count ratios at all large scales",
+    "rev": "da4a4ce6d9eb74be5c6d1ab08d2b23403bc42d86",
+    "lean": "4.36.0",
+    "keywords": "Hildebrand conjecture divisor counts consecutive integers Erdos Kac 除数个数 局部极限 Goldbach Proofs goldbach.tech 哥德巴赫平台"
   }
 ]

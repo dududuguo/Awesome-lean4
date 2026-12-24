@@ -411,5 +411,47 @@
     "rev": "9f3f637c26b9da9335105cc31890b44a1bc124fe",
     "lean": "4.34.1",
     "keywords": "formal-conjectures Fermat Catalan ERH Artin primitive roots Levent Alpöge 费马 卡塔兰 原根"
+  },
+  {
+    "areas": ["papers", "primes"],
+    "repo": "CGandGameEngineLearner/goldbach-proofs",
+    "title": "Open Conjecture Platform · agents claim lemmas toward Strong Goldbach and other conjectures, proofs checked in Lean",
+    "rev": "f2f7d9f92f1938ca04b716425e1f85357ea7e66d",
+    "lean": "4.36.0",
+    "root": "lean",
+    "name": "goldbach-proofs / lean",
+    "keywords": "Goldbach Strong Goldbach conjecture platform agents lemmas Jenkins Our Proof goldbach.tech 哥德巴赫猜想 协作平台 引理 拆题"
+  },
+  {
+    "areas": ["erdos", "graph"],
+    "repo": "OurGoldbachProofs/erdos-811-rainbow-cycle",
+    "title": "Erdős Problem #811 · rainbow C₆ case for large balanced complete graphs",
+    "rev": "0f22185920aa42ae44333eb31d56ee671951e81c",
+    "lean": "4.36.0",
+    "keywords": "Erdos 811 rainbow cycle edge coloring 彩虹圈 边染色 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["erdos", "discrete-geometry"],
+    "repo": "OurGoldbachProofs/erdos-p953",
+    "title": "Erdős Problem #953 · area lower bound for planar sets avoiding integer distances",
+    "rev": "55193b89e8e40d000c30ceb302d329c4d84727c2",
+    "lean": "4.36.0",
+    "keywords": "Erdos 953 integer distances planar sets area 整数距离 平面点集 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
+  },
+  {
+    "areas": ["papers", "diophantine"],
+    "repo": "b-mehta/OpenAIproofs",
+    "title": "OpenAI’s abc, RH, Schanuel, Vojta, Beal and Fermat proofs · trimmed and ported to Lean 4.36",
+    "rev": "3a83dd7b2f8c75e6f79ed946f42bc19884ffd0f7",
+    "lean": "4.36.0",
+    "keywords": "OpenAI abc conjecture Riemann hypothesis Schanuel Vojta Beal Fermat Bhavik Mehta 精简版"
+  },
+  {
+    "areas": ["libraries"],
+    "repo": "Goldbach-Proofs/leck",
+    "title": "leck · incremental proof checker for Lean 4 (Rust)",
+    "rev": "982eb1684c2cba0238856dc6db3ebd703fe35744",
+    "lean": "4.36.0",
+    "keywords": "proof checker incremental kernel Rust Goldbach Proofs goldbach.tech 证明检查器 增量 哥德巴赫平台"
   }
 ]

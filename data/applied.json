@@ -186,5 +186,29 @@
     "title": "Engineering models and certificates",
     "rev": "1e0c6ccf9f2d69d9d0acbfa7ee836be1ecf3882a",
     "lean": "4.36.0"
+  },
+  {
+    "areas": ["optimization", "learning-theory"],
+    "repo": "eladhazan/LeanRegret",
+    "title": "Regret and convergence bounds for optimization, online learning and control",
+    "rev": "cf4cc76143f900b24a3f09bc9a26d2fa227b8486",
+    "lean": "4.35.0",
+    "keywords": "online learning regret convex optimization control Elad Hazan 在线学习 遗憾界 凸优化"
+  },
+  {
+    "areas": ["economics"],
+    "repo": "formal-economics/formal-economics",
+    "title": "Formal Economics · economic theory with recorded assumptions",
+    "rev": "0747db1a64949b3b1d744fa76eb46898fca7d518",
+    "lean": "4.31.0",
+    "keywords": "economics general equilibrium mechanism design assumptions 经济学 一般均衡"
+  },
+  {
+    "areas": ["game-theory"],
+    "repo": "hassanmunif/GameTheoryLib",
+    "title": "Game theory library built on Mathlib",
+    "rev": "ccce7ec5139534a296f042b9081f3fd85c7348e3",
+    "lean": "4.36.0",
+    "keywords": "game theory Nash equilibrium Mathlib 博弈论 纳什均衡"
   }
 ]

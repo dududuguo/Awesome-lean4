@@ -13,7 +13,7 @@
 - [Functional analysis and operators · 泛函分析与算子理论](#operators) (5)
 - [Measure and ergodic theory · 测度与遍历理论](#measure) (7)
 - [Interpolation and approximation · 插值与逼近](#interpolation) (2)
-- [PDEs and regularity · 偏微分方程与正则性](#pde) (13)
+- [PDEs and regularity · 偏微分方程与正则性](#pde) (14)
 - [Navier–Stokes and Euler · 流体力学与纳维–斯托克斯方程](#fluids) (5)
 
 <a name="real"></a>
@@ -129,6 +129,7 @@
 - [Partial differential equations](https://github.com/lean-dojo/PDEAtlas/tree/5667695a5658fd715b2b0066e961f33fe056b258) · `lean-dojo/PDEAtlas` · [Lean 4.36.0](https://github.com/lean-dojo/PDEAtlas/blob/5667695a5658fd715b2b0066e961f33fe056b258/lean-toolchain)
 - [Partial differential equations](https://github.com/weiran-sun/pde/tree/0ab5d79a0d7ad10deeb48b033c0025311214dc5c) · `weiran-sun/pde` · [Lean 4.30.0](https://github.com/weiran-sun/pde/blob/0ab5d79a0d7ad10deeb48b033c0025311214dc5c/lean-toolchain)
 - [Rellich–Kondrachov compact embedding](https://github.com/abenenson/rellich-kondrachov/tree/6d40b4ec1ef436cc3fc7e956b388fa444a06709c) · `abenenson/rellich-kondrachov` · [Lean 4.29.1](https://github.com/abenenson/rellich-kondrachov/blob/6d40b4ec1ef436cc3fc7e956b388fa444a06709c/lean-toolchain)
+- [Uniqueness of Thomas–Fermi–Choquard ground states](https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness/tree/d8fc5d3d084e7cda4c033e367bf9fa443eb59e5a) · `OurGoldbachProofs/thomas-fermi-choquard-uniqueness` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness/blob/d8fc5d3d084e7cda4c033e367bf9fa443eb59e5a/lean-toolchain)
 - [Calabi conjecture · Yau’s theorem](https://github.com/wxkj99/calabi-yau/tree/91b1ddf000c7028bc42ae6102eba0e2042eb37ff) · `wxkj99/calabi-yau` · [Lean 4.34.1](https://github.com/wxkj99/calabi-yau/blob/91b1ddf000c7028bc42ae6102eba0e2042eb37ff/lean-toolchain)
 - [Differential geometry and Ricci flow](https://github.com/qinz1yang/differential-geometry/tree/260d78bde1734eea2c25ed8b015c254d680f481f) · `qinz1yang/differential-geometry` · [Lean 4.36.0](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/lean-toolchain)
 - [Escauriaza–Seregin–Šverák theorem](https://github.com/scottnarmstrong/EscauriazaSereginSverak/tree/ae1a0e46086b9b16179dea76b41da10b01845151) · `scottnarmstrong/EscauriazaSereginSverak` · [Lean 4.35.0-rc2](https://github.com/scottnarmstrong/EscauriazaSereginSverak/blob/ae1a0e46086b9b16179dea76b41da10b01845151/lean-toolchain)

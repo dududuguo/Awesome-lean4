@@ -2907,6 +2907,411 @@
     "links": []
   },
   {
+    "project": "finite-field-twin-primes-goldbach",
+    "title": "Twin primes and binary Goldbach over every fixed finite field",
+    "topic": "Number theory",
+    "areas": [
+      "primes"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/finite-field-twin-primes-goldbach",
+    "root": "",
+    "rev": "ccb4f4160929102332f1be715db558f71ec56f77",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/finite-field-twin-primes-goldbach/tree/ccb4f4160929102332f1be715db558f71ec56f77",
+    "toolchain": "https://github.com/OurGoldbachProofs/finite-field-twin-primes-goldbach/blob/ccb4f4160929102332f1be715db558f71ec56f77/lean-toolchain",
+    "keywords": "twin primes binary Goldbach function field F_q[T] 孪生素数 哥德巴赫 有限域 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "char2-twin-primes-goldbach",
+    "title": "Twin primes and strong binary Goldbach over F_q[T] in characteristic 2",
+    "topic": "Number theory",
+    "areas": [
+      "primes"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/char2-twin-primes-goldbach",
+    "root": "",
+    "rev": "2e6d1e78af486f51b2bc631ca56333f2388afceb",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/char2-twin-primes-goldbach/tree/2e6d1e78af486f51b2bc631ca56333f2388afceb",
+    "toolchain": "https://github.com/OurGoldbachProofs/char2-twin-primes-goldbach/blob/2e6d1e78af486f51b2bc631ca56333f2388afceb/lean-toolchain",
+    "keywords": "twin primes Goldbach characteristic two function field 孪生素数 哥德巴赫 特征二 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "NappuHidda-fq-goldbach-tools",
+    "title": "Goldbach, Möbius in progressions and parity problems over ℤ and F_q[T] · tasks and certificates",
+    "topic": "Number theory",
+    "areas": [
+      "primes"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/NappuHidda-fq-goldbach-tools",
+    "root": "",
+    "rev": "7a46e5bbddab7a4dac6f8fabec8e1d79dab8a4cf",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/NappuHidda-fq-goldbach-tools/tree/7a46e5bbddab7a4dac6f8fabec8e1d79dab8a4cf",
+    "toolchain": "https://github.com/OurGoldbachProofs/NappuHidda-fq-goldbach-tools/blob/7a46e5bbddab7a4dac6f8fabec8e1d79dab8a4cf/lean-toolchain",
+    "keywords": "Goldbach Mobius arithmetic progressions parity function field certificates 哥德巴赫 莫比乌斯 奇偶性 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "fq-char3-exp-two-point-chowla",
+    "title": "Two-point Möbius and Liouville correlations over F₃[T]",
+    "topic": "Number theory",
+    "areas": [
+      "primes"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/fq-char3-exp-two-point-chowla",
+    "root": "",
+    "rev": "adf51b6e13482bd782b31da81193d9cbaf045104",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/fq-char3-exp-two-point-chowla/tree/adf51b6e13482bd782b31da81193d9cbaf045104",
+    "toolchain": "https://github.com/OurGoldbachProofs/fq-char3-exp-two-point-chowla/blob/adf51b6e13482bd782b31da81193d9cbaf045104/lean-toolchain",
+    "keywords": "Chowla Mobius Liouville correlations function field 莫比乌斯 刘维尔 相关 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "liouville-uniform-shifts",
+    "title": "Two-point Liouville correlations uniform over all shifts up to N",
+    "topic": "Number theory",
+    "areas": [
+      "primes"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/liouville-uniform-shifts",
+    "root": "",
+    "rev": "bee5222beefc5baeb491a3094b83259740a0348f",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/liouville-uniform-shifts/tree/bee5222beefc5baeb491a3094b83259740a0348f",
+    "toolchain": "https://github.com/OurGoldbachProofs/liouville-uniform-shifts/blob/bee5222beefc5baeb491a3094b83259740a0348f/lean-toolchain",
+    "keywords": "Liouville correlations shifts Chowla 刘维尔函数 相关 移位 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "fi-prime-plus-p6",
+    "title": "Every large even integer is a Fouvry–Iwaniec prime plus a squarefree rough P₆",
+    "topic": "Number theory",
+    "areas": [
+      "primes"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/fi-prime-plus-p6",
+    "root": "",
+    "rev": "a12943ee69820f720a0f977bab0fc35298652552",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/fi-prime-plus-p6/tree/a12943ee69820f720a0f977bab0fc35298652552",
+    "toolchain": "https://github.com/OurGoldbachProofs/fi-prime-plus-p6/blob/a12943ee69820f720a0f977bab0fc35298652552/lean-toolchain",
+    "keywords": "Fouvry Iwaniec primes almost primes Goldbach sieve 几乎素数 筛法 哥德巴赫 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "fouvry-iwaniec-bv-and-artin",
+    "title": "Bombieri–Vinogradov for Fouvry–Iwaniec primes and Artin primitive roots",
+    "topic": "Number theory",
+    "areas": [
+      "primes"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/fouvry-iwaniec-bv-and-artin",
+    "root": "",
+    "rev": "ad041d9b050fe183b370bfed02576badde8e61c7",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/fouvry-iwaniec-bv-and-artin/tree/ad041d9b050fe183b370bfed02576badde8e61c7",
+    "toolchain": "https://github.com/OurGoldbachProofs/fouvry-iwaniec-bv-and-artin/blob/ad041d9b050fe183b370bfed02576badde8e61c7/lean-toolchain",
+    "keywords": "Bombieri Vinogradov Fouvry Iwaniec Artin primitive roots 原根 素数分布 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "gaussian-five-prime-squares",
+    "title": "Gaussian integers as sums of five odd Gaussian prime squares",
+    "topic": "Number theory",
+    "areas": [
+      "primes",
+      "number-fields"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/gaussian-five-prime-squares",
+    "root": "",
+    "rev": "fd618e186734b2d781d3657ac51202564a7eb412",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/tree/fd618e186734b2d781d3657ac51202564a7eb412",
+    "toolchain": "https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/blob/fd618e186734b2d781d3657ac51202564a7eb412/lean-toolchain",
+    "keywords": "Gaussian integers Gaussian primes Waring Goldbach squares 高斯整数 高斯素数 平方和 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "non-cm-elliptic-artin",
+    "title": "Elliptic Artin conjecture for non-CM curves of rank at least 7",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine",
+      "primes"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/non-cm-elliptic-artin",
+    "root": "",
+    "rev": "3a1296a80008c4fc3680056755007900908f313f",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/non-cm-elliptic-artin/tree/3a1296a80008c4fc3680056755007900908f313f",
+    "toolchain": "https://github.com/OurGoldbachProofs/non-cm-elliptic-artin/blob/3a1296a80008c4fc3680056755007900908f313f/lean-toolchain",
+    "keywords": "elliptic Artin conjecture non-CM elliptic curves rank 椭圆曲线 Artin 猜想 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "abelian-surface-uniform-torsion",
+    "title": "Uniform torsion bounds for abelian surfaces (from Strong Bombieri–Lang and ERH)",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion",
+    "root": "",
+    "rev": "6b88beb47aca8505e4677b72e1a93dda014e82ee",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion/tree/6b88beb47aca8505e4677b72e1a93dda014e82ee",
+    "toolchain": "https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion/blob/6b88beb47aca8505e4677b72e1a93dda014e82ee/lean-toolchain",
+    "keywords": "abelian surfaces torsion Merel uniform boundedness Bombieri Lang ERH 阿贝尔簇 挠点 一致有界 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "beal-darmon-witt2-closures",
+    "title": "Beal conjecture and generalized Fermat equations · Darmon big image and closed signatures",
+    "topic": "Number theory",
+    "areas": [
+      "diophantine",
+      "flt"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/beal-darmon-witt2-closures",
+    "root": "",
+    "rev": "8f174267dc5bd3a6e193fa397f44503affdbcc43",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/beal-darmon-witt2-closures/tree/8f174267dc5bd3a6e193fa397f44503affdbcc43",
+    "toolchain": "https://github.com/OurGoldbachProofs/beal-darmon-witt2-closures/blob/8f174267dc5bd3a6e193fa397f44503affdbcc43/lean-toolchain",
+    "keywords": "Beal conjecture generalized Fermat Darmon Frey Mazur 比尔猜想 广义费马方程 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "zhi-wei-sun-conjectures",
+    "title": "Zhi-Wei Sun’s conjectures · proofs and refutations for 13 OEIS entries",
+    "topic": "Number theory",
+    "areas": [
+      "arithmetic",
+      "sequences"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/zhi-wei-sun-conjectures",
+    "root": "",
+    "rev": "b91c537bd7e024e829f2de4cfc4220640de391c1",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/zhi-wei-sun-conjectures/tree/b91c537bd7e024e829f2de4cfc4220640de391c1",
+    "toolchain": "https://github.com/OurGoldbachProofs/zhi-wei-sun-conjectures/blob/b91c537bd7e024e829f2de4cfc4220640de391c1/lean-toolchain",
+    "keywords": "Zhi-Wei Sun conjectures OEIS refutations 孙智伟 猜想 反例 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "oeis-a214560",
+    "title": "Zeros in the binary expansion of n² tend to infinity (OEIS A214560)",
+    "topic": "Number theory",
+    "areas": [
+      "arithmetic"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/oeis-a214560",
+    "root": "",
+    "rev": "6f466c5917a4530a40d542f09a4f5f3782aebe42",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/oeis-a214560/tree/6f466c5917a4530a40d542f09a4f5f3782aebe42",
+    "toolchain": "https://github.com/OurGoldbachProofs/oeis-a214560/blob/6f466c5917a4530a40d542f09a4f5f3782aebe42/lean-toolchain",
+    "keywords": "binary digits squares OEIS A214560 二进制 平方数 数位 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "kellner-bernoulli-denominators",
+    "title": "Kellner’s conjecture on denominators of Bernoulli polynomials (OEIS A195441)",
+    "topic": "Number theory",
+    "areas": [
+      "arithmetic"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/kellner-bernoulli-denominators",
+    "root": "",
+    "rev": "77f33c76d9acd8169c3033f65edb323342866af5",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/kellner-bernoulli-denominators/tree/77f33c76d9acd8169c3033f65edb323342866af5",
+    "toolchain": "https://github.com/OurGoldbachProofs/kellner-bernoulli-denominators/blob/77f33c76d9acd8169c3033f65edb323342866af5/lean-toolchain",
+    "keywords": "Bernoulli polynomials denominators Kellner OEIS A195441 伯努利多项式 分母 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "adjacent-divisor-ratio",
+    "title": "Local law for ratios of consecutive divisor counts",
+    "topic": "Number theory",
+    "areas": [
+      "arithmetic"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/adjacent-divisor-ratio",
+    "root": "",
+    "rev": "9077c0164f620460eb93f409b26751aecdef6f3a",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/adjacent-divisor-ratio/tree/9077c0164f620460eb93f409b26751aecdef6f3a",
+    "toolchain": "https://github.com/OurGoldbachProofs/adjacent-divisor-ratio/blob/9077c0164f620460eb93f409b26751aecdef6f3a/lean-toolchain",
+    "keywords": "divisor function consecutive ratios local law Tao Teravainen 除数函数 局部律 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "moving-shift-erdos-kac",
+    "title": "Erdős–Kac local law for growing shifts on fixed progressions",
+    "topic": "Number theory",
+    "areas": [
+      "arithmetic",
+      "limits"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/moving-shift-erdos-kac",
+    "root": "",
+    "rev": "c99013de01bcbc71c50cd0771b0efd7ab7b595d3",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/moving-shift-erdos-kac/tree/c99013de01bcbc71c50cd0771b0efd7ab7b595d3",
+    "toolchain": "https://github.com/OurGoldbachProofs/moving-shift-erdos-kac/blob/c99013de01bcbc71c50cd0771b0efd7ab7b595d3/lean-toolchain",
+    "keywords": "Erdos Kac local limit theorem prime factors shifts 素因子个数 局部极限 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "vilenkin-dirichlet-pairing",
+    "title": "Vilenkin–Dirichlet digit pairing · scaffold with ten Goldbach.tech proof tasks",
+    "topic": "Number theory",
+    "areas": [
+      "exponential-sums"
+    ],
+    "category": "number-theory",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing",
+    "root": "",
+    "rev": "aa55e069941165a1d174bb32ba8772da427ff1d2",
+    "kind": "statements",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing/tree/aa55e069941165a1d174bb32ba8772da427ff1d2",
+    "toolchain": "https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing/blob/aa55e069941165a1d174bb32ba8772da427ff1d2/lean-toolchain",
+    "keywords": "Vilenkin Dirichlet characters digits pairing proof tasks 数位 狄利克雷特征 证明任务 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "binary-goldbach-chowla",
+    "title": "Binary Corrádi–Kátai conjecture for all positive targets (vendored Dirichlet GRH)",
+    "topic": "Number theory",
+    "areas": [
+      "primes"
+    ],
+    "category": "number-theory",
+    "owner": "Goldbach-Proofs",
+    "repo": "https://github.com/Goldbach-Proofs/binary-goldbach-chowla",
+    "root": "",
+    "rev": "ed8973cdab5372e520a9be0f301d96791eddc615",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/Goldbach-Proofs/binary-goldbach-chowla/tree/ed8973cdab5372e520a9be0f301d96791eddc615",
+    "toolchain": "https://github.com/Goldbach-Proofs/binary-goldbach-chowla/blob/ed8973cdab5372e520a9be0f301d96791eddc615/lean-toolchain",
+    "keywords": "Corradi Katai binary Goldbach Chowla Liouville Mobius GRH 哥德巴赫 广义黎曼猜想 Goldbach Proofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "granville-smooth-intervals",
+    "title": "Granville’s conjecture 4.4 on smooth numbers in short intervals (vendored Dirichlet GRH)",
+    "topic": "Number theory",
+    "areas": [
+      "primes"
+    ],
+    "category": "number-theory",
+    "owner": "Goldbach-Proofs",
+    "repo": "https://github.com/Goldbach-Proofs/granville-smooth-intervals",
+    "root": "",
+    "rev": "4e793b1b98d706ce79edee68abd05e42b6002020",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/Goldbach-Proofs/granville-smooth-intervals/tree/4e793b1b98d706ce79edee68abd05e42b6002020",
+    "toolchain": "https://github.com/Goldbach-Proofs/granville-smooth-intervals/blob/4e793b1b98d706ce79edee68abd05e42b6002020/lean-toolchain",
+    "keywords": "smooth numbers short intervals Granville GRH 光滑数 短区间 Goldbach Proofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "linnik-goldbach-k3-grh-eh",
+    "title": "Linnik–Goldbach with three powers of two under GRH and Elliott–Halberstam",
+    "topic": "Number theory",
+    "areas": [
+      "primes"
+    ],
+    "category": "number-theory",
+    "owner": "Goldbach-Proofs",
+    "repo": "https://github.com/Goldbach-Proofs/linnik-goldbach-k3-grh-eh",
+    "root": "",
+    "rev": "6188b52ac97b75ab0bcf78e3119d87aa7a3b7718",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/Goldbach-Proofs/linnik-goldbach-k3-grh-eh/tree/6188b52ac97b75ab0bcf78e3119d87aa7a3b7718",
+    "toolchain": "https://github.com/Goldbach-Proofs/linnik-goldbach-k3-grh-eh/blob/6188b52ac97b75ab0bcf78e3119d87aa7a3b7718/lean-toolchain",
+    "keywords": "Linnik Goldbach powers of two GRH Elliott Halberstam 哥德巴赫 2的幂 Goldbach Proofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "two-point-local-limit-notes",
+    "title": "Hildebrand’s conjecture · consecutive divisor-count ratios at all large scales",
+    "topic": "Number theory",
+    "areas": [
+      "arithmetic",
+      "limits"
+    ],
+    "category": "number-theory",
+    "owner": "Goldbach-Proofs",
+    "repo": "https://github.com/Goldbach-Proofs/two-point-local-limit-notes",
+    "root": "",
+    "rev": "da4a4ce6d9eb74be5c6d1ab08d2b23403bc42d86",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/Goldbach-Proofs/two-point-local-limit-notes/tree/da4a4ce6d9eb74be5c6d1ab08d2b23403bc42d86",
+    "toolchain": "https://github.com/Goldbach-Proofs/two-point-local-limit-notes/blob/da4a4ce6d9eb74be5c6d1ab08d2b23403bc42d86/lean-toolchain",
+    "keywords": "Hildebrand conjecture divisor counts consecutive integers Erdos Kac 除数个数 局部极限 Goldbach Proofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
     "project": "CFSG",
     "title": "Classification of finite simple groups",
     "topic": "Algebra and algebraic geometry",
@@ -3926,6 +4331,44 @@
     "links": []
   },
   {
+    "project": "condensed-analytic-lean",
+    "title": "Condensed mathematics, gaseous rings and light solid modules",
+    "topic": "Algebra and algebraic geometry",
+    "areas": [
+      "schemes"
+    ],
+    "category": "algebra",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/condensed-analytic-lean",
+    "root": "",
+    "rev": "d3a30f9f5a2b36d308cc85914b2d0c263a2e89fd",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/condensed-analytic-lean/tree/d3a30f9f5a2b36d308cc85914b2d0c263a2e89fd",
+    "toolchain": "https://github.com/OurGoldbachProofs/condensed-analytic-lean/blob/d3a30f9f5a2b36d308cc85914b2d0c263a2e89fd/lean-toolchain",
+    "keywords": "condensed mathematics Clausen Scholze gaseous rings solid modules 凝聚数学 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "jc2",
+    "title": "Two-dimensional Jacobian conjecture up to degree 404 in characteristic zero",
+    "topic": "Algebra and algebraic geometry",
+    "areas": [
+      "polynomial"
+    ],
+    "category": "algebra",
+    "owner": "siqiliu-tsinghua",
+    "repo": "https://github.com/siqiliu-tsinghua/jc2",
+    "root": "",
+    "rev": "330c2d843f7b4c6dbb2273a6e330c236340a276d",
+    "kind": "project",
+    "lean": "4.35.0",
+    "url": "https://github.com/siqiliu-tsinghua/jc2/tree/330c2d843f7b4c6dbb2273a6e330c236340a276d",
+    "toolchain": "https://github.com/siqiliu-tsinghua/jc2/blob/330c2d843f7b4c6dbb2273a6e330c236340a276d/lean-toolchain",
+    "keywords": "Jacobian conjecture plane polynomial maps degree bound 雅可比猜想 多项式映射",
+    "links": []
+  },
+  {
     "project": "TanArctan",
     "title": "Integer values of tangent expressions",
     "topic": "Analysis and PDEs",
@@ -4765,6 +5208,25 @@
     "url": "https://github.com/tristanbuckmaster/navier-stokes/tree/ad53419de079eb8f95f60313473374624a348546/lean",
     "toolchain": "https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/lean/lean-toolchain",
     "keywords": "Navier Stokes finite-time blow-up unforced Levent Alpöge Tristan Buckmaster 纳维-斯托克斯 爆破 无外力",
+    "links": []
+  },
+  {
+    "project": "thomas-fermi-choquard-uniqueness",
+    "title": "Uniqueness of Thomas–Fermi–Choquard ground states",
+    "topic": "Analysis and PDEs",
+    "areas": [
+      "pde"
+    ],
+    "category": "analysis",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness",
+    "root": "",
+    "rev": "d8fc5d3d084e7cda4c033e367bf9fa443eb59e5a",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness/tree/d8fc5d3d084e7cda4c033e367bf9fa443eb59e5a",
+    "toolchain": "https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness/blob/d8fc5d3d084e7cda4c033e367bf9fa443eb59e5a/lean-toolchain",
+    "keywords": "Thomas Fermi Choquard ground states uniqueness variational 基态 唯一性 变分 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
     "links": []
   },
   {
@@ -6093,6 +6555,181 @@
     "links": []
   },
   {
+    "project": "fon-der-flaass-bound",
+    "title": "Fon-Der-Flaass bound for oriented graphs without induced directed 4-cycles",
+    "topic": "Combinatorics and graphs",
+    "areas": [
+      "graph",
+      "extremal"
+    ],
+    "category": "combinatorics",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/fon-der-flaass-bound",
+    "root": "",
+    "rev": "d68b087186f323d5e7e458e5e42547ffae2eaf9e",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/fon-der-flaass-bound/tree/d68b087186f323d5e7e458e5e42547ffae2eaf9e",
+    "toolchain": "https://github.com/OurGoldbachProofs/fon-der-flaass-bound/blob/d68b087186f323d5e7e458e5e42547ffae2eaf9e/lean-toolchain",
+    "keywords": "Fon-Der-Flaass oriented graphs directed four cycle Turan 定向图 有向圈 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "green-40-linear-covering",
+    "title": "Ben Green’s problem 40 · refutation of the all-length divergence variant",
+    "topic": "Combinatorics and graphs",
+    "areas": [
+      "additive"
+    ],
+    "category": "combinatorics",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/green-40-linear-covering",
+    "root": "",
+    "rev": "b7359bf8059b074aecb6afc76e6852bb8e151898",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/green-40-linear-covering/tree/b7359bf8059b074aecb6afc76e6852bb8e151898",
+    "toolchain": "https://github.com/OurGoldbachProofs/green-40-linear-covering/blob/b7359bf8059b074aecb6afc76e6852bb8e151898/lean-toolchain",
+    "keywords": "Ben Green open problems covering additive combinatorics counterexample 加法组合 反例 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "green-56-uniform-exponent",
+    "title": "Ben Green’s problem 56 · no prime-independent exponent in the s = 2 Gowers inverse bound",
+    "topic": "Combinatorics and graphs",
+    "areas": [
+      "additive"
+    ],
+    "category": "combinatorics",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/green-56-uniform-exponent",
+    "root": "",
+    "rev": "0a2f7f60dcd15eeb77e8d9bfd79bad437e113fc0",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/green-56-uniform-exponent/tree/0a2f7f60dcd15eeb77e8d9bfd79bad437e113fc0",
+    "toolchain": "https://github.com/OurGoldbachProofs/green-56-uniform-exponent/blob/0a2f7f60dcd15eeb77e8d9bfd79bad437e113fc0/lean-toolchain",
+    "keywords": "Ben Green Gowers norms inverse theorem counterexample Gowers 范数 逆定理 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "permutation-avoidance-game",
+    "title": "Permutation-avoidance game · second-player win for every pattern length k ≥ 3",
+    "topic": "Combinatorics and graphs",
+    "areas": [
+      "games"
+    ],
+    "category": "combinatorics",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/permutation-avoidance-game",
+    "root": "",
+    "rev": "69b1f0a6824d168227f306c3a59172a95d511d74",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/permutation-avoidance-game/tree/69b1f0a6824d168227f306c3a59172a95d511d74",
+    "toolchain": "https://github.com/OurGoldbachProofs/permutation-avoidance-game/blob/69b1f0a6824d168227f306c3a59172a95d511d74/lean-toolchain",
+    "keywords": "permutation pattern avoidance game strategy 排列模式 博弈 必胜策略 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "hypergraph-matching-tools",
+    "title": "Hypergraph matching polynomials and zero-free polydiscs",
+    "topic": "Combinatorics and graphs",
+    "areas": [
+      "graph",
+      "enumeration"
+    ],
+    "category": "combinatorics",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/hypergraph-matching-tools",
+    "root": "",
+    "rev": "10785dc0ff17c0b869a70626ed48739b3192ea14",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/hypergraph-matching-tools/tree/10785dc0ff17c0b869a70626ed48739b3192ea14",
+    "toolchain": "https://github.com/OurGoldbachProofs/hypergraph-matching-tools/blob/10785dc0ff17c0b869a70626ed48739b3192ea14/lean-toolchain",
+    "keywords": "hypergraph matching polynomial zero-free Fuss Catalan 超图 匹配多项式 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "oeis-a179967",
+    "title": "Manyama’s two permutation-counting conjectures (OEIS A179967)",
+    "topic": "Combinatorics and graphs",
+    "areas": [
+      "enumeration"
+    ],
+    "category": "combinatorics",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/oeis-a179967",
+    "root": "",
+    "rev": "d07192294cfeee92d0fa4ec6abd7f9f7bccb16f5",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/oeis-a179967/tree/d07192294cfeee92d0fa4ec6abd7f9f7bccb16f5",
+    "toolchain": "https://github.com/OurGoldbachProofs/oeis-a179967/blob/d07192294cfeee92d0fa4ec6abd7f9f7bccb16f5/lean-toolchain",
+    "keywords": "permutations counting generating function OEIS A179967 排列计数 生成函数 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "rubik-4x4-gods-number-lower-bounds",
+    "title": "Lower bounds for God’s number of the 4×4×4 Rubik’s Cube",
+    "topic": "Combinatorics and graphs",
+    "areas": [
+      "enumeration",
+      "games"
+    ],
+    "category": "combinatorics",
+    "owner": "jamf999",
+    "repo": "https://github.com/jamf999/rubik-4x4-gods-number-lower-bounds",
+    "root": "lean",
+    "rev": "b5855938971520ad48583e8715552a8f67d4e88d",
+    "kind": "project",
+    "lean": "4.37.1",
+    "url": "https://github.com/jamf999/rubik-4x4-gods-number-lower-bounds/tree/b5855938971520ad48583e8715552a8f67d4e88d/lean",
+    "toolchain": "https://github.com/jamf999/rubik-4x4-gods-number-lower-bounds/blob/b5855938971520ad48583e8715552a8f67d4e88d/lean/lean-toolchain",
+    "keywords": "Rubik's cube God's number lower bound counting 魔方 上帝之数",
+    "links": []
+  },
+  {
+    "project": "gamma-free-matrices",
+    "title": "Counting weakly Γ-free binary matrices",
+    "topic": "Combinatorics and graphs",
+    "areas": [
+      "enumeration"
+    ],
+    "category": "combinatorics",
+    "owner": "coldbean-s",
+    "repo": "https://github.com/coldbean-s/gamma-free-matrices",
+    "root": "",
+    "rev": "df7cfd3a6bdf168551193596821032f87841bf59",
+    "kind": "project",
+    "lean": "4.19.0",
+    "url": "https://github.com/coldbean-s/gamma-free-matrices/tree/df7cfd3a6bdf168551193596821032f87841bf59",
+    "toolchain": "https://github.com/coldbean-s/gamma-free-matrices/blob/df7cfd3a6bdf168551193596821032f87841bf59/lean-toolchain",
+    "keywords": "Gamma-free matrices binary matrices counting automaton 二元矩阵 计数 自动机",
+    "links": []
+  },
+  {
+    "project": "posets-and-topologies-21",
+    "title": "Labeled posets and topologies on 21 points, counted",
+    "topic": "Combinatorics and graphs",
+    "areas": [
+      "matroids",
+      "enumeration"
+    ],
+    "category": "combinatorics",
+    "owner": "LimLi0930",
+    "repo": "https://github.com/LimLi0930/posets-and-topologies-21",
+    "root": "",
+    "rev": "c63d5524fa11747b159c3024415f9ebb3d6d209e",
+    "kind": "project",
+    "lean": "4.19.0",
+    "url": "https://github.com/LimLi0930/posets-and-topologies-21/tree/c63d5524fa11747b159c3024415f9ebb3d6d209e",
+    "toolchain": "https://github.com/LimLi0930/posets-and-topologies-21/blob/c63d5524fa11747b159c3024415f9ebb3d6d209e/lean-toolchain",
+    "keywords": "posets finite topologies counting OEIS 偏序集 有限拓扑 计数",
+    "links": []
+  },
+  {
     "project": "synthetic_euclid_4",
     "title": "Synthetic Euclidean geometry",
     "topic": "Geometry and topology",
@@ -6895,6 +7532,63 @@
     "url": "https://github.com/manolesc/ExoticFourSphere/tree/5845c7a2c1838138f1b73a862cb7225736977f77",
     "toolchain": "https://github.com/manolesc/ExoticFourSphere/blob/5845c7a2c1838138f1b73a862cb7225736977f77/lean-toolchain",
     "keywords": "smooth Poincaré conjecture dimension four exotic sphere monopoles Levent Alpöge 光滑庞加莱猜想 怪球",
+    "links": []
+  },
+  {
+    "project": "topology-selection-and-covering",
+    "title": "Problems 361, 383, 388, 389, 391 and 478 from Open Problems in Topology II",
+    "topic": "Geometry and topology",
+    "areas": [
+      "topology"
+    ],
+    "category": "geometry",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/topology-selection-and-covering",
+    "root": "",
+    "rev": "70eb65d6f6266898e901a9d4d0582e78ac50d031",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/topology-selection-and-covering/tree/70eb65d6f6266898e901a9d4d0582e78ac50d031",
+    "toolchain": "https://github.com/OurGoldbachProofs/topology-selection-and-covering/blob/70eb65d6f6266898e901a9d4d0582e78ac50d031/lean-toolchain",
+    "keywords": "Open Problems in Topology selection principles covering properties 选择原理 覆盖性质 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "regular-polygon-four-translations",
+    "title": "Equidecompositions of regular polygons using at most four translations",
+    "topic": "Geometry and topology",
+    "areas": [
+      "euclidean"
+    ],
+    "category": "geometry",
+    "owner": "kanicoro0",
+    "repo": "https://github.com/kanicoro0/regular-polygon-four-translations",
+    "root": "",
+    "rev": "78c2bb806cd3a7f0906d1ee198c0c29d89ad4eb8",
+    "kind": "project",
+    "lean": "4.19.0",
+    "url": "https://github.com/kanicoro0/regular-polygon-four-translations/tree/78c2bb806cd3a7f0906d1ee198c0c29d89ad4eb8",
+    "toolchain": "https://github.com/kanicoro0/regular-polygon-four-translations/blob/78c2bb806cd3a7f0906d1ee198c0c29d89ad4eb8/lean-toolchain",
+    "keywords": "equidecomposition regular polygons translations scissors congruence 等分解 正多边形 平移",
+    "links": []
+  },
+  {
+    "project": "regular-polygons-in-four",
+    "title": "Every regular polygon divides into four congruent parts",
+    "topic": "Geometry and topology",
+    "areas": [
+      "euclidean"
+    ],
+    "category": "geometry",
+    "owner": "dtq1997",
+    "repo": "https://github.com/dtq1997/regular-polygons-in-four",
+    "root": "",
+    "rev": "ba6bae3cdbe144e1ca83dc403bf22b58a14930cb",
+    "kind": "project",
+    "lean": "4.37.1",
+    "url": "https://github.com/dtq1997/regular-polygons-in-four/tree/ba6bae3cdbe144e1ca83dc403bf22b58a14930cb",
+    "toolchain": "https://github.com/dtq1997/regular-polygons-in-four/blob/ba6bae3cdbe144e1ca83dc403bf22b58a14930cb/lean-toolchain",
+    "keywords": "regular polygons dissection congruent parts 正多边形 全等 分割",
     "links": []
   },
   {
@@ -7810,6 +8504,26 @@
     "links": []
   },
   {
+    "project": "why-jepa-can-fail",
+    "title": "Why JEPA and LeJEPA can fail at every global optimum",
+    "topic": "Machine learning",
+    "areas": [
+      "learning-theory",
+      "networks"
+    ],
+    "category": "learning",
+    "owner": "jsmy-CTH",
+    "repo": "https://github.com/jsmy-CTH/why-jepa-can-fail",
+    "root": "lean",
+    "rev": "cb374ec23ceb2db6fd827fa88c400dd51a0a979c",
+    "kind": "project",
+    "lean": "4.24.0",
+    "url": "https://github.com/jsmy-CTH/why-jepa-can-fail/tree/cb374ec23ceb2db6fd827fa88c400dd51a0a979c/lean",
+    "toolchain": "https://github.com/jsmy-CTH/why-jepa-can-fail/blob/cb374ec23ceb2db6fd827fa88c400dd51a0a979c/lean/lean-toolchain",
+    "keywords": "JEPA LeJEPA self-supervised learning representation collapse 自监督学习 表征坍缩",
+    "links": []
+  },
+  {
     "project": "morew",
     "title": "Optimization rewriting",
     "topic": "Optimization and applied mathematics",
@@ -8312,6 +9026,64 @@
     "url": "https://github.com/englib-community/Englib/tree/1e0c6ccf9f2d69d9d0acbfa7ee836be1ecf3882a",
     "toolchain": "https://github.com/englib-community/Englib/blob/1e0c6ccf9f2d69d9d0acbfa7ee836be1ecf3882a/lean-toolchain",
     "keywords": "",
+    "links": []
+  },
+  {
+    "project": "LeanRegret",
+    "title": "Regret and convergence bounds for optimization, online learning and control",
+    "topic": "Optimization and applied mathematics",
+    "areas": [
+      "optimization",
+      "learning-theory"
+    ],
+    "category": "applied",
+    "owner": "eladhazan",
+    "repo": "https://github.com/eladhazan/LeanRegret",
+    "root": "",
+    "rev": "cf4cc76143f900b24a3f09bc9a26d2fa227b8486",
+    "kind": "project",
+    "lean": "4.35.0",
+    "url": "https://github.com/eladhazan/LeanRegret/tree/cf4cc76143f900b24a3f09bc9a26d2fa227b8486",
+    "toolchain": "https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/lean-toolchain",
+    "keywords": "online learning regret convex optimization control Elad Hazan 在线学习 遗憾界 凸优化",
+    "links": []
+  },
+  {
+    "project": "formal-economics",
+    "title": "Formal Economics · economic theory with recorded assumptions",
+    "topic": "Optimization and applied mathematics",
+    "areas": [
+      "economics"
+    ],
+    "category": "applied",
+    "owner": "formal-economics",
+    "repo": "https://github.com/formal-economics/formal-economics",
+    "root": "",
+    "rev": "0747db1a64949b3b1d744fa76eb46898fca7d518",
+    "kind": "project",
+    "lean": "4.31.0",
+    "url": "https://github.com/formal-economics/formal-economics/tree/0747db1a64949b3b1d744fa76eb46898fca7d518",
+    "toolchain": "https://github.com/formal-economics/formal-economics/blob/0747db1a64949b3b1d744fa76eb46898fca7d518/lean-toolchain",
+    "keywords": "economics general equilibrium mechanism design assumptions 经济学 一般均衡",
+    "links": []
+  },
+  {
+    "project": "GameTheoryLib",
+    "title": "Game theory library built on Mathlib",
+    "topic": "Optimization and applied mathematics",
+    "areas": [
+      "game-theory"
+    ],
+    "category": "applied",
+    "owner": "hassanmunif",
+    "repo": "https://github.com/hassanmunif/GameTheoryLib",
+    "root": "",
+    "rev": "ccce7ec5139534a296f042b9081f3fd85c7348e3",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/hassanmunif/GameTheoryLib/tree/ccce7ec5139534a296f042b9081f3fd85c7348e3",
+    "toolchain": "https://github.com/hassanmunif/GameTheoryLib/blob/ccce7ec5139534a296f042b9081f3fd85c7348e3/lean-toolchain",
+    "keywords": "game theory Nash equilibrium Mathlib 博弈论 纳什均衡",
     "links": []
   },
   {
@@ -9974,6 +10746,45 @@
     "links": []
   },
   {
+    "project": "integer-skolem-lean",
+    "title": "Skolem problem for integer linear recurrences and effective Skolem–Mahler–Lech",
+    "topic": "Theoretical computer science",
+    "areas": [
+      "algorithms",
+      "arithmetic"
+    ],
+    "category": "computation",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/integer-skolem-lean",
+    "root": "",
+    "rev": "77ed6ecda6b66925d5eb9ba94105793d3b68b5f7",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/integer-skolem-lean/tree/77ed6ecda6b66925d5eb9ba94105793d3b68b5f7",
+    "toolchain": "https://github.com/OurGoldbachProofs/integer-skolem-lean/blob/77ed6ecda6b66925d5eb9ba94105793d3b68b5f7/lean-toolchain",
+    "keywords": "Skolem problem linear recurrence sequences Skolem Mahler Lech decidability 线性递推 可判定性 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "polyregular-lean",
+    "title": "Finite equivalence test for polyregular string functions (AI-generated, not yet reviewed)",
+    "topic": "Theoretical computer science",
+    "areas": [
+      "automata"
+    ],
+    "category": "computation",
+    "owner": "VictorTaelin",
+    "repo": "https://github.com/VictorTaelin/polyregular-lean",
+    "root": "",
+    "rev": "98ce848503b3b3ff7bdedc6eb031255165e49cb6",
+    "kind": "project",
+    "lean": "4.34.0",
+    "url": "https://github.com/VictorTaelin/polyregular-lean/tree/98ce848503b3b3ff7bdedc6eb031255165e49cb6",
+    "toolchain": "https://github.com/VictorTaelin/polyregular-lean/blob/98ce848503b3b3ff7bdedc6eb031255165e49cb6/lean-toolchain",
+    "keywords": "polyregular functions string transducers equivalence 多正则函数 字符串变换器",
+    "links": []
+  },
+  {
     "project": "Quantum4Lean",
     "title": "Quantum mechanics",
     "topic": "Mathematical physics",
@@ -10553,6 +11364,26 @@
     "url": "https://github.com/tsurumi-yizhou/SPG/tree/6d0405cb7c1e0dea38694ed1f6665d7c937aff96",
     "toolchain": "https://github.com/tsurumi-yizhou/SPG/blob/6d0405cb7c1e0dea38694ed1f6665d7c937aff96/lean-toolchain",
     "keywords": "",
+    "links": []
+  },
+  {
+    "project": "QuantumCapacity",
+    "title": "Uncomputability of unassisted quantum channel capacity",
+    "topic": "Mathematical physics",
+    "areas": [
+      "quantum-information",
+      "complexity"
+    ],
+    "category": "physics",
+    "owner": "CAIMEOX",
+    "repo": "https://github.com/CAIMEOX/QuantumCapacity",
+    "root": "",
+    "rev": "6849aa7c3378e9b9aaa6cb08f4f8c394b9be3e34",
+    "kind": "project",
+    "lean": "4.36.0-rc2",
+    "url": "https://github.com/CAIMEOX/QuantumCapacity/tree/6849aa7c3378e9b9aaa6cb08f4f8c394b9be3e34",
+    "toolchain": "https://github.com/CAIMEOX/QuantumCapacity/blob/6849aa7c3378e9b9aaa6cb08f4f8c394b9be3e34/lean-toolchain",
+    "keywords": "quantum channel capacity uncomputability 量子信道容量 不可计算",
     "links": []
   },
   {
@@ -11407,6 +12238,105 @@
     "url": "https://github.com/TWildberger/alpoge-fc-bridges/tree/9f3f637c26b9da9335105cc31890b44a1bc124fe",
     "toolchain": "https://github.com/TWildberger/alpoge-fc-bridges/blob/9f3f637c26b9da9335105cc31890b44a1bc124fe/lean-toolchain",
     "keywords": "formal-conjectures Fermat Catalan ERH Artin primitive roots Levent Alpöge 费马 卡塔兰 原根",
+    "links": []
+  },
+  {
+    "project": "goldbach-proofs / lean",
+    "title": "Open Conjecture Platform · agents claim lemmas toward Strong Goldbach and other conjectures, proofs checked in Lean",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "papers",
+      "primes"
+    ],
+    "category": "collections",
+    "owner": "CGandGameEngineLearner",
+    "repo": "https://github.com/CGandGameEngineLearner/goldbach-proofs",
+    "root": "lean",
+    "rev": "f2f7d9f92f1938ca04b716425e1f85357ea7e66d",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/f2f7d9f92f1938ca04b716425e1f85357ea7e66d/lean",
+    "toolchain": "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/f2f7d9f92f1938ca04b716425e1f85357ea7e66d/lean/lean-toolchain",
+    "keywords": "Goldbach Strong Goldbach conjecture platform agents lemmas Jenkins Our Proof goldbach.tech 哥德巴赫猜想 协作平台 引理 拆题",
+    "links": []
+  },
+  {
+    "project": "erdos-811-rainbow-cycle",
+    "title": "Erdős Problem #811 · rainbow C₆ case for large balanced complete graphs",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "erdos",
+      "graph"
+    ],
+    "category": "collections",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/erdos-811-rainbow-cycle",
+    "root": "",
+    "rev": "0f22185920aa42ae44333eb31d56ee671951e81c",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/erdos-811-rainbow-cycle/tree/0f22185920aa42ae44333eb31d56ee671951e81c",
+    "toolchain": "https://github.com/OurGoldbachProofs/erdos-811-rainbow-cycle/blob/0f22185920aa42ae44333eb31d56ee671951e81c/lean-toolchain",
+    "keywords": "Erdos 811 rainbow cycle edge coloring 彩虹圈 边染色 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "erdos-p953",
+    "title": "Erdős Problem #953 · area lower bound for planar sets avoiding integer distances",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "erdos",
+      "discrete-geometry"
+    ],
+    "category": "collections",
+    "owner": "OurGoldbachProofs",
+    "repo": "https://github.com/OurGoldbachProofs/erdos-p953",
+    "root": "",
+    "rev": "55193b89e8e40d000c30ceb302d329c4d84727c2",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/OurGoldbachProofs/erdos-p953/tree/55193b89e8e40d000c30ceb302d329c4d84727c2",
+    "toolchain": "https://github.com/OurGoldbachProofs/erdos-p953/blob/55193b89e8e40d000c30ceb302d329c4d84727c2/lean-toolchain",
+    "keywords": "Erdos 953 integer distances planar sets area 整数距离 平面点集 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台",
+    "links": []
+  },
+  {
+    "project": "OpenAIproofs",
+    "title": "OpenAI’s abc, RH, Schanuel, Vojta, Beal and Fermat proofs · trimmed and ported to Lean 4.36",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "papers",
+      "diophantine"
+    ],
+    "category": "collections",
+    "owner": "b-mehta",
+    "repo": "https://github.com/b-mehta/OpenAIproofs",
+    "root": "",
+    "rev": "3a83dd7b2f8c75e6f79ed946f42bc19884ffd0f7",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/b-mehta/OpenAIproofs/tree/3a83dd7b2f8c75e6f79ed946f42bc19884ffd0f7",
+    "toolchain": "https://github.com/b-mehta/OpenAIproofs/blob/3a83dd7b2f8c75e6f79ed946f42bc19884ffd0f7/lean-toolchain",
+    "keywords": "OpenAI abc conjecture Riemann hypothesis Schanuel Vojta Beal Fermat Bhavik Mehta 精简版",
+    "links": []
+  },
+  {
+    "project": "leck",
+    "title": "leck · incremental proof checker for Lean 4 (Rust)",
+    "topic": "Libraries and problem sets",
+    "areas": [
+      "libraries"
+    ],
+    "category": "collections",
+    "owner": "Goldbach-Proofs",
+    "repo": "https://github.com/Goldbach-Proofs/leck",
+    "root": "",
+    "rev": "982eb1684c2cba0238856dc6db3ebd703fe35744",
+    "kind": "project",
+    "lean": "4.36.0",
+    "url": "https://github.com/Goldbach-Proofs/leck/tree/982eb1684c2cba0238856dc6db3ebd703fe35744",
+    "toolchain": "https://github.com/Goldbach-Proofs/leck/blob/982eb1684c2cba0238856dc6db3ebd703fe35744/lean-toolchain",
+    "keywords": "proof checker incremental kernel Rust Goldbach Proofs goldbach.tech 证明检查器 增量 哥德巴赫平台",
     "links": []
   }
 ]
