@@ -111,9 +111,9 @@ python code/awesome.py --kind mcp --owner leanprover
 
 ## Sources and maintenance · 来源与维护
 
-Every morning (Sydney time) the [OpenAI sync](../.github/workflows/upstream.yml) workflow runs [code/upstream.py](../code/upstream.py). It moves OpenAI snapshots to the latest commit when every declaration link can be found again, adds new OpenAI Lean 4 repositories under [Research papers](collections.md#papers), and opens a pull request from `github-actions[bot]` for review. Run it by hand from the Actions tab, or locally with `python code/upstream.py --owner openai`.
+Every morning (Sydney time) the [Upstream sync](../.github/workflows/upstream.yml) workflow runs [code/upstream.py](../code/upstream.py) for two sources: OpenAI (`openai`) and the Our Proof platform at [goldbach.tech](https://www.goldbach.tech/) ([OurGoldbachProofs](https://github.com/OurGoldbachProofs) and [Goldbach-Proofs](https://github.com/Goldbach-Proofs)). It moves their snapshots to the latest commit when every declaration link can be found again, adds their new Lean 4 repositories under [Research papers](collections.md#papers), and opens one pull request per source from `github-actions[bot]` for review. Run it by hand from the Actions tab, or locally with `python code/upstream.py --owner openai` or `python code/upstream.py --owner OurGoldbachProofs --owner Goldbach-Proofs`.
 
-每天早上（悉尼时间）[OpenAI sync](../.github/workflows/upstream.yml) 会运行 [code/upstream.py](../code/upstream.py)：声明链接都能在新提交中找到时，把 OpenAI 仓库的快照更新到最新提交；发现新的 OpenAI Lean 4 仓库时先放进[研究论文](collections.md#papers)；再由 `github-actions[bot]` 开 PR 等待审核。也可在 Actions 页面手动运行。
+每天早上（悉尼时间）[Upstream sync](../.github/workflows/upstream.yml) 会为两个来源运行 [code/upstream.py](../code/upstream.py)：OpenAI（`openai`）和 Our Proof 平台 [goldbach.tech](https://www.goldbach.tech/)（[OurGoldbachProofs](https://github.com/OurGoldbachProofs) 与 [Goldbach-Proofs](https://github.com/Goldbach-Proofs)）。声明链接都能在新提交中找到时，把快照更新到最新提交；发现新的 Lean 4 仓库时先放进[研究论文](collections.md#papers)；再由 `github-actions[bot]` 按来源各开一个 PR 等待审核。也可在 Actions 页面手动运行。
 
 To follow new batches, subscribe to the [RSS feed](https://raw.githubusercontent.com/dududuguo/Awesome-lean4/main/feed.xml) in any feed reader. It is generated from [CHANGELOG.md](../CHANGELOG.md), one entry per dated batch.
 

@@ -357,5 +357,13 @@
     "root": "lean",
     "name": "navier-stokes / lean",
     "keywords": "Navier Stokes finite-time blow-up unforced Levent Alpöge Tristan Buckmaster 纳维-斯托克斯 爆破 无外力"
+  },
+  {
+    "areas": ["pde"],
+    "repo": "OurGoldbachProofs/thomas-fermi-choquard-uniqueness",
+    "title": "Uniqueness of Thomas–Fermi–Choquard ground states",
+    "rev": "d8fc5d3d084e7cda4c033e367bf9fa443eb59e5a",
+    "lean": "4.36.0",
+    "keywords": "Thomas Fermi Choquard ground states uniqueness variational 基态 唯一性 变分 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
   }
 ]

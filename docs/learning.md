@@ -7,8 +7,8 @@
 
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/learning.json](../data/learning.json)
 
-- [Statistical learning and generalization · 统计学习与泛化界](#learning-theory) (8)
-- [Neural networks · 神经网络](#networks) (4)
+- [Statistical learning and generalization · 统计学习与泛化界](#learning-theory) (10)
+- [Neural networks · 神经网络](#networks) (5)
 - [Reinforcement learning and control · 强化学习与控制](#rl) (3)
 
 <a name="learning-theory"></a>
@@ -21,8 +21,10 @@
 - [Rademacher complexity and generalization bounds](https://github.com/auto-res/lean-rademacher/tree/db9f18714b0b9934553c37db1b41250462dc7faa) · `auto-res/lean-rademacher` · [Lean 4.32.0](https://github.com/auto-res/lean-rademacher/blob/db9f18714b0b9934553c37db1b41250462dc7faa/lean-toolchain)
 - [Statistical learning and empirical Bernstein inequalities](https://github.com/Robby955/FormalSLT/tree/6299afae8cbb86e97f5a2e852834907fe86afdb7) · `Robby955/FormalSLT` · [Lean 4.32.2](https://github.com/Robby955/FormalSLT/blob/6299afae8cbb86e97f5a2e852834907fe86afdb7/lean-toolchain)
 - [Statistical learning theory · empirical processes and minimax rates](https://github.com/YuanheZ/lean-stat-learning-theory/tree/d0f506f0a695018265dccb33bcb05e2f5ca1c876) · `YuanheZ/lean-stat-learning-theory` · [Lean 4.32.0](https://github.com/YuanheZ/lean-stat-learning-theory/blob/d0f506f0a695018265dccb33bcb05e2f5ca1c876/lean-toolchain)
+- [Why JEPA and LeJEPA can fail at every global optimum](https://github.com/jsmy-CTH/why-jepa-can-fail/tree/cb374ec23ceb2db6fd827fa88c400dd51a0a979c/lean) · `jsmy-CTH/why-jepa-can-fail` · [Lean 4.24.0](https://github.com/jsmy-CTH/why-jepa-can-fail/blob/cb374ec23ceb2db6fd827fa88c400dd51a0a979c/lean/lean-toolchain)
 - [Estimation error in latent factor models](https://github.com/AxiomMath/LatentError/tree/7996b27ac9fc7d18a9899c947ce056c98e778101) · `AxiomMath/LatentError` · [Lean 4.28.0](https://github.com/AxiomMath/LatentError/blob/7996b27ac9fc7d18a9899c947ce056c98e778101/lean-toolchain)
 - [Principal component error in high-dimensional factor models](https://github.com/AxiomMath/PrincipalComponentError/tree/ac419e26b93ef95e3ef9826f29344540be25f6a5) · `AxiomMath/PrincipalComponentError` · [Lean 4.35.0-rc2](https://github.com/AxiomMath/PrincipalComponentError/blob/ac419e26b93ef95e3ef9826f29344540be25f6a5/lean-toolchain)
+- [Regret and convergence bounds for optimization, online learning and control](https://github.com/eladhazan/LeanRegret/tree/cf4cc76143f900b24a3f09bc9a26d2fa227b8486) · `eladhazan/LeanRegret` · [Lean 4.35.0](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/lean-toolchain)
 
 [↑ Top](#overview)
 
@@ -35,6 +37,7 @@
 - [Ridgelets and neural network representations](https://github.com/shosonoda/lean-ridgelet/tree/e9af79a1042c19891a9991addb92b75947886343) · `shosonoda/lean-ridgelet` · [Lean 4.32.0](https://github.com/shosonoda/lean-ridgelet/blob/e9af79a1042c19891a9991addb92b75947886343/lean-toolchain)
 - [TorchLean · tensor operations and neural network verification](https://github.com/lean-dojo/TorchLean/tree/4f43acc1bd285397f721579fff52185afc554df2) · `lean-dojo/TorchLean` · [Lean 4.36.0](https://github.com/lean-dojo/TorchLean/blob/4f43acc1bd285397f721579fff52185afc554df2/lean-toolchain)
   - [Mean squared error as normalized squared Euclidean distance](https://github.com/lean-dojo/TorchLean/blob/4f43acc1bd285397f721579fff52185afc554df2/TorchLean/NN/Tape/RealNode/MSE.lean#L33) · [Tensor dot product as a Euclidean inner product](https://github.com/lean-dojo/TorchLean/blob/4f43acc1bd285397f721579fff52185afc554df2/TorchLean/NN/Vec.lean#L105) ([Use / 用法](https://github.com/lean-dojo/TorchLean/blob/4f43acc1bd285397f721579fff52185afc554df2/TorchLean/NN/Tape/RealNode/MSE.lean#L40))
+- [Why JEPA and LeJEPA can fail at every global optimum](https://github.com/jsmy-CTH/why-jepa-can-fail/tree/cb374ec23ceb2db6fd827fa88c400dd51a0a979c/lean) · `jsmy-CTH/why-jepa-can-fail` · [Lean 4.24.0](https://github.com/jsmy-CTH/why-jepa-can-fail/blob/cb374ec23ceb2db6fd827fa88c400dd51a0a979c/lean/lean-toolchain)
 
 [↑ Top](#overview)
 

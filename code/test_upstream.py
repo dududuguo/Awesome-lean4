@@ -84,6 +84,18 @@ class UpstreamTest(unittest.TestCase):
         self.assertTrue(any("team/fresh" in line for line in notes))
         self.assertEqual(sync(gh, "team", data), [])
 
+    def test_each_owner_only_touches_its_own_records(self):
+        other = {"full_name": "lab/notes", "name": "notes", "owner": {"login": "lab"},
+                 "default_branch": "main", "language": "Lean"}
+        files = {("lab/notes", "main", "lean-toolchain"): "leanprover/lean4:v4.36.0\n",
+                 ("lab/notes", NEW, "lean-toolchain"): "leanprover/lean4:v4.36.0\n"}
+        gh = FakeGitHub([repo("proofs"), other], {"team/proofs": NEW, "lab/notes": NEW}, files)
+        data = {"collections": [record(links=[])]}
+        notes = sync(gh, "lab", data)
+        self.assertEqual(data["collections"][0]["rev"], OLD)
+        self.assertEqual([p["repo"] for p in data["collections"]], ["team/proofs", "lab/notes"])
+        self.assertTrue(any("lab/notes" in line for line in notes))
+
 
 if __name__ == "__main__":
     unittest.main()

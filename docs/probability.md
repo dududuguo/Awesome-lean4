@@ -12,7 +12,7 @@
 - [Random matrices · 随机矩阵](#random-matrices) (4)
 - [Stochastic processes and calculus · 随机过程与随机分析](#processes) (11)
 - [Random walks and Markov chains · 随机游走与马尔可夫链](#markov) (7)
-- [Limit theorems and extremes · 极限定理与极值理论](#limits) (4)
+- [Limit theorems and extremes · 极限定理与极值理论](#limits) (6)
 - [Statistics and inference · 统计推断与高维统计](#statistics) (14)
 - [Information theory and privacy · 信息论与隐私](#information) (10)
 - [Random algebraic structures · 随机代数结构](#random-algebra) (1)
@@ -96,6 +96,8 @@
 - [Berry–Esseen and Bentkus bounds](https://github.com/Polarnova/ProbabilityApproximation/tree/a2fc5bda874d9b69186c0ba165bf79f3b9897662) · `Polarnova/ProbabilityApproximation` · [Lean 4.32.0](https://github.com/Polarnova/ProbabilityApproximation/blob/a2fc5bda874d9b69186c0ba165bf79f3b9897662/lean-toolchain)
 - [Central limit theorem](https://github.com/RemyDegenne/CLT/tree/760df08d054dc406fb2d88d4c8d186034f9ba852) · `RemyDegenne/CLT` · [Lean 4.29.0-rc3](https://github.com/RemyDegenne/CLT/blob/760df08d054dc406fb2d88d4c8d186034f9ba852/lean-toolchain)
 - [Extreme value theory](https://github.com/kkytola/ExtremeValueProject/tree/f7c9a8ce260d5cd526bb7f868010dee5afa7f746) · `kkytola/ExtremeValueProject` · [Lean 4.32.0-rc1](https://github.com/kkytola/ExtremeValueProject/blob/f7c9a8ce260d5cd526bb7f868010dee5afa7f746/lean-toolchain)
+- [Erdős–Kac local law for growing shifts on fixed progressions](https://github.com/OurGoldbachProofs/moving-shift-erdos-kac/tree/c99013de01bcbc71c50cd0771b0efd7ab7b595d3) · `OurGoldbachProofs/moving-shift-erdos-kac` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/moving-shift-erdos-kac/blob/c99013de01bcbc71c50cd0771b0efd7ab7b595d3/lean-toolchain)
+- [Hildebrand’s conjecture · consecutive divisor-count ratios at all large scales](https://github.com/Goldbach-Proofs/two-point-local-limit-notes/tree/da4a4ce6d9eb74be5c6d1ab08d2b23403bc42d86) · `Goldbach-Proofs/two-point-local-limit-notes` · [Lean 4.36.0](https://github.com/Goldbach-Proofs/two-point-local-limit-notes/blob/da4a4ce6d9eb74be5c6d1ab08d2b23403bc42d86/lean-toolchain)
 - [Wigner semicircle law](https://github.com/FredRaj3/SemicircleLaw/tree/7c9eb0dac7de5ff00add687a82a250e39bc89eea) · `FredRaj3/SemicircleLaw` · [Lean 4.28.0](https://github.com/FredRaj3/SemicircleLaw/blob/7c9eb0dac7de5ff00add687a82a250e39bc89eea/lean-toolchain)
 
 [↑ Top](#overview)

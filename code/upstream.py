@@ -1,6 +1,7 @@
 """Refresh a team's Lean snapshots and add its new Lean 4 repositories (Python 3.9+).
 
     python code/upstream.py --owner openai --summary summary.md
+    python code/upstream.py --owner OurGoldbachProofs --owner Goldbach-Proofs
 
 A snapshot moves to the branch tip only when every declaration and usage line can be found
 again at the new commit. New repositories go to collections/papers for a reviewer to file.
@@ -219,18 +220,24 @@ def sync(gh, owner, data):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--owner", default="openai", help="GitHub organization or user")
+    parser.add_argument("--owner", action="append", help="GitHub organization or user (repeatable, default openai)")
     parser.add_argument("--summary", help="write Markdown notes for the pull request here")
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     paths = {topic: ROOT / "data" / f"{topic}.json" for topic in TOPICS}
     data = {topic: json.loads(path.read_text(encoding="utf-8")) for topic, path in paths.items()}
     original = {topic: dump(rows) for topic, rows in data.items()}
-    notes = sync(GitHub(os.environ.get("GITHUB_TOKEN")), args.owner, data)
+    owners = args.owner or ["openai"]
+    gh = GitHub(os.environ.get("GITHUB_TOKEN"))
+    notes = []
+    for owner in owners:
+        found = sync(gh, owner, data)
+        if found:
+            notes += [f"### {owner}", "", *found] if len(owners) > 1 else found
     for topic, rows in data.items():
         if dump(rows) != original[topic]:
             paths[topic].write_bytes((dump(rows) + "\n").encode("utf-8"))
-    text = "\n".join(notes) if notes else f"No changes from {args.owner}."
+    text = "\n".join(notes) if notes else f"No changes from {', '.join(owners)}."
     print(text)
     if args.summary:
         with open(args.summary, "w", encoding="utf-8") as handle:

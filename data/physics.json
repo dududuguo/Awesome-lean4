@@ -225,5 +225,13 @@
     "title": "Spin point groups",
     "rev": "6d0405cb7c1e0dea38694ed1f6665d7c937aff96",
     "lean": "4.29.0-rc4"
+  },
+  {
+    "areas": ["quantum-information", "complexity"],
+    "repo": "CAIMEOX/QuantumCapacity",
+    "title": "Uncomputability of unassisted quantum channel capacity",
+    "rev": "6849aa7c3378e9b9aaa6cb08f4f8c394b9be3e34",
+    "lean": "4.36.0-rc2",
+    "keywords": "quantum channel capacity uncomputability 量子信道容量 不可计算"
   }
 ]

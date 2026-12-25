@@ -7,9 +7,9 @@
 
 [Submit a project / 提交项目](../CONTRIBUTING.md) · [data/computation.json](../data/computation.json)
 
-- [Algorithms and data structures · 算法与数据结构](#algorithms) (15)
-- [Complexity and lower bounds · 计算复杂性与下界](#complexity) (13)
-- [Automata and formal languages · 自动机与形式语言](#automata) (5)
+- [Algorithms and data structures · 算法与数据结构](#algorithms) (16)
+- [Complexity and lower bounds · 计算复杂性与下界](#complexity) (14)
+- [Automata and formal languages · 自动机与形式语言](#automata) (6)
 - [Cryptography · 密码学](#crypto) (9)
 - [Proof systems and certificates · 证明系统与证书](#proof-systems) (4)
 - [Distributed and concurrent systems · 分布式与并发系统](#distributed) (5)
@@ -30,6 +30,7 @@
 - [Query complexity and algorithms](https://github.com/Shreyas4991/Algolean/tree/fcd3a776830235894c3eacc6536a9ebb89eef842) · `Shreyas4991/Algolean` · [Lean 4.36.0](https://github.com/Shreyas4991/Algolean/blob/fcd3a776830235894c3eacc6536a9ebb89eef842/lean-toolchain)
 - [Quicksort](https://github.com/somombo/formalized-quicksort/tree/f4257e6e666fe37d951e06b6e04da720e5691143) · `somombo/formalized-quicksort` · [Lean 4.30.0](https://github.com/somombo/formalized-quicksort/blob/f4257e6e666fe37d951e06b6e04da720e5691143/lean-toolchain)
 - [Runtime analysis of evolutionary algorithms](https://github.com/UAI-VUT-Brno/Runtime-analysis-of-evolutionary-computation-algorithms/tree/cfceeea35372791bc3e77ddc681abcb07f22ece1) · `UAI-VUT-Brno/Runtime-analysis-of-evolutionary-computation-algorithms` · [Lean 4.32.1](https://github.com/UAI-VUT-Brno/Runtime-analysis-of-evolutionary-computation-algorithms/blob/cfceeea35372791bc3e77ddc681abcb07f22ece1/lean-toolchain)
+- [Skolem problem for integer linear recurrences and effective Skolem–Mahler–Lech](https://github.com/OurGoldbachProofs/integer-skolem-lean/tree/77ed6ecda6b66925d5eb9ba94105793d3b68b5f7) · `OurGoldbachProofs/integer-skolem-lean` · [Lean 4.36.0](https://github.com/OurGoldbachProofs/integer-skolem-lean/blob/77ed6ecda6b66925d5eb9ba94105793d3b68b5f7/lean-toolchain)
 - [Theoretical computer science library](https://github.com/Shilun-Allan-Li/tcslib/tree/3746b7b521f711c893875860b4b80ac9448190e9) · `Shilun-Allan-Li/tcslib` · [Lean 4.25.0](https://github.com/Shilun-Allan-Li/tcslib/blob/3746b7b521f711c893875860b4b80ac9448190e9/lean-toolchain)
 - [Gale–Shapley and stable matching](https://github.com/hwatheod/galeshapley-lean/tree/70086ec78f3de1f753948a2f5e673e47cab526c3) · `hwatheod/galeshapley-lean` · [Lean 4.32.0-rc1](https://github.com/hwatheod/galeshapley-lean/blob/70086ec78f3de1f753948a2f5e673e47cab526c3/lean-toolchain)
 - [Miller–Rabin primality testing](https://github.com/hanwenzhu/miller-rabin/tree/9042c23578732ec7a8609ea8a569f58d81614c8c) · `hanwenzhu/miller-rabin` · [Lean 4.22.0](https://github.com/hanwenzhu/miller-rabin/blob/9042c23578732ec7a8609ea8a569f58d81614c8c/lean-toolchain)
@@ -53,6 +54,7 @@
 - [Corner-free sets and communication complexity](https://github.com/YaelDillies/chandra-furst-lipton/tree/3cead8ce96ea6bb448d24fd35e782bca8400cb0e) · `YaelDillies/chandra-furst-lipton` · [Lean 4.32.0](https://github.com/YaelDillies/chandra-furst-lipton/blob/3cead8ce96ea6bb448d24fd35e782bca8400cb0e/lean-toolchain)
 - [Sensitivity conjecture](https://github.com/SamuelSchlesinger/sensitivity-conjecture/tree/9d2cff46ed11b43973a38d6150cf74dc8ab9a751) · `SamuelSchlesinger/sensitivity-conjecture` · [Lean 4.28.0](https://github.com/SamuelSchlesinger/sensitivity-conjecture/blob/9d2cff46ed11b43973a38d6150cf74dc8ab9a751/lean-toolchain)
 - [Turing jumps and definability](https://github.com/deancureton/TuringJump/tree/a36f5b3e04f88cc7febc1432ed698d73374dd4c8) · `deancureton/TuringJump` · [Lean 4.36.0](https://github.com/deancureton/TuringJump/blob/a36f5b3e04f88cc7febc1432ed698d73374dd4c8/lean-toolchain)
+- [Uncomputability of unassisted quantum channel capacity](https://github.com/CAIMEOX/QuantumCapacity/tree/6849aa7c3378e9b9aaa6cb08f4f8c394b9be3e34) · `CAIMEOX/QuantumCapacity` · [Lean 4.36.0-rc2](https://github.com/CAIMEOX/QuantumCapacity/blob/6849aa7c3378e9b9aaa6cb08f4f8c394b9be3e34/lean-toolchain)
 
 [↑ Top](#overview)
 
@@ -64,6 +66,7 @@
 - [Automata theory](https://github.com/ctchou/AutomataTheory/tree/f196548710ce1ba8e7d4aa73b1cf846248ecfcb8) · `ctchou/AutomataTheory` · [Lean 4.24.0-rc1](https://github.com/ctchou/AutomataTheory/blob/f196548710ce1ba8e7d4aa73b1cf846248ecfcb8/lean-toolchain)
 - [Chomsky grammars](https://github.com/madvorak/chomsky/tree/ea57b8bc0378c886b7f42ec2e7efc7d10a7b65fc) · `madvorak/chomsky` · [Lean 4.18.0](https://github.com/madvorak/chomsky/blob/ea57b8bc0378c886b7f42ec2e7efc7d10a7b65fc/lean-toolchain)
 - [Cryptids · Turing machine encodings of conjectures and Busy Beaver](https://github.com/google-deepmind/cryptids/tree/b4d84c3c5a9561a5b5eaac611262014a367e8446) · `google-deepmind/cryptids` · [Lean 4.35.0-rc4](https://github.com/google-deepmind/cryptids/blob/b4d84c3c5a9561a5b5eaac611262014a367e8446/lean-toolchain)
+- [Finite equivalence test for polyregular string functions (AI-generated, not yet reviewed)](https://github.com/VictorTaelin/polyregular-lean/tree/98ce848503b3b3ff7bdedc6eb031255165e49cb6) · `VictorTaelin/polyregular-lean` · [Lean 4.34.0](https://github.com/VictorTaelin/polyregular-lean/blob/98ce848503b3b3ff7bdedc6eb031255165e49cb6/lean-toolchain)
 - [Grammar-constrained decoding](https://github.com/ucsd-formal/constrained-decoding-formalization/tree/989fd77dc39b7d2e97bee8719a797efa3afac9fc) · `ucsd-formal/constrained-decoding-formalization` · [Lean 4.29.0-rc6](https://github.com/ucsd-formal/constrained-decoding-formalization/blob/989fd77dc39b7d2e97bee8719a797efa3afac9fc/lean-toolchain)
 
 [↑ Top](#overview)
