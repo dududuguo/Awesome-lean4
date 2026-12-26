@@ -1530,7 +1530,7 @@
     "areas": ["diophantine"],
     "repo": "OurGoldbachProofs/abelian-surface-uniform-torsion",
     "title": "Uniform torsion bounds for abelian surfaces (from Strong Bombieri–Lang and ERH)",
-    "rev": "6b88beb47aca8505e4677b72e1a93dda014e82ee",
+    "rev": "b96cdd71adf73c481b976679c28d762a416b3a86",
     "lean": "4.36.0",
     "keywords": "abelian surfaces torsion Merel uniform boundedness Bombieri Lang ERH 阿贝尔簇 挠点 一致有界 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
   },
@@ -1611,7 +1611,7 @@
     "areas": ["primes"],
     "repo": "Goldbach-Proofs/linnik-goldbach-k3-grh-eh",
     "title": "Linnik–Goldbach with three powers of two under GRH and Elliott–Halberstam",
-    "rev": "6188b52ac97b75ab0bcf78e3119d87aa7a3b7718",
+    "rev": "897508ccd4ae27b859d55b16def05a49ef201dfa",
     "lean": "4.36.0",
     "keywords": "Linnik Goldbach powers of two GRH Elliott Halberstam 哥德巴赫 2的幂 Goldbach Proofs goldbach.tech 哥德巴赫平台"
   },
