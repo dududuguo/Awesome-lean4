@@ -450,7 +450,7 @@
     "areas": ["libraries"],
     "repo": "Goldbach-Proofs/leck",
     "title": "leck · incremental proof checker for Lean 4 (Rust)",
-    "rev": "982eb1684c2cba0238856dc6db3ebd703fe35744",
+    "rev": "83c2b3c55b1fca908c0e9bfb6338aa2976ac8f66",
     "lean": "4.36.0",
     "keywords": "proof checker incremental kernel Rust Goldbach Proofs goldbach.tech 证明检查器 增量 哥德巴赫平台"
   }
