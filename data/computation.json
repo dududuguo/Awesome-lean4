@@ -311,7 +311,7 @@
     "areas": ["algorithms", "arithmetic"],
     "repo": "OurGoldbachProofs/integer-skolem-lean",
     "title": "Skolem problem for integer linear recurrences and effective Skolem–Mahler–Lech",
-    "rev": "77ed6ecda6b66925d5eb9ba94105793d3b68b5f7",
+    "rev": "2b791c978626170256cf16107adde036b03f6f37",
     "lean": "4.36.0",
     "keywords": "Skolem problem linear recurrence sequences Skolem Mahler Lech decidability 线性递推 可判定性 Our Proof OurGoldbachProofs goldbach.tech 哥德巴赫平台"
   },
