@@ -120,7 +120,7 @@
     "areas": ["papers", "convex", "graph", "diophantine", "flt", "zeta", "schemes"],
     "repo": "openai/math",
     "title": "OpenAI mathematics · selected papers in Lean",
-    "rev": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "rev": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
     "lean": "4.34.1",
     "root": "lean",
     "keywords": "OAI 数学论文 BSD 椭圆曲线 Tate-Shafarevich 沙群",
@@ -201,14 +201,14 @@
       {
         "title": "Birch and Swinnerton-Dyer rank conjecture over ℚ",
         "decl": "WeierstrassCurve.Affine.Rat.weakBSD",
-        "source": "lean/OAI/NumberTheory/BSD/WeakBSD.lean#L96",
+        "source": "lean/OAI/NumberTheory/BSD/WeakBSD.lean#L84",
         "keywords": "BSD Birch Swinnerton-Dyer 椭圆曲线 秩 L 函数 elliptic curve rank Millennium 千禧年问题",
         "areas": ["papers", "diophantine", "zeta"]
       },
       {
         "title": "Finite Tate–Shafarevich groups of elliptic curves over ℚ",
         "decl": "WeierstrassCurve.Affine.Rat.finite_tateShafarevich",
-        "source": "lean/OAI/NumberTheory/ShaFiniteness/Comparator.lean#L113",
+        "source": "lean/OAI/NumberTheory/ShaFiniteness/Comparator.lean#L33",
         "keywords": "Sha Tate-Shafarevich 沙群 有限性 椭圆曲线 elliptic curve Galois cohomology 伽罗瓦上同调",
         "areas": ["papers", "diophantine"]
       },
